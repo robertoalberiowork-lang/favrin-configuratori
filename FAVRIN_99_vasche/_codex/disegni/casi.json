@@ -1,0 +1,1679 @@
+{
+ "VSS_S04": {
+  "p": {
+   "serie": "VSS",
+   "sezione": "S04",
+   "L": 7000,
+   "W": 3000,
+   "H_opp": 2400,
+   "H_sc": 1600,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 5.5,
+   "antiponte": true,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": false,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 7000.0,
+   "W": 3000.0,
+   "HS": 1600.0,
+   "HO": 2400.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 5.5,
+   "AP": true,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": false,
+   "VAR": false,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 10,
+   "NMOT": 1,
+   "SPL": 2.5,
+   "LM": 7.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-5.5KW",
+    "descrizione": "ME IE3 5,5 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0055",
+    "descrizione": "RID B123UC-I=89.87-PAM132 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA ø114",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 9,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 10,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 11,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 12,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 14,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 8.0
+   },
+   {
+    "pos": 15,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 8.0
+   },
+   {
+    "pos": 16,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30",
+    "qta": 8.0
+   },
+   {
+    "pos": 17,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 18,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 24,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO ø20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO ø20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 33,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 35,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 36,
+    "codice": "VS-0023-R3",
+    "descrizione": "KIT ROMPIPONTE MAGGIORATO B103",
+    "qta": 1.0
+   },
+   {
+    "pos": 37,
+    "codice": "9000AP-R1",
+    "descrizione": "FLANGIA SP.10 Di=65,2 De=87",
+    "qta": 2.0
+   },
+   {
+    "pos": 38,
+    "codice": "M-C-14-200-09",
+    "descrizione": "CHIAVETTA 14*200*9.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001BE",
+    "descrizione": "RINFORZO ROMPIPONTE MAGGIORATO",
+    "qta": 1.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AL",
+    "descrizione": "PIASTRA SUPPORTO FOLLE R.PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "MMEIE3-2.2KW",
+    "descrizione": "ME IE3 2,2 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "MR-B103-0010",
+    "descrizione": "RID B103SC-I=105.44-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 43,
+    "codice": "TO-AL-0024-R2",
+    "descrizione": "ALBERO VS. ø50 L=460",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "TO-AL-0030",
+    "descrizione": "ALBERO SUPPORTO TERMINALE R.PONTE ø60 L=",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "TO-BU-0011",
+    "descrizione": "BUSSOLA SUPPORTO ROMPI PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "TO-BU-0012",
+    "descrizione": "BUSSOLA SUPPORTO ROMPIPONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 47,
+    "codice": "TRA-LM-0106",
+    "descrizione": "RINFORZO SUPPORTO ROMPI PONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 48,
+    "codice": "TRA-TO-0001",
+    "descrizione": "SPINA BLOCCAGGIO BUSSOLA ROMPI PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-TU-0088-R",
+    "descrizione": "TUBO SOSTEGNO SUPPORTO ROMPI PONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "VS-0029",
+    "descrizione": "KIT CARPENTERIA SUPPORTO ROMPIPONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "VS-0030",
+    "descrizione": "KIT CARPENTERIA SUPPORTO ROMPIPONTE + TU",
+    "qta": 2.0
+   },
+   {
+    "pos": 52,
+    "codice": "TI304-089-040",
+    "descrizione": "TUBO INOX 304 D. 88.9*4.0",
+    "qta": 7.0
+   },
+   {
+    "pos": 53,
+    "codice": "C-3030-090-SX-",
+    "descrizione": "COCLEA 300*300*90 SX SP. 5 / 3 AISI304",
+    "qta": 7.0
+   },
+   {
+    "pos": 54,
+    "codice": "VS-0020-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=7000",
+    "qta": 1.0
+   },
+   {
+    "pos": 55,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 56,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 57,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 58,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 59,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 60,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 62,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 63,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 64,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA ø59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 65,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 67,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 68,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 69,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 70,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 71,
+    "codice": "TRA-TU-0134-R",
+    "descrizione": "CANCELLO VS L=7000",
+    "qta": 1.0
+   },
+   {
+    "pos": 72,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. ø 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 73,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 76,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 77,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 78,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 79,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 80,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 81,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 82,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 83,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 84,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 7.0
+   },
+   {
+    "pos": 85,
+    "codice": "V-00092",
+    "descrizione": "VITE A2-70 TE M10*30 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 86,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 87,
+    "codice": "V-00117",
+    "descrizione": "VITE A2-70 TE M14*30 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 88,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 89,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 90,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 91,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 92,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 93,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 94,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 95,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 96,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 288.0,
+   "kg_fiancate": 774.2,
+   "kg_telaio_50x50": 516.8,
+   "kg_telaio_100x50": 152.9,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 1791.7,
+   "sv_fiancate": 5530.0,
+   "n_telai": 10
+  },
+  "codice": "VSS-7000-3000-2400/1600"
+ },
+ "VSA_L4000": {
+  "p": {
+   "serie": "VSA",
+   "sezione": "listino VSA",
+   "L": 4000,
+   "W": 2450,
+   "H_opp": 2060,
+   "H_sc": 1000,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 3.0,
+   "antiponte": false,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": true,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 4000.0,
+   "W": 2450.0,
+   "HS": 1000.0,
+   "HO": 2060.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 3.0,
+   "AP": false,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": true,
+   "VAR": true,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 6,
+   "NMOT": 1,
+   "SPL": 2.0,
+   "LM": 4.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-3.0KW",
+    "descrizione": "ME IE3 3,0 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0020",
+    "descrizione": "RID B123SC-I=180.4-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "MV-SF050-0001",
+    "descrizione": "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5 -COMPA",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA ø114",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 9,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 10,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 11,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 12,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 14,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 15,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 5.0
+   },
+   {
+    "pos": 16,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 5.0
+   },
+   {
+    "pos": 17,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30",
+    "qta": 5.0
+   },
+   {
+    "pos": 18,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 24,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO ø20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO ø20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 33,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 35,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 36,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 37,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 38,
+    "codice": "VS-0018-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=6000",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 43,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 47,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA ø59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 48,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 52,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 53,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 54,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. ø 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 55,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 56,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 57,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 58,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 59,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 60,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 62,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 63,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 64,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 65,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 67,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 68,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 69,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 70,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 71,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 72,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 73,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 76,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 161.5,
+   "kg_fiancate": 278.4,
+   "kg_telaio_50x50": 267.2,
+   "kg_telaio_100x50": 78.7,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 845.7,
+   "sv_fiancate": 4350.0,
+   "n_telai": 6
+  },
+  "codice": "VSA-4000"
+ },
+ "VSB_L4000": {
+  "p": {
+   "serie": "VSB",
+   "sezione": "listino VSB",
+   "L": 4000,
+   "W": 2000,
+   "H_opp": 1650,
+   "H_sc": 900,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 3.0,
+   "antiponte": false,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": true,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 4000.0,
+   "W": 2000.0,
+   "HS": 900.0,
+   "HO": 1650.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 3.0,
+   "AP": false,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": true,
+   "VAR": true,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 6,
+   "NMOT": 1,
+   "SPL": 2.0,
+   "LM": 4.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-3.0KW",
+    "descrizione": "ME IE3 3,0 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0020",
+    "descrizione": "RID B123SC-I=180.4-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "MV-SF050-0001",
+    "descrizione": "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5 -COMPA",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA ø114",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 9,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 10,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 11,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 12,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 14,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 15,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 5.0
+   },
+   {
+    "pos": 16,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 5.0
+   },
+   {
+    "pos": 17,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30",
+    "qta": 5.0
+   },
+   {
+    "pos": 18,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 24,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO ø20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO ø20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 33,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 35,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 36,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 37,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 38,
+    "codice": "VS-0018-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=6000",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 43,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 47,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA ø59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 48,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 52,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 53,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 54,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. ø 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 55,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 56,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 57,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 58,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 59,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 60,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 62,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 63,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 64,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 65,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 67,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 68,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 69,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 70,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 71,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 72,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 73,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 76,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 105.6,
+   "kg_fiancate": 229.8,
+   "kg_telaio_50x50": 229.1,
+   "kg_telaio_100x50": 69.2,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 693.6,
+   "sv_fiancate": 3590.0,
+   "n_telai": 6
+  },
+  "codice": "VSB-4000"
+ }
+}

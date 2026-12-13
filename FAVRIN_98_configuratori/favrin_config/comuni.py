@@ -31,15 +31,4 @@ def csv_distinta(path, righe):
 
 
 def fogli_distinta(dis, righe, campi, per=50):
-    pezzi = [righe[i:i + per] for i in range(0, len(righe), per)] or [[]]
-    for k, blocco in enumerate(pezzi):
-        f = dis.foglio("Distinta %d" % (k + 1), 420.0, 297.0)
-        f.cornice(dict(campi, SCALA="-"))
-        rows = []
-        for r in blocco:
-            q = r["qta"]
-            rows.append([r["pos"], r["codice"] or "(da trovare)", r["descrizione"], r["um"], ("%g" % q).replace(".", ",") if isinstance(q, (int, float)) else q,
-                         "" if r["prezzo"] is None else ("%.2f" % r["prezzo"]).replace(".", ","), r["stato"]])
-        f.tabella(15, 282, [("Pos", 8), ("Codice", 30), ("Descrizione", 120), ("UM", 8), ("Q.ta", 12), ("Prezzo", 16), ("Stato", 22)],
-                  rows, h=4.6, testo_h=2.0, titolo="DISTINTA %s (%d di %d)" % (campi["CODICE"], k + 1, len(pezzi)))
-    return dis
+    return dis.distinta(righe, campi, per)

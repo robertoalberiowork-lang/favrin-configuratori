@@ -280,22 +280,25 @@ def _vista_nu(W, I):
 
 def _foglio_solidworks(dis, m, campi):
     import numpy as np
-    d = np.load(os.path.join(DATI, "viste_nu", m["codice"] + ".npz"))
-    ex = m["estensione"]
-    H = max(297.0, math.ceil(ex[3] + 34))         # 24 mm in piu' sopra la vista per i dati della configurazione
-    f = dis.foglio("Viste SolidWorks %s" % m["codice"], 420.0, H)
-    f.importa_segmenti(d["seg"], d["col"], layer="SOLIDWORKS", chiave="%s_R%d" % (m["codice"], m["revisione"]))
-    with open(os.path.join(DATI, "viste_nu", m["codice"] + "_testi.json"), encoding="utf-8") as h:
-        for x, y, hh, ang, s, ci in json.load(h):
-            s = s.replace("�", "°")
-            f.testo((x, y), s, 1.8 if ci != 5 else 1.6, "SOLIDWORKS", rot=math.degrees(ang))
-    # riquadro con i dati della configurazione, sopra la cornice in alto a sinistra
-    y = H - 6
     righe = [["Configurazione", campi["DENOMINAZIONE"]], ["Offerta / cliente", "%s / %s" % (campi["OFFERTA"] or "-", campi["CLIENTE"] or "-")],
              ["Vista", "%s R%d, %dx%d, scala %s" % (m["codice"], m["revisione"], m["W"], m["I"], m["scala"])]]
     if not m["esatta"]:
         righe.append(["Attenzione", "vista della taglia piu' vicina: quote vere al foglio 2"])
-    f.tabella(28, y, [("", 32), ("", 120)], righe, h=4.4, testo_h=2.2, layer="3TESTO")
+    x0, y0, x1, y1 = m["estensione"]
+    W = max(420.0, math.ceil(x1 - x0 + 32))
+    h = 5.3
+    y_tabella = 16 + (y1 - y0) + 6 + len(righe) * h
+    H = max(297.0, math.ceil(y_tabella + 22))
+    dx, dy = (W - (x1 - x0)) / 2 - x0, 16 - y0
+    f = dis.foglio("Viste SolidWorks %s" % m["codice"], W, H)
+    with np.load(os.path.join(DATI, "viste_nu", m["codice"] + ".npz")) as d:
+        f.importa_segmenti(d["seg"], d["col"], origine=(dx, dy), layer="SOLIDWORKS")
+    with open(os.path.join(DATI, "viste_nu", m["codice"] + "_testi.json"), encoding="utf-8") as file:
+        for x, y, hh, ang, s, ci in json.load(file):
+            f.testo((x + dx, y + dy), s, hh, "SOLIDWORKS", rot=math.degrees(ang), colore=ci if 0 < ci < 256 else 256)
+    f.rett(10, 10, W - 10, H - 10, "6CORNICE")
+    f.tabella(16, y_tabella, [("", 49), ("", W - 81)], righe, h=h,
+              titolo="TAVOLA SOLIDWORKS", intestazione=False)
     return f
 
 
@@ -319,19 +322,50 @@ def _foglio_quotato(dis, p, amb, campi):
     hmin, hmax = amb["HMIN"], amb["HMAX"]
     amin = math.degrees(math.asin(min(1, (hmin + 50) / I)))      # H = I sin(a) - 50 (viste NU-MAC)
     amax = math.degrees(math.asin(min(1, (hmax + 50) / I)))
-    Lx = I * math.cos(math.radians(amin)) + 2200
-    Hy = hmax + 900
-    s = next(x for x in (15, 20, 25, 30, 35, 40, 50, 60, 70, 80) if Lx / x <= 250 and Hy / x <= 150 and (W + 900) / x <= 70)
-    campi = dict(campi, SCALA="1:%d" % s)
+    minimo, massimo = math.radians(amin), math.radians(amax)
+    Lp = I * math.cos(minimo)
+    sch = amb["SCHEDA"]
+    wt = W + 70
+    tw = float(amb["TRAM_G"]) if p["TRAM"] == "standard" else {"maggiorata": 1500, "ribaltamento": 1300, "cernita": 1200, "enoveneta": 1800, "cma": 1500}[p["TRAM"]]
+    carr = float(sch["I_ingombro_largo"]) - 75 if p["CAV"] != "fisso_piedini" else W + 600
+    ht, rt, hf, rr = 374.0, 72.0, 220.0, 75.0
+    semilarghezza_pianta = max(wt / 2, tw / 2, carr / 2 + rr / 2)
+    tl = {"standard": 1000, "maggiorata": 1300, "ribaltamento": 1500, "cernita": 1100, "enoveneta": 1800, "cma": 1500}[p["TRAM"]]
+    T = (0.0, ht)
+    u, n = (math.cos(minimo), math.sin(minimo)), (-math.sin(minimo), math.cos(minimo))
+    a0 = (-150 * u[0] + rt * n[0], ht - 150 * u[1] + rt * n[1])
+    a1 = (a0[0] + tl * u[0], a0[1] + tl * u[1])
+    tramoggia = [a0, (a0[0] - 250, a0[1] + 550), (a1[0] - 50, a1[1] + 550), a1]
+    alta = max(rt, max(-x * math.sin(massimo) + (y - ht) * math.cos(massimo) for x, y in tramoggia))
+    quota_alta = ht + I * math.sin(massimo)
+    ingombro_laterale = max(quota_alta + rt + 120, ht + I * math.sin(minimo) + 400)
+    base_l = 0.72 * Lp
+    k = 0.55 * I
+    attacco_puntone = (k * u[0] - (rt + hf) * n[0], ht + k * u[1] - (rt + hf) * n[1])
+    # I testi degli angoli stanno sopra l'orizzontale, oltre il cavalletto e il puntone.
+    fine_appoggi = max(base_l, attacco_puntone[0])
+    scale = (10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 100, 125, 150, 200, 250)
+    for s in scale:
+        dist_I = max(8, alta / s + 5)
+        sinistra = max(900 / s, dist_I * math.sin(massimo) + 3)
+        x_base = 21 + sinistra
+        r_bassa = fine_appoggi / s + 3
+        r_alta = r_bassa + 16
+        alto = max(ingombro_laterale / s, quota_alta / s + dist_I * math.cos(massimo) + 5,
+                   ht / s + r_alta * math.sin(massimo))
+        destra = max((Lp + 900) / s + 26, r_alta + 13)
+        y_laterale = 52 + 2 * semilarghezza_pianta / s + 27
+        if y_laterale + alto <= 276 and x_base + destra <= 248:
+            break
     f = dis.foglio("Vista quotata", 420.0, 297.0)
-    f.cornice(campi)
-    v = Vista(f, (28 + 700 / s, 120), s)        # vista laterale: origine = terra sotto il tamburo di coda
-    ht, rt, hf = 374.0, 72.0, 220.0
+    f.cornice(dict(campi, SCALA="1:%d" % s))
+    f.testo((19, 276), "VISTA LATERALE 1:%d" % s, 3.8, grassetto=True)
+    f.testo((19, y_laterale - 13), "VISTA DALL'ALTO 1:%d" % s, 3.8, grassetto=True)
+    v = Vista(f, (x_base, y_laterale), s)
 
     def nastro(a_deg, layer):
         a = math.radians(a_deg)
         u, n = (math.cos(a), math.sin(a)), (-math.sin(a), math.cos(a))
-        T = (0.0, ht)
         Hd = (I * u[0], ht + I * u[1])
         e = 120.0
         pts = [(T[0] - e * u[0] + rt * n[0], T[1] - e * u[1] + rt * n[1]), (Hd[0] + e * u[0] + rt * n[0], Hd[1] + e * u[1] + rt * n[1]),
@@ -340,21 +374,17 @@ def _foglio_quotato(dis, p, amb, campi):
         v.poli(pts, True, layer)
         v.cerchio(T, rt, layer)
         v.cerchio(Hd, rt, layer)
-        v.linea(T, Hd, "2ASSI")
-        return T, Hd, u, n
+        v.linea(T, Hd, "2ASSI" if layer == "MACCHINA" else layer)
+        return Hd, pts
 
-    T, Hd, u, n = nastro(amin, "MACCHINA")
-    T2, H2, _u, _n = nastro(amax, "4NASCOSTA")
-    tl = {"standard": 1000, "maggiorata": 1300, "ribaltamento": 1500, "cernita": 1100, "enoveneta": 1800, "cma": 1500}[p["TRAM"]]
-    a0 = (T[0] - 150 * u[0] + rt * n[0], T[1] - 150 * u[1] + rt * n[1])
-    a1 = (a0[0] + tl * u[0], a0[1] + tl * u[1])
-    v.poli([a0, (a0[0] - 250, a0[1] + 550), (a1[0] - 50, a1[1] + 550), a1], False, "MACCHINA")
+    Hd, posizione_bassa = nastro(amin, "MACCHINA")
+    H2, posizione_alta = nastro(amax, "4NASCOSTA")
+    v.poli(tramoggia)
     c = (Hd[0] + 60 * u[0] + (rt + 40) * n[0], Hd[1] + 60 * u[1] + (rt + 40) * n[1])
     v.rett(c[0] - 250, c[1] - 120, c[0] + 200, c[1] + 260, "MACCHINA")
     sc = (Hd[0] + rt, Hd[1] - 50)
-    v.poli([sc, (sc[0] + 350, sc[1] - 450), (sc[0] + 520, sc[1] - 380), (sc[0] + 170, sc[1] + 60)], True, "MACCHINA")
-    rr = 75.0
-    base_l = 0.72 * I * math.cos(math.radians(amin))
+    scivolo = [sc, (sc[0] + 350, sc[1] - 450), (sc[0] + 520, sc[1] - 380), (sc[0] + 170, sc[1] + 60)]
+    v.poli(scivolo, True)
     if p["CAV"] == "fisso_piedini":
         v.rett(-300, 60, base_l, 140, "MACCHINA")
         for xr in (-200.0, base_l - 100):
@@ -365,65 +395,75 @@ def _foglio_quotato(dis, p, amb, campi):
         for xr in (-200.0, base_l - 100):
             v.cerchio((xr, rr), rr, "MACCHINA")
         yb = 2 * rr + 80
-    k = 0.55 * I
-    v.linea((0.55 * base_l, yb), (k * u[0] - (rt + hf) * n[0], ht + k * u[1] - (rt + hf) * n[1]), "MACCHINA")
+    v.linea((0.55 * base_l, yb), attacco_puntone, "MACCHINA")
     if p["CAV"] == "idraulico":
         v.linea((0.25 * base_l, yb), (0.32 * I * u[0] - (rt + hf) * n[0], ht + 0.32 * I * u[1] - (rt + hf) * n[1]), "5SEZIONE")
-    v.linea((-900, 0), (H2[0] + 900, 0), "2ASSI")
-    # quote
-    xq = Hd[0] + rt + 500
-    v.quota((xq, 0), (xq, hmin), -4, "%d" % hmin)
-    xq2 = max(H2[0] + rt + 300, xq + 10 * s)
-    v.quota((xq2, 0), (xq2, hmax), -4, "%d" % hmax)
-    v.quota(T, Hd, -(rt + hf + 300) / s, "INTERASSE %d" % I)
-    v.testo((800, ht + 140), "%.1f°" % amin, 2.2, "1QUOTE")
-    v.testo((T2[0] + 0.35 * I * math.cos(math.radians(amax)) - 200, ht + 0.35 * I * math.sin(math.radians(amax)) + 250),
-            "%.1f° (posizione alta, tratteggio)" % amax, 2.2, "1QUOTE")
+    suolo = max(H2[0] + 900, sc[0] + 520)
+    v.linea((-900, 0), (suolo, 0), "2ASSI")
+
+    def bordo(livello, *profili):
+        incroci = []
+        for profilo in profili:
+            for (x0, y0), (x1, y1) in zip(profilo, profilo[1:] + profilo[:1]):
+                if y0 != y1 and min(y0, y1) <= livello <= max(y0, y1):
+                    incroci.append(x0 + (x1 - x0) * (livello - y0) / (y1 - y0))
+        return max(incroci, default=Hd[0])
+
+    limite = max(suolo, max(x for x, _ in posizione_bassa + posizione_alta))
+    for i, (altezza, profili) in enumerate(((hmin, (scivolo, posizione_bassa)), (hmax, (posizione_alta, scivolo, posizione_bassa)))):
+        xq = limite + (6 + i * 10) * s
+        v.quota((xq, 0), (xq, altezza), 0, "%d" % altezza,
+                riferimenti=((suolo, 0), (bordo(altezza, *profili), altezza)), lato_testo=-1)
+    # L'interasse è comune alle due posizioni degli stessi tamburi.
+    v.quota(T, H2, dist_I, "INTERASSE %d" % I)
+
+    # Gli assi dei due nastri sono già tracciati. Gli archi condividono il richiamo orizzontale.
+    cx, cy = v.P(T)
+    f.linea((cx + rt / s + 1.3, cy), (cx + r_alta + 1.3, cy), "1QUOTE")
+    for angolo, rad, raggio in ((amin, minimo, r_bassa), (amax, massimo, r_alta)):
+        if rad > 0:
+            coseno, seno = math.cos(rad), math.sin(rad)
+            f.arco((cx, cy), raggio, 0, angolo, "1QUOTE")
+            freccia = min(2.2, raggio * rad / 3)
+            x_freccia, y_freccia = cx + raggio * coseno, cy + raggio * seno
+            f.linea((x_freccia - 1.3 * coseno, y_freccia - 1.3 * seno),
+                    (x_freccia + 1.3 * coseno, y_freccia + 1.3 * seno), "1QUOTE")
+            f._freccia((cx + raggio, cy), (0, 1), "1QUOTE", freccia)
+            f._freccia((x_freccia, y_freccia), (seno, -coseno), "1QUOTE", freccia)
+        f.testo((cx + raggio + 3, cy + 3), "%.1f°" % angolo, layer="1QUOTE", larghezza=10)
     # vista dall'alto
-    vt = Vista(f, (28 + 700 / s, 50), s)
-    Lp = I * math.cos(math.radians(amin))
-    wt = W + 70
+    vt = Vista(f, (x_base, 52 + semilarghezza_pianta / s), s)
     vt.rett(-120, -wt / 2, Lp + 120, wt / 2, "MACCHINA")
     vt.linea((-120, -W / 2), (Lp + 120, -W / 2), "4NASCOSTA")
     vt.linea((-120, W / 2), (Lp + 120, W / 2), "4NASCOSTA")
-    sch = amb["SCHEDA"]
-    tw = float(amb["TRAM_G"]) if p["TRAM"] == "standard" else {"maggiorata": 1500, "ribaltamento": 1300, "cernita": 1200, "enoveneta": 1800, "cma": 1500}[p["TRAM"]]
-    tlp = tl * math.cos(math.radians(amin))
+    tlp = tl * math.cos(minimo)
     vt.rett(-400, -tw / 2, tlp, tw / 2, "MACCHINA")
-    carr = float(sch["I_ingombro_largo"]) - 75 if p["CAV"] != "fisso_piedini" else W + 600   # ingombro in larghezza della scheda 2024
     for xr in (-200.0, base_l - 100):
         for sg in (-1, 1):
             vt.cerchio((xr, sg * carr / 2), rr / 2, "MACCHINA")
-    vt.quota((-120, wt / 2), (Lp + 120, wt / 2), 6, "%d" % round(Lp + 240))
-    vt.quota((Lp + 300, -wt / 2), (Lp + 300, wt / 2), -4, "%d" % wt)
-    vt.quota((-400, -tw / 2), (-400, tw / 2), 6, "%d" % tw)
-    vt.quota((base_l + 200, -carr / 2), (base_l + 200, carr / 2), -4, "%d" % carr)
+    vt.quota((-120, wt / 2), (Lp + 120, wt / 2), (semilarghezza_pianta - wt / 2) / s + 5, "%d" % round(Lp + 240),
+             riferimenti=((-120, max(tw, wt) / 2), (Lp + 120, wt / 2)))
+    vt.quota((Lp + 120, -wt / 2), (Lp + 120, wt / 2), -6, "%d" % wt, lato_testo=-1)
+    vt.quota((-400, -tw / 2), (-400, tw / 2), 7, "%d" % tw)
+    rx = base_l - 100
+    if tw >= carr:
+        rx = max(rx, tlp)
+    vt.quota((Lp + 120, -carr / 2), (Lp + 120, carr / 2), -17, "%d" % carr,
+             riferimenti=((rx, -carr / 2), (rx, carr / 2)), lato_testo=-1)
     # tabella dati a destra
-    sch = amb["SCHEDA"]
     dati = [["Larghezza palette", "%d mm" % W], ["Larghezza telaio", "%d mm" % (W + 70)], ["Interasse", "%d mm" % I],
             ["H scarico", "%d - %d mm" % (hmin, hmax)], ["Inclinazione", "%.1f° - %.1f°" % (amin, amax)],
-            ["Motore", "%s kW %s" % (amb["KWT"], amb["MOT"].get("riduttore", ""))], ["Tramoggia", dict(TRAMOGGE)[p["TRAM"]][:34]],
-            ["Cavalletto", dict(CAVALLETTI)[p["CAV"]][:34]], ["Quadro", {"inverter": "inverter", "nessuno": "senza quadro"}.get(p["QUADRO"], "ON-OFF")],
+            ["Motore", "%s kW %s" % (amb["KWT"], amb["MOT"].get("riduttore", ""))], ["Tramoggia", dict(TRAMOGGE)[p["TRAM"]]],
+            ["Cavalletto", dict(CAVALLETTI)[p["CAV"]]], ["Quadro", {"inverter": "inverter", "nessuno": "senza quadro"}.get(p["QUADRO"], "ON-OFF")],
             ["Sgancio rapido", "si" if p["SGANCIO"] else "no"],
             ["Moduli fondo", " + ".join("%dx%d" % (v_, k_) for k_, v_ in sorted(amb["MOD"].items(), reverse=True) if v_) +
              (" (mancano %d)" % amb["RESTO"] if amb["RESTO"] else "")],
             ["Ingombro in larghezza", "%s mm (scheda 2024)" % sch["I_ingombro_largo"]], ["Peso scheda 2024", "%s kg (taglia %s)" % (sch["peso_kg"], sch["I"])], ["Portata", "%s m3/h" % amb["PORT"]]]
-    f.tabella(278, 282, [("Dato", 40), ("Valore", 88)], dati, h=4.6, testo_h=2.1, layer="3TESTO", titolo="DATI DELLA CONFIGURAZIONE")
-    f.testo((282, 60), "Disegno generato dalle regole: misure da verificare prima della produzione.", 1.8, "3TESTO")
+    f.tabella(258, 270, [("Dato", 49), ("Valore", 97)], dati, h=5.4, titolo="DATI DELLA CONFIGURAZIONE",
+              intestazione=False, valori_misti=(1,))
+    f.nota()
     return f
 
 
 def _foglio_distinta(dis, righe, campi):
-    per = 50
-    pezzi = [righe[i:i + per] for i in range(0, len(righe), per)] or [[]]
-    for k, blocco in enumerate(pezzi):
-        f = dis.foglio("Distinta %d" % (k + 1), 420.0, 297.0)
-        f.cornice(dict(campi, SCALA="-"))
-        rows = []
-        for r in blocco:
-            q = r["qta"]
-            rows.append([r["pos"], r["codice"] or "(da trovare)", r["descrizione"], r["um"], ("%g" % q).replace(".", ",") if isinstance(q, (int, float)) else q,
-                         "" if r["prezzo"] is None else ("%.2f" % r["prezzo"]).replace(".", ","), r["stato"]])
-        f.tabella(15, 282, [("Pos", 8), ("Codice", 30), ("Descrizione", 120), ("UM", 8), ("Q.ta", 12), ("Prezzo", 16), ("Stato", 22)],
-                  rows, h=4.6, testo_h=2.0, titolo="DISTINTA %s (%d di %d)" % (campi["CODICE"], k + 1, len(pezzi)))
-    return dis
+    return dis.distinta(righe, campi)

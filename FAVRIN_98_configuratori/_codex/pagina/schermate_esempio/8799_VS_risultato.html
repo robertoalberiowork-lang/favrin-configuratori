@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Configuratore vasche</title><style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:0;background:#f4f5f7;color:#1d2733}
+header{background:#365f91;color:#fff;padding:10px 18px;font-size:18px}
+main{display:flex;gap:16px;padding:14px;align-items:flex-start;flex-wrap:wrap}
+form{background:#fff;padding:12px 14px;border-radius:6px;width:330px;box-shadow:0 1px 3px #0002}
+fieldset{border:1px solid #d6dbe3;border-radius:5px;margin:0 0 10px;padding:6px 10px}
+legend{font-weight:600;color:#365f91}
+label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:4px 0;font-size:13px}
+input,select{width:120px;padding:2px 4px;font-size:13px}
+input[type=checkbox]{width:auto}
+button{background:#365f91;color:#fff;border:0;padding:8px 18px;border-radius:4px;font-size:15px;cursor:pointer;width:100%}
+section{background:#fff;padding:12px 16px;border-radius:6px;box-shadow:0 1px 3px #0002;flex:1;min-width:560px}
+h2{margin:4px 0 8px;font-size:18px} h3{margin:14px 0 6px;font-size:15px;color:#365f91}
+table{border-collapse:collapse;font-size:12.5px;width:100%}
+td,th{border-bottom:1px solid #e3e6eb;padding:3px 6px;text-align:left;vertical-align:top}
+th{background:#eef1f6} td.n{text-align:right;white-space:nowrap}
+.box{display:flex;gap:10px;flex-wrap:wrap}
+.k{background:#eef1f6;border-radius:5px;padding:8px 12px;min-width:150px}
+.k b{display:block;font-size:20px}
+.avv{background:#fff4d6;border-left:4px solid #e0a800;padding:6px 10px;margin:4px 0;font-size:13px}
+.confermato{color:#1b7a2e}.dedotto{color:#1d2733}.da_confermare{color:#b36b00}.da_trovare{color:#c0392b;font-weight:600}
+pre{background:#f7f8fa;border:1px solid #e3e6eb;padding:8px;white-space:pre-wrap;font-size:12.5px}
+img{max-width:100%;border:1px solid #d6dbe3}
+small{color:#5b6573}
+</style></head><body><header>FAVRIN · configuratore vasche VS e VSS <small>(FAVRIN_99, prova)</small></header><main><form method="get" action="/configura">
+<fieldset><legend>Vasca</legend>
+<label title="VSA e VSB: misure del listino 2026; VSS: su misura">Serie<select name="serie"><option value="VSS" selected="">VSS</option><option value="VSA">VSA</option><option value="VSB">VSB</option></select></label>
+<label title="sezione della griglia chiusa proposta (larghezza x sponde); 'libera' = fuori griglia, misure a mano">Sezione VSS (griglia)<select name="sezione"><option value="libera">libera</option><option value="VSA 2450x2060/1000">VSA 2450x2060/1000</option><option value="VSB 2000x1650/900">VSB 2000x1650/900</option><option value="S03 2450x2200/1400">S03 2450x2200/1400</option><option value="S04 3000x2400/1600" selected="">S04 3000x2400/1600</option><option value="S05 2500x2500/1600">S05 2500x2500/1600</option><option value="S06 3100x2450/1700 BIC">S06 3100x2450/1700 BIC</option><option value="S07 3000x2300/1400">S07 3000x2300/1400</option><option value="S08 2450x2100/1250">S08 2450x2100/1250</option><option value="S09 2500x2500/1800">S09 2500x2500/1800</option><option value="S10 2900x2400/1850">S10 2900x2400/1850</option><option value="S11 2000x2250/1500">S11 2000x2250/1500</option><option value="S12 3300x2500/1700">S12 3300x2500/1700</option><option value="S13 2500x2800/2000">S13 2500x2800/2000</option><option value="S14 3100x2200/1400">S14 3100x2200/1400</option></select></label>
+</fieldset>
+<fieldset><legend>Misure</legend>
+<label>Lunghezza utile <small>mm</small><input type="number" name="L" value="7000" step="500"></label>
+<label>Larghezza max. base <small>mm</small><input type="number" name="W" value="3000" step="50"></label>
+<label>Altezza sponda lato opposto <small>mm</small><input type="number" name="H_opp" value="2400" step="50"></label>
+<label>Altezza sponda lato scarico <small>mm</small><input type="number" name="H_sc" value="1600" step="50"></label>
+<label>Scarico uva<select name="scarico"><option value="lato" selected="">lato</option><option value="testa">testa</option></select></label>
+<label>Spessore lamiera <small>mm</small><select name="sp"><option value="2.0">2.0</option><option value="2.5" selected="">2.5</option><option value="3.0">3.0</option></select></label>
+</fieldset>
+<fieldset><legend>Coclea</legend>
+<label>Coclee principali<select name="n_coclee"><option value="1" selected="">1</option><option value="2">2</option></select></label>
+<label>Diametro coclea <small>mm</small><select name="d_coclea"><option value="300">300</option><option value="400" selected="">400</option><option value="500">500</option></select></label>
+<label>Motore coclea <small>kW</small><select name="kw"><option value="2.2">2.2</option><option value="3.0">3.0</option><option value="4.0">4.0</option><option value="5.5" selected="">5.5</option><option value="7.5">7.5</option><option value="11.0">11.0</option></select></label>
+<label title="bicoclea: 2 motoriduttori, oppure 1 con trasmissione">Motoriduttori<select name="n_motori"><option value="1" selected="">1</option><option value="2">2</option></select></label>
+<label>Regolazione velocita'<select name="regolazione"><option value="variatore" selected="">variatore</option><option value="inverter">inverter</option><option value="fissa">fissa</option></select></label>
+<label>Coclea antiponte o300<input type="checkbox" name="antiponte"></label>
+<label>Motore antiponte <small>kW</small><select name="kw_antiponte"><option value="2.2" selected="">2.2</option><option value="3.0">3.0</option></select></label>
+</fieldset>
+<fieldset><legend>Dotazioni</legend>
+<label>Chiusino del tunnel<select name="chiusino"><option value="idraulico_pompa" selected="">idraulico_pompa</option><option value="idraulico_centralina">idraulico_centralina</option><option value="manuale">manuale</option><option value="nessuno">nessuno</option></select></label>
+<label>Sponda idraulica lato scarico<input type="checkbox" name="sponda_idr"></label>
+<label title="0 = tutta la lunghezza">Lunghezza sponda idraulica <small>mm</small><input type="number" name="L_sponda" value="0" step="500"></label>
+<label>Protezione antinfortunistica<select name="protezione"><option value="cancello_manuale" selected="">cancello_manuale</option><option value="ribaltamento">ribaltamento</option><option value="nessuna">nessuna</option></select></label>
+<label>Griglia di drenaggio su tunnel<input type="checkbox" name="griglia"></label>
+<label title="no = quasi macchina senza impianto elettrico">Quadro elettrico e CE<input type="checkbox" name="quadro"></label>
+<label title="a prezzo di listino 2026 (non ci sono regole di costo)">Pompa sotto il tunnel<select name="pompa"><option value="nessuna" selected="">nessuna</option><option value="strazzari">strazzari</option><option value="lobi">lobi</option></select></label>
+<label title="a prezzo di listino 2026">Celle di carico (4)<input type="checkbox" name="celle"></label>
+<label title="listino 2026 al metro, sulla lunghezza utile">Bavero antionda<input type="checkbox" name="antionda"></label>
+<label title="telaio rialzato, rinforzi, portelloni: kg di inox in piu'">Carpenteria extra <small>kg</small><input type="number" name="extra_kg" value="0" step="10"></label>
+</fieldset>
+<fieldset><legend>Offerta</legend>
+<label>Quantita'<input type="number" name="quantita" value="1"></label>
+<label>Numero offerta<input type="text" name="offerta" value="esempio"></label>
+<label>Cliente<input type="text" name="cliente" value=""></label>
+</fieldset>
+<input type="hidden" name="_inviato" value="1"><button>Configura</button></form><section><h2>Vasca a coclea VSS L=7000 <small>VSS-7000-3000-2400/1600</small></h2>
+<div class="box">
+<div class="k">Prezzo proposto<b>25.600 €</b><small>offerte simili: prezzo vecchio x costo nuovo / costo vecchio (mediana di 25)</small></div>
+<div class="k">Da costo x ricarico<b>22.600 €</b><small>costo nascosto</small></div>
+<div class="k">Ore stimate<b>135</b><small>officina 131, disegno 4,00</small></div>
+<div class="k">Griglia VSS<b>in griglia</b><small>S04 3000x2400/1600</small></div>
+<div class="k">Tempo di calcolo<b>15.3 s</b></div></div>
+<h3>Costo</h3><table><tbody><tr><th>Voce</th><th>Dettaglio</th><th class="n">Euro</th></tr>
+<tr><td>Commerciali (distinta Onda)</td><td>77 righe, 77 con prezzo d'anagrafica</td><td class="n">•••</td></tr>
+<tr><td>Carpenteria inox</td><td>kg e euro/kg nascosti</td><td class="n">•••</td></tr>
+<tr><td>Lavoro</td><td>135 ore</td><td class="n">•••</td></tr>
+<tr><th colspan="2">Totale costo</th><th class="n">•••</th></tr></tbody></table>
+<h3>Offerte simili usate per il prezzo</h3><table><tbody><tr><th>Offerta</th><th>Cliente</th><th>Misure</th><th class="n">Prezzo</th><th class="n">Costo oggi</th><th class="n">Rapporto costi</th></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W2500 H2800/2000</td><td class="n">33.400</td><td class="n">•••</td><td class="n">1,00</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W3000 H2300/1400</td><td class="n">19.200</td><td class="n">•••</td><td class="n">1,00</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W2500 H2500/1800</td><td class="n">23.300</td><td class="n">•••</td><td class="n">1,00</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L5000 W3000 H2400/1650</td><td class="n">23.000</td><td class="n">•••</td><td class="n">1,01</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2450/1600</td><td class="n">22.200</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2450/1600</td><td class="n">22.200</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2450/1600</td><td class="n">22.200</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W2500 H2250/1500</td><td class="n">33.000</td><td class="n">•••</td><td class="n">1,01</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W3000 H2400/1800</td><td class="n">27.600</td><td class="n">•••</td><td class="n">1,01</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6500 W2500 H2400/1500</td><td class="n">24.200</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L3500 W3000 H3300/2600</td><td class="n">30.000</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W3000 H2450/1700</td><td class="n">24.600</td><td class="n">•••</td><td class="n">0,99</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L3200 W3000 H3560/2800</td><td class="n">37.000</td><td class="n">•••</td><td class="n">0,98</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W2850 H2400/1900</td><td class="n">35.300</td><td class="n">•••</td><td class="n">0,98</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W2500 H2400/1500</td><td class="n">27.200</td><td class="n">•••</td><td class="n">1,02</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W2600 H2900/2000</td><td class="n">39.300</td><td class="n">•••</td><td class="n">0,98</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7400 W2800 H2050/1500</td><td class="n">43.800</td><td class="n">•••</td><td class="n">0,98</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W2450 H2060/1100</td><td class="n">26.800</td><td class="n">•••</td><td class="n">1,02</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2400/1500</td><td class="n">32.400</td><td class="n">•••</td><td class="n">1,02</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W2600 H2950/2000</td><td class="n">41.500</td><td class="n">•••</td><td class="n">1,02</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2900/2150</td><td class="n">33.000</td><td class="n">•••</td><td class="n">0,98</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2300/1500</td><td class="n">19.700</td><td class="n">•••</td><td class="n">1,02</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6000 W3000 H2400/1500</td><td class="n">28.200</td><td class="n">•••</td><td class="n">0,97</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L6500 W2450 H2550/1900</td><td class="n">21.600</td><td class="n">•••</td><td class="n">1,03</td></tr>
+<tr><td>offerta nascosta</td><td>cliente nascosto</td><td>L7000 W2500 H2200/1300</td><td class="n">31.600</td><td class="n">•••</td><td class="n">0,97</td></tr>
+</tbody></table>
+<h3>Voci del listino 2026</h3><table><tbody><tr><th>Voce</th><th class="n">Q.ta</th><th class="n">Prezzo</th><th class="n">Importo</th></tr>
+<tr><td>Protezione antinfortunistica mobile manuale "a cancello" con microinteruttore di sicurezza + Dichiarazione di </td><td class="n">1,00</td><td class="n">1.350</td><td class="n">1.350</td></tr>
+</tbody></table><small>vasca su misura (VSS): la base non e' a listino, le righe sono solo le voci accessorie del listino 2026</small>
+<h3>Disegno</h3><img src="/file?n=VSS-7000-3000-2400_1600_esempio.png"><br><a href="/file?n=VSS-7000-3000-2400_1600_esempio.dxf">Scarica il DXF</a> <small>percorso del file</small>
+<h3>Testo d'offerta</h3><pre>N°01 Convogliatore a coclea per Uva interamente realizzato in AISI304 con le seguenti caratteristiche:
+Lunghezza utile: 7000 mm.
+Larghezza max. base 3000 mm.
+Altezza sponde 2400 / 1600 mm. (lato scarico)
+Scarico su un lato L=7000 mm.
+Volume utile: 19,5 mc
+Carpenteria in lam. Sp. 2,5 e tubo 50x50 e 100x50
+Coclea ø400 p400 con tubo ø114 priva di supporti intermedi ma con profilo antiusura
+Motovariariduttore ad assi ortogonali 380 V. da 5,5 kW. con variatore di velocità meccanico
+Protezione antinfortunistica mobile tramite arganello manuale e microinteruttore di sicurezza
+Chiusino azionato idraulicamente tramite pompa a comando manuale
+Dichiarazione di incorporazione per quasi macchina (senza impianto elettrico)
+€ 25.600,00 + IVA</pre>
+<h3>Distinta commerciali</h3><table><tbody><tr><th>Pos</th><th>Gruppo</th><th>Codice</th><th>Descrizione</th><th class="n">Q.ta</th><th class="n">Prezzo</th><th class="n">Importo</th><th>Stato</th><th>Fonte del prezzo</th></tr>
+<tr><td>1</td><td>1 Motorizzazione</td><td>MMEIE3-5.5KW</td><td>ME IE3 5,5 KW (motore elettrico)</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>2</td><td>1 Motorizzazione</td><td>MR-B123-0004</td><td>RID B123SC-I=54.3-PAM112 B5-B3</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>3</td><td>1 Motorizzazione</td><td>MV-SF050-0001</td><td>VAR SF50-E=PAM112 B5-U=PAM112 B5-B5 -COMPA</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>4</td><td>1 Motorizzazione</td><td>TR-0018-R3</td><td>MOT. VS. B123 NO FLANGIA ø114</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>5</td><td>1 Motorizzazione</td><td>MR-B123-FC</td><td>FLANGIA USCITA FC PER B123</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>6</td><td>1 Motorizzazione</td><td>9000B</td><td>RASAMENTO RALLE MOTORIZZAZIONE VASCHE</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>7</td><td>1 Motorizzazione</td><td>9000C</td><td>RONDELLA DI BLOCCAGGIO MOTORE</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>8</td><td>1 Motorizzazione</td><td>MP-0097</td><td>GUARNIZ. MOT. VASCHE 2012</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>9</td><td>1 Motorizzazione</td><td>MC-AT-0001</td><td>ANELLO TENUTA VITON 65/90/10</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>10</td><td>1 Motorizzazione</td><td>9000A-R2</td><td>FLANGIA ALBERO VASCHE SP. 10.0</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>11</td><td>1 Motorizzazione</td><td>MC-B-0003</td><td>RALLA IGUS XTM 6290-020</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>12</td><td>1 Motorizzazione</td><td>M-C-18-000-00</td><td>CHIAVETTA 18*250*11.0</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>13</td><td>1 Motorizzazione</td><td>TO-FL-0004</td><td>FLANGIA VASCHE ø300 SP20.0 B103-123</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>14</td><td>1 Motorizzazione</td><td>MC-I-0014</td><td>NIPLES 1/4" - 1/4"</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>15</td><td>2 Coclea principale</td><td>TI304-114-040</td><td>TUBO INOX 304 D. 114.3*4.0</td><td class="n">8</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>16</td><td>2 Coclea principale</td><td>C-4040-114-SX-</td><td>COCLEA 400*400*114 SX SP.  7 / 4 AISI304</td><td class="n">8</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>17</td><td>2 Coclea principale</td><td>MP-0001-R1</td><td>POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30</td><td class="n">8</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>18</td><td>2 Coclea principale</td><td>GU-0001-R5</td><td>GIUNZIONE ALBERO D114 SENZA SUPPORTO</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>19</td><td>3 Tunnel e chiusino</td><td>VS-0007-R3</td><td>KIT. CHIUSINO D400 MANUALE VS</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>20</td><td>3 Tunnel e chiusino</td><td>9001AN</td><td>LAMIERA PARASPRUZZI VS.</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>21</td><td>3 Tunnel e chiusino</td><td>9001AO-R2</td><td>STAFFA CILINDRO CHIUSINO VS.</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>22</td><td>3 Tunnel e chiusino</td><td>9001AP-R3</td><td>STAFFA CILINDRO CHIUSINO VS.</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>23</td><td>3 Tunnel e chiusino</td><td>9001AQ</td><td>SEMIFLANGIA GUARN CHIUSINO T500</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>24</td><td>3 Tunnel e chiusino</td><td>9001I</td><td>STAFFA SUPPORTO POMPA VS.</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>25</td><td>3 Tunnel e chiusino</td><td>K-CA5580</td><td>CHIUSINO VASCA - COPERCHIO T/500</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="da_confermare">da confermare</td><td>fonte nascosta</td></tr>
+<tr><td>26</td><td>3 Tunnel e chiusino</td><td>K-GZ-18P</td><td>CHIUSINO VASCA - GUARNIZIONE T/500</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>27</td><td>3 Tunnel e chiusino</td><td>K-TLA5M61</td><td>CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>28</td><td>3 Tunnel e chiusino</td><td>TO-PE-0001-R1</td><td>PERNO ø20  L.140 AISI304 PORTA IDR.</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>29</td><td>3 Tunnel e chiusino</td><td>TO-PE-0002-R1</td><td>PERNO ø20  L.155 PORTA IDR.</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>30</td><td>3 Tunnel e chiusino</td><td>MC-I-0005</td><td>POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>31</td><td>3 Tunnel e chiusino</td><td>TRA-LM-0011</td><td>TUNNEL VS D400</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>32</td><td>3 Tunnel e chiusino</td><td>TRA-LM-0013</td><td>BANDELLA PARASPRUZZI VASCHE D400</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>33</td><td>3 Tunnel e chiusino</td><td>TRA-LM-0012</td><td>LAM SUP TUNNEL VS D400</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>34</td><td>3 Tunnel e chiusino</td><td>VS-0026</td><td>CILINDRO IDRAULICO CHIUSINO VASCA UVA D40</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="da_confermare">da confermare</td><td>fonte nascosta</td></tr>
+<tr><td>35</td><td>3 Tunnel e chiusino</td><td>MC-I-0063</td><td>TUBO 1/4 R2</td><td class="n">3,4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>36</td><td>3 Tunnel e chiusino</td><td>9001BN</td><td>STAFFA CHIUSINO VS</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>37</td><td>6 Protezione a cancello</td><td>VS-0020-R1</td><td>KIT CANCELLO MANUALE VS L=7000</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="confermato">confermato</td><td>fonte nascosta</td></tr>
+<tr><td>38</td><td>6 Protezione a cancello</td><td>9001AD</td><td>SUPPORTO CARRUCOLA LUNGO CANC VS</td><td class="n">3</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>39</td><td>6 Protezione a cancello</td><td>9001AE</td><td>FIANCO CANCELLO</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>40</td><td>6 Protezione a cancello</td><td>9001AF</td><td>SUPPORTO ARGANELLO CANC VS</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>41</td><td>6 Protezione a cancello</td><td>9001AH</td><td>STAFFA MICRO CANC VS</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>42</td><td>6 Protezione a cancello</td><td>9001AI</td><td>SUPPORTO CARRUCOLA CORTO CANC VS</td><td class="n">3</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>43</td><td>6 Protezione a cancello</td><td>9001R</td><td>STAFFA MIRCO FISSO CANCELLO MANUALE</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>44</td><td>6 Protezione a cancello</td><td>9001T</td><td>SQUADRETTA STAFFA ARGANELLO</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>45</td><td>6 Protezione a cancello</td><td>MC-0077</td><td>ARGANELLO GOLIATH 4AF4 CE</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>46</td><td>6 Protezione a cancello</td><td>MP-0041</td><td>RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21</td><td class="n">5</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>47</td><td>6 Protezione a cancello</td><td>MP-0042</td><td>RUOTA PVC CANC VASCA ø59X33</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>48</td><td>6 Protezione a cancello</td><td>TO-PE-0015</td><td>PERNO RUOTA CANC. MAN. VS.</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>49</td><td>6 Protezione a cancello</td><td>TRA-LM-0036</td><td>GUIDA CANC VS 65X35X1000</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>50</td><td>6 Protezione a cancello</td><td>TRA-LM-0114</td><td>FINECORSA GUIDA CANCELLO MANUALE VS</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>51</td><td>6 Protezione a cancello</td><td>TRA-LM-0115</td><td>RINFORZO RUOTE CANCELLO VS</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>52</td><td>6 Protezione a cancello</td><td>TRA-LM-0116</td><td>RINFORZO RUOTE CANCELLO VS</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>53</td><td>6 Protezione a cancello</td><td>TRA-TU-0005</td><td>TUBO RUOTA CANC MAN VS</td><td class="n">6</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>54</td><td>6 Protezione a cancello</td><td>TRA-TU-0134-R</td><td>CANCELLO VS L=7000</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>55</td><td>6 Protezione a cancello</td><td>MC-TR-0080</td><td>FUNE INOX. ø 4.0 BIX3</td><td class="n">19</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>56</td><td>7 Quadro elettrico</td><td>ME-0001</td><td>SENSORE FINE CORSA (ART.FR692-D2)</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>57</td><td>8 Viteria</td><td>V-00049</td><td>RONDELLA PIANA M12 INOX</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>58</td><td>8 Viteria</td><td>V-00007</td><td>DADO MEDIO M14 INOX</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>59</td><td>8 Viteria</td><td>V-00050</td><td>RONDELLA PIANA M14 INOX</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>60</td><td>8 Viteria</td><td>V-00122</td><td>VITE A2-70 TE M14*70 UNI 5737 (GPF)</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>61</td><td>8 Viteria</td><td>V-00105</td><td>VITE A2-70 TE M12*30 UNI 5739 (GF)</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>62</td><td>8 Viteria</td><td>V-00047</td><td>RONDELLA PIANA M8 INOX</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>63</td><td>8 Viteria</td><td>V-00082</td><td>VITE A2-70 TE M8*35 UNI 5739 (GF)</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>64</td><td>8 Viteria</td><td>V-00183</td><td>INSERTO ESAG. INOX M8 TESTA RID</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>65</td><td>8 Viteria</td><td>V-00323</td><td>SEGER PER ESTERNI D.20 INOX</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>66</td><td>8 Viteria</td><td>V-00091</td><td>VITE A2-70 TE M10*25 UNI 5739 (GF)</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>67</td><td>8 Viteria</td><td>V-00005</td><td>DADO MEDIO M10 INOX</td><td class="n">7</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>68</td><td>8 Viteria</td><td>V-00048</td><td>RONDELLA PIANA M10 INOX</td><td class="n">8</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>69</td><td>8 Viteria</td><td>V-00001</td><td>DADO MEDIO M4 INOX</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>70</td><td>8 Viteria</td><td>V-00004</td><td>DADO MEDIO M8 INOX</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>71</td><td>8 Viteria</td><td>V-00084</td><td>VITE A2-70 TE M8*45 UNI 5739 (GF)</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>72</td><td>8 Viteria</td><td>V-00094</td><td>VITE A2-70 TE M10*40 UNI 5739 (GF)</td><td class="n">6</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>73</td><td>8 Viteria</td><td>V-00191</td><td>VITE A2-70 TCEI M4*35 ISO 4762</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>74</td><td>8 Viteria</td><td>V-00367</td><td>VITE A2-70 TSEI M4*25 UNI 5933 (GF)</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>75</td><td>8 Viteria</td><td>V-00188</td><td>MORSETTO PER FUNI INOX A4 5 8216</td><td class="n">4</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>76</td><td>8 Viteria</td><td>V-00189</td><td>ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828</td><td class="n">2</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+<tr><td>77</td><td>9 Servizi</td><td>SERVIZIO</td><td>Servizi: laser c/l, viteria e varie</td><td class="n">1</td><td class="n">•••</td><td class="n">•••</td><td class="dedotto">dedotto</td><td>fonte nascosta</td></tr>
+</tbody></table></section></main></body></html>

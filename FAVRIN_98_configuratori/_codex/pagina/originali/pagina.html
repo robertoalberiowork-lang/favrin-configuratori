@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuratori Favrin</title>
+<style>
+:root{--fondo:#f4f5f7;--carta:#fff;--testo:#1d2430;--tenue:#5d6878;--linea:#d8dce3;--blu:#1f4e8c;--blu2:#e8eef8;
+--verde:#2f7d32;--giallo:#a86b00;--rosso:#b3261e;--grigio:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 "Segoe UI",Arial,sans-serif;background:var(--fondo);color:var(--testo)}
+header{background:var(--blu);color:#fff;padding:10px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header h1{font-size:18px;margin:0;font-weight:600}
+header select{font-size:14px;padding:4px 6px}
+header .nota{font-size:12px;opacity:.85}
+main{display:grid;grid-template-columns:330px 1fr;gap:14px;padding:14px;max-width:1700px;margin:auto}
+@media (max-width:900px){main{grid-template-columns:1fr}}
+.pannello{background:var(--carta);border:1px solid var(--linea);border-radius:6px;padding:12px}
+fieldset{border:1px solid var(--linea);border-radius:5px;margin:0 0 10px;padding:6px 10px 8px}
+legend{font-weight:600;color:var(--blu);font-size:13px}
+label{display:block;margin:6px 0 2px;font-size:12.5px;color:var(--tenue)}
+input[type=text],input[type=number],select{width:100%;padding:5px 6px;border:1px solid var(--linea);border-radius:4px;font-size:14px}
+.si_no{display:flex;align-items:center;gap:6px;margin-top:6px}
+.si_no label{margin:0;color:var(--testo);font-size:13.5px}
+button{background:var(--blu);color:#fff;border:0;border-radius:4px;padding:8px 14px;font-size:14px;cursor:pointer}
+button.secondario{background:var(--blu2);color:var(--blu)}
+button:disabled{opacity:.5}
+.schede{display:flex;gap:4px;border-bottom:1px solid var(--linea);margin-bottom:10px;flex-wrap:wrap}
+.schede button{background:none;color:var(--tenue);border-radius:4px 4px 0 0;padding:7px 12px}
+.schede button.attiva{background:var(--blu2);color:var(--blu);font-weight:600}
+.riepilogo{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:10px}
+.cifra{background:var(--fondo);border-radius:5px;padding:8px 10px}
+.cifra b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+.cifra span{font-size:12px;color:var(--tenue)}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{border-bottom:1px solid var(--linea);padding:4px 6px;text-align:left;vertical-align:top}
+th{background:var(--fondo);position:sticky;top:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stato{font-size:11px;padding:1px 6px;border-radius:9px;white-space:nowrap}
+.s-confermato{background:#e3f1e4;color:var(--verde)}.s-dedotto{background:#e8eef8;color:var(--blu)}
+.s-da.confermare{background:#fdf1dc;color:var(--giallo)}.s-da_confermare{background:#fdf1dc;color:var(--giallo)}
+.s-da_trovare{background:#fbe4e2;color:var(--rosso)}.s-stima{background:#eee;color:var(--grigio)}
+.avvisi{background:#fdf6e7;border:1px solid #f0d9a8;border-radius:5px;padding:6px 10px;margin-bottom:10px;font-size:13px}
+.avvisi li{margin:2px 0}
+pre{white-space:pre-wrap;background:var(--fondo);padding:10px;border-radius:5px;font:13.5px/1.5 "Segoe UI",Arial,sans-serif}
+.fogli img{width:100%;border:1px solid var(--linea);background:#fff;margin-bottom:10px}
+.miniature{display:flex;gap:6px;margin-bottom:8px;flex-wrap:wrap}
+.miniature button{font-size:12px;padding:4px 9px}
+.vuoto{color:var(--tenue);padding:40px;text-align:center}
+.attesa{color:var(--blu);font-weight:600}
+.scarica a{margin-right:12px}
+.piccolo{font-size:12px;color:var(--tenue)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Configuratori Favrin</h1>
+  <label style="color:#fff;margin:0">Famiglia <select id="famiglia"></select></label>
+  <span class="nota">FAVRIN_98 · prova su questo PC · prezzi: listino 2026 e anagrafica Onda</span>
+</header>
+<main>
+  <section class="pannello">
+    <form id="modulo" onsubmit="configura();return false"></form>
+    <button id="vai" onclick="configura()">Configura</button>
+    <span id="stato" class="piccolo"></span>
+  </section>
+  <section class="pannello" id="risultato"><div class="vuoto">Scegli la famiglia, inserisci le misure e premi Configura.</div></section>
+</main>
+<script>
+let PARAM=[], R=null, SCHEDA='disegno';
+const $=s=>document.querySelector(s);
+const euro=v=>v==null?'':Number(v).toLocaleString('it-IT',{minimumFractionDigits:0,maximumFractionDigits:0})+' €';
+const num=v=>v==null?'':Number(v).toLocaleString('it-IT',{maximumFractionDigits:2});
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+async function avvio(){
+  const f=await (await fetch('/api/famiglie')).json();
+  $('#famiglia').innerHTML=f.map(x=>`<option value="${x.sigla}" ${x.disponibile?'':'disabled'}>${esc(x.nome)}${x.disponibile?'':' (non disponibile)'}</option>`).join('');
+  $('#famiglia').onchange=caricaParametri;
+  caricaParametri();
+}
+async function caricaParametri(){
+  const d=await (await fetch('/api/parametri?f='+$('#famiglia').value)).json();
+  PARAM=d.parametri; const gruppi={};
+  PARAM.forEach(p=>{(gruppi[p.gruppo]=gruppi[p.gruppo]||[]).push(p)});
+  $('#modulo').innerHTML=Object.entries(gruppi).map(([g,ps])=>`<fieldset><legend>${esc(g)}</legend>${ps.map(campo).join('')}</fieldset>`).join('');
+  $('#risultato').innerHTML='<div class="vuoto">Inserisci le misure e premi Configura.</div>';
+}
+function campo(p){
+  const id='p_'+p.nome, aiuto=p.aiuto?` title="${esc(p.aiuto)}"`:'' , u=p.unita?` (${esc(p.unita)})`:'';
+  if(p.tipo==='si_no') return `<div class="si_no"${aiuto}><input type="checkbox" id="${id}" ${p.predefinito?'checked':''}><label for="${id}">${esc(p.etichetta)}</label></div>`;
+  if(p.tipo==='scelta'){
+    const op=(p.ammessi||[]).map(a=>Array.isArray(a)?a:[a,a]).map(([v,l])=>`<option value="${esc(v)}" ${String(v)===String(p.predefinito)?'selected':''}>${esc(l)}</option>`).join('');
+    return `<label for="${id}"${aiuto}>${esc(p.etichetta)}${u}</label><select id="${id}">${op}</select>`;
+  }
+  const t=(p.tipo==='intero'||p.tipo==='decimale')?'number':'text';
+  const lim=(p.minimo!=null?` min="${p.minimo}"`:'')+(p.passo?` step="${p.passo}"`:'');
+  return `<label for="${id}"${aiuto}>${esc(p.etichetta)}${u}</label><input type="${t}" id="${id}" value="${esc(p.predefinito)}"${lim}>`;
+}
+function valori(){
+  const o={}; PARAM.forEach(p=>{const e=$('#p_'+p.nome); o[p.nome]=p.tipo==='si_no'?e.checked:e.value}); return o;
+}
+let T_COMPILA=null;   // primo campo toccato: misura il tempo della persona fino al clic, per il registro
+document.addEventListener('input',e=>{if(T_COMPILA===null&&e.target.id&&e.target.id.startsWith('p_'))T_COMPILA=performance.now()});
+document.addEventListener('change',e=>{if(T_COMPILA===null&&e.target.id&&e.target.id.startsWith('p_'))T_COMPILA=performance.now()});
+async function configura(){
+  $('#vai').disabled=true; $('#stato').innerHTML='<span class="attesa">calcolo e disegno in corso...</span>';
+  const t0=performance.now();
+  const compila=T_COMPILA===null?null:Math.round((t0-T_COMPILA)/1000); T_COMPILA=null;
+  try{
+    const r=await fetch('/api/configura',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({famiglia:$('#famiglia').value,parametri:valori(),secondi_compilazione:compila})});
+    R=await r.json();
+    if(R.errore){$('#risultato').innerHTML=`<div class="avvisi">Errore: ${esc(R.errore)}</div>`;return}
+    $('#stato').textContent=`fatto in ${((performance.now()-t0)/1000).toFixed(1)} s`;
+    mostra();
+  }finally{$('#vai').disabled=false}
+}
+function mostra(){
+  const c=R.copertura, l=R.listino;
+  const cop=Object.entries(c.per_stato).map(([k,v])=>`<span class="stato s-${k.replace(' ','_')}">${v} ${esc(k)}</span>`).join(' ');
+  let h=`<h2 style="margin:0 0 6px;font-size:17px">${esc(R.titolo)} <span class="piccolo">${esc(R.codice_macchina)}</span></h2>`;
+  h+=`<div class="riepilogo">
+   ${l.totale!=null?`<div class="cifra"><b>${euro(l.totale)}</b><span>listino 2026 lordo</span></div>`:""}
+   ${l.netto_foglio!=null?`<div class="cifra"><b>${euro(l.netto_foglio)}</b><span>netto con lo sconto del foglio (${num(l.sconto_foglio_pct)}%)</span></div>`:""}
+   <div class="cifra"><b>${euro(R.costo_acquisto)}</b><span>acquisti da distinta (prezzi Onda)</span></div>
+   <div class="cifra"><b>${num(R.ore_stimate)} h</b><span>ore stimate, ${euro(R.costo_lavoro)} a ${num(R.tariffa_oraria)} €/h</span></div>
+   <div class="cifra"><b>${euro(R.costo_totale)}</b><span>costo acquisti + lavoro</span></div>`+
+   (R.prezzo_stimato&&R.prezzo_stimato.valore?`<div class="cifra"><b>${euro(R.prezzo_stimato.valore)}</b><span>prezzo stimato: ${esc(R.prezzo_stimato.metodo||'')}</span></div>`:'')+`</div>`;
+  if(R.avvisi&&R.avvisi.length) h+=`<div class="avvisi"><b>Da sapere</b><ul style="margin:4px 0 0 18px;padding:0">${R.avvisi.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div>`;
+  h+=`<div class="schede">${[['disegno','Disegno'],['distinta','Distinta ('+c.righe+' righe)'],['prezzo','Prezzo e costi'],['testo',"Testo d'offerta"]].map(([k,t])=>`<button class="${SCHEDA===k?'attiva':''}" onclick="SCHEDA='${k}';mostra()">${t}</button>`).join('')}</div>`;
+  h+=`<div class="scarica piccolo">Scarica: <a href="${R.url_dxf}">DXF (AutoCAD)</a><a href="${R.url_csv}">distinta CSV</a><a href="${R.url_testo}">testo TXT</a> · copertura: ${cop}</div><br>`;
+  if(SCHEDA==='disegno'){
+    h+=`<div class="miniature">${R.url_png.map((u,i)=>`<button class="secondario" onclick="document.getElementById('f${i}').scrollIntoView()">Foglio ${i+1}</button>`).join('')}</div>`;
+    h+=`<div class="fogli">${R.url_png.map((u,i)=>`<img id="f${i}" src="${u}?t=${Date.now()}" alt="foglio ${i+1}">`).join('')}</div>`;
+  }else if(SCHEDA==='distinta'){
+    h+=`<div style="max-height:70vh;overflow:auto"><table><thead><tr><th>Pos</th><th>Gruppo</th><th>Codice</th><th>Descrizione</th><th>UM</th><th>Q.tà</th><th>Prezzo</th><th>Importo</th><th>Stato</th><th>Fonte</th></tr></thead><tbody>`+
+      R.distinta.map(r=>`<tr><td>${r.pos}</td><td>${esc(r.gruppo)}</td><td>${esc(r.codice)||'<i class="piccolo">manca</i>'}</td><td>${esc(r.descrizione)}</td><td>${esc(r.um)}</td><td class="n">${num(r.qta)}</td><td class="n">${r.prezzo==null?'':num(r.prezzo)}</td><td class="n">${r.importo==null?'':num(r.importo)}</td><td><span class="stato s-${r.stato.replace(' ','_')}">${esc(r.stato)}</span></td><td class="piccolo">${esc(r.fonte)}${r.fonte_prezzo?'<br>'+esc(r.fonte_prezzo):''}</td></tr>`).join('')+
+      `</tbody><tfoot><tr><th colspan="7">Totale acquisti con prezzo</th><th class="n">${num(R.costo_acquisto)}</th><th colspan="2"></th></tr></tfoot></table></div>`;
+  }else if(SCHEDA==='prezzo'){
+    h+=`<table><thead><tr><th>Voce del listino 2026</th><th>Q.tà</th><th>Prezzo</th><th>Importo</th></tr></thead><tbody>`+
+      l.righe.map(r=>`<tr><td>${esc(r.voce||r.descrizione||r.codice)}</td><td class="n">${num(r.qta)}</td><td class="n">${num(r.prezzo)}</td><td class="n">${num(r.importo)}</td></tr>`).join('')+
+      `<tr><th>Totale lordo${l.quantita>1?' (x'+l.quantita+')':''}</th><th></th><th></th><th class="n">${num(l.totale)}</th></tr></tbody></table>`;
+    if(l.per_canale&&l.per_canale.length) h+=`<h3 style="font-size:14px">Come nelle offerte 2024-2026 (rapporto mediano offerta / listino lordo)</h3><table><tr><th>Canale</th><th>Rapporto</th><th>Prezzo</th><th>Voci</th><th>Nota</th></tr>`+
+      l.per_canale.map(c=>`<tr><td>${esc(c.canale)}</td><td class="n">${num(c.rapporto)}</td><td class="n">${euro(c.prezzo)}</td><td class="n">${esc(c.voci)}</td><td class="piccolo">${esc(c.nota)}</td></tr>`).join("")+`</table><p class="piccolo">Dato misurato sulle offerte passate, non una regola di sconto.</p>`;
+    if(l.note&&l.note.length) h+=`<p class="piccolo">${l.note.map(esc).join('<br>')}</p>`;
+    const k=R.confronto_consuntivi;
+    if(k) h+=`<h3 style="font-size:14px">Confronto con le commesse ${esc(R.famiglia)} 2021-2026 (${k.commesse} commesse ondaiQ)</h3><table><tr><th></th><th>mediana</th><th>25%</th><th>75%</th></tr>`+
+      [['Materiali (movimenti)',k.materiali],['Lavoro (rapportini)',k.rapportini],['Servizi',k.servizi],['Venduto',k.venduto]].filter(x=>x[1]).map(([t,v])=>`<tr><td>${t}</td><td class="n">${euro(v.mediana)}</td><td class="n">${euro(v.p25)}</td><td class="n">${euro(v.p75)}</td></tr>`).join('')+`</table>`;
+  }else{
+    h+=`<button class="secondario" onclick="navigator.clipboard.writeText(R.testo_offerta);this.textContent='copiato'">Copia il testo</button><pre>${esc(R.testo_offerta)}</pre>`;
+  }
+  $('#risultato').innerHTML=h;
+}
+avvio();
+</script>
+</body>
+</html>

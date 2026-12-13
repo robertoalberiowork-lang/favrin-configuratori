@@ -1,0 +1,880 @@
+{
+ "famiglia": "NU",
+ "nome": "nu_500x5000_opzioni",
+ "codice": "NU-CFG-500x5000",
+ "p": {
+  "W": 500,
+  "I": 5000,
+  "KW": "auto",
+  "QUADRO": "onoff",
+  "TRAM": "maggiorata",
+  "SCIVOLO": "nessuno",
+  "CAV": "idraulico",
+  "SGANCIO": false,
+  "VARIATORE": true,
+  "FONDO": false,
+  "PROBOSCIDE": true,
+  "TENSIONE": false,
+  "RULL": false,
+  "PRODOTTO": "uva intera",
+  "OFFERTA": "",
+  "CLIENTE": ""
+ },
+ "amb": {
+  "W": 500,
+  "I": 5000,
+  "LC": 4000,
+  "MOD": {
+   "3000": 0,
+   "2000": 2,
+   "1500": 0
+  },
+  "RESTO": 0,
+  "TRAM": "maggiorata",
+  "CAV": "idraulico",
+  "CAVL": 5500,
+  "CAVR": {
+   "I_max": 5000,
+   "CAVL": 5500,
+   "cilindro": "NU-0120-R2",
+   "des_cilindro": "CILINDRO IDRAULICO NU L=6000 (ALES 60 STELO 40 CORSA 690)",
+   "stato_cilindro": "confermato",
+   "pompa": "MC-I-0152",
+   "des_pompa": "POMPA MAN.IDR.PAM-T25 - S.E. 25CC LT.3",
+   "stato_pompa": "confermato"
+  },
+  "QUADRO": "onoff",
+  "SGANCIO": false,
+  "SCIVOLO": "nessuno",
+  "KW": 1.5,
+  "VARIATORE": true,
+  "PROBOSCIDE": true,
+  "TAVOLA": {
+   "tavola": "NU-MAC-0044",
+   "W": 500,
+   "I": 5000,
+   "stato": "letta"
+  },
+  "PRODOTTO": "uva intera",
+  "MOT": {
+   "condizione": "KW == 1.5",
+   "kw": 1.5,
+   "pam": "PAM90",
+   "motore": "MMEIE3-1.5KW",
+   "riduttore": "MR-NMRV_P075",
+   "des_riduttore": "RID NMRV_P075-I=25-D=28-B3",
+   "flangia": "MR-FM-NMRV0",
+   "braccio": "MR-NMRV075-B",
+   "taglia": "NMRV075",
+   "stato": "confermato",
+   "quadro": "ME-KB4A",
+   "quadro_A": 4,
+   "stato_quadro": "confermato"
+  },
+  "SCHEDA": {
+   "W": 500,
+   "I": 5000,
+   "C_lunghezza": 5330,
+   "D_h_scarico": "2035-3350",
+   "E_altezza_max": 4005,
+   "I_ingombro_largo": 2225,
+   "L_largo": 620,
+   "N_telaio": 570,
+   "peso_kg": 380,
+   "portata_m3h": 40,
+   "portata_var_m3h": 45,
+   "tramoggia_G": "1200"
+  },
+  "HMIN": 2040,
+  "HMAX": 3354,
+  "KWT": "1,5",
+  "TRAM_G": "1200",
+  "PORT": "40÷45",
+  "TRAM_DES": "Tramoggia maggiorata"
+ },
+ "righe": [
+  {
+   "pos": 1,
+   "codice": "MMEIE3-1.5KW",
+   "descrizione": "MOTORE 1,5 KW PAM90 B5 4 POLI",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 2,
+   "codice": "MR-NMRV_P075",
+   "descrizione": "RID NMRV_P075-I=25-D=28-B3",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 3,
+   "codice": "MR-FM-NMRV0",
+   "descrizione": "FLANGIA ALBERO MOTORE+BUSSOL. PAM90 B5",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 4,
+   "codice": "MR-NMRV075-B",
+   "descrizione": "BRACCIO REAZIONE NMRV075",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 5,
+   "codice": "NU-0131-R3",
+   "descrizione": "KIT CARPENTERIA ANTERIORE NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 6,
+   "codice": "NU-0127-R4",
+   "descrizione": "KIT CARPENTERIA POSTERIORE NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 7,
+   "codice": "",
+   "descrizione": "KIT CENTRALE + CARPENTERIA CENTRALE NU 500 L=5000",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da trovare"
+  },
+  {
+   "pos": 8,
+   "codice": "",
+   "descrizione": "TELAIO NU500 L=5000",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da trovare"
+  },
+  {
+   "pos": 9,
+   "codice": "TFV9003U-R1",
+   "descrizione": "TELAIO CENTRALE NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 10,
+   "codice": "NU-0143-R1",
+   "descrizione": "KIT CARPENTERIA MONTANTE NU",
+   "um": "PZ",
+   "qta": 8,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 11,
+   "codice": "TI304-025025-02",
+   "descrizione": "TUBO INOX QUADRO 304 25*25*2.0",
+   "um": "MT",
+   "qta": 12.0,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 12,
+   "codice": "9003EV",
+   "descrizione": "TAPPO TUBO 25x25",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 13,
+   "codice": "TRA-LM-0043",
+   "descrizione": "FONDO L=2000 NU 500",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 14,
+   "codice": "TRA-LM-0030",
+   "descrizione": "BANDELLA LATERALE L=2000 NU",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 15,
+   "codice": "9003DL",
+   "descrizione": "BANDELLA DI PROTEZIONE NU 500",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 16,
+   "codice": "9003EW",
+   "descrizione": "COPERCHIO FINESTRA LAVAGGIO NU",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 17,
+   "codice": "MP-0810",
+   "descrizione": "GUARNIZIONE IN GOMMA ALIMENTARE PER LAVAGGIO NU",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 18,
+   "codice": "R-GCDIN80",
+   "descrizione": "GIRELLA CIECA DN 80 INOX304",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 19,
+   "codice": "R-GR-DN80",
+   "descrizione": "GUARNIZIONE RACCORDO DN80",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 20,
+   "codice": "",
+   "descrizione": "LAMIERA AISI304 PER PARTICOLARI (servizio a kg)",
+   "um": "KG",
+   "qta": 50,
+   "prezzo": null,
+   "stato": "stima"
+  },
+  {
+   "pos": 21,
+   "codice": "NU-0012-R6",
+   "descrizione": "KIT TAMBURO TIRO NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 22,
+   "codice": "NU-0011-R4",
+   "descrizione": "KIT TAMBURO RINVIO NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 23,
+   "codice": "",
+   "descrizione": "TAPPETO PVC BLU 500X10456",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "stima"
+  },
+  {
+   "pos": 24,
+   "codice": "NU-0128-R1",
+   "descrizione": "KIT RASCHIATORE NU 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 25,
+   "codice": "MC-S-0002",
+   "descrizione": "SUPPORTO CHIUSO UCFL 205 C STAGNO CON PARAOLIO",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 26,
+   "codice": "MP-0306-R1",
+   "descrizione": "GUARNIZ. GOMMA ALIMENTARE PER UCFL 205",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 27,
+   "codice": "MP-0115-R1",
+   "descrizione": "GUARNIZ. IN GOMMA RIGIDA PER TAMBURO ANT",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 28,
+   "codice": "MP-0116",
+   "descrizione": "GUARNIZIONE IN GOMMA ALIMENTARE PER TAMBURO",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 29,
+   "codice": "NU-0082",
+   "descrizione": "KIT CARPENTERIA PIASTRA TIRANTE POSTERIORE",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 30,
+   "codice": "9003DD",
+   "descrizione": "STAFFA TIRANTE ANTERIORE NU",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 31,
+   "codice": "TRA-BF-0006",
+   "descrizione": "BARRA FILETTATA M12 L=110",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 32,
+   "codice": "M-C-08-110-07",
+   "descrizione": "CHIAVETTA 8*110*7.0",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 33,
+   "codice": "9003AP",
+   "descrizione": "LAM POSTERIORE SUPPORTO TAPPETO 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 34,
+   "codice": "9003AT",
+   "descrizione": "LAM ANTERIORE SUPPORTO TAPPETO 500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 35,
+   "codice": "NU-0090-R1",
+   "descrizione": "KIT CARPENTERIA PIASTRA TIRANTE TAMB. ANT.",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 36,
+   "codice": "NU-0091",
+   "descrizione": "KIT CARPENTERIA PIASTRA TIRANTE TAMBURO",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 37,
+   "codice": "MC-S-0024",
+   "descrizione": "SUPPORTO CHIUSO UCF 206 C STAGNO CON PARAOLIO",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 38,
+   "codice": "MP-0204",
+   "descrizione": "GUARNIZ. GOMMA ALIMENTARE PER UCFL 206",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 39,
+   "codice": "V-00004",
+   "descrizione": "DADO MEDIO M8 INOX",
+   "um": "PZ",
+   "qta": 20,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 40,
+   "codice": "V-00005",
+   "descrizione": "DADO MEDIO M10 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 41,
+   "codice": "V-00006",
+   "descrizione": "DADO MEDIO M12 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 42,
+   "codice": "V-00047",
+   "descrizione": "RONDELLA PIANA M8 INOX",
+   "um": "PZ",
+   "qta": 8,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 43,
+   "codice": "V-00048",
+   "descrizione": "RONDELLA PIANA M10 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 44,
+   "codice": "V-00049",
+   "descrizione": "RONDELLA PIANA M12 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 45,
+   "codice": "V-00184",
+   "descrizione": "RONDELLA M8 INOX FASCIA LARGA D.8x24",
+   "um": "PZ",
+   "qta": 12,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 46,
+   "codice": "V-00354",
+   "descrizione": "VITE A2-70 TE M8*16 FLANGIATA",
+   "um": "PZ",
+   "qta": 5,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 47,
+   "codice": "NU-0232",
+   "descrizione": "KIT TRAMOGGIA MAGGIORATA (GRANDE) NU 500 1570x1300",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da confermare"
+  },
+  {
+   "pos": 48,
+   "codice": "V-00003",
+   "descrizione": "DADO MEDIO M6 INOX",
+   "um": "PZ",
+   "qta": 3,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 49,
+   "codice": "V-00046",
+   "descrizione": "RONDELLA PIANA M6 INOX",
+   "um": "PZ",
+   "qta": 3,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 50,
+   "codice": "V-00066",
+   "descrizione": "VITE A2-70 TE M6*15 UNI 5739",
+   "um": "PZ",
+   "qta": 3,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 51,
+   "codice": "V-00334",
+   "descrizione": "DADO MEDIO M8 INOX FLANGIATO",
+   "um": "PZ",
+   "qta": 9,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 52,
+   "codice": "V-00354",
+   "descrizione": "VITE A2-70 TE M8*16 FLANGIATA",
+   "um": "PZ",
+   "qta": 9,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 53,
+   "codice": "NU-0112-R4",
+   "descrizione": "KIT CAVALLETTO NU L=5500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 54,
+   "codice": "NU-0178-R2",
+   "descrizione": "KIT CARP. LONGARONE DX CAVALLETTO NU L=5500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 55,
+   "codice": "NU-0179-R2",
+   "descrizione": "KIT CARP. LONGARONE SX CAVALLETTO NU L=5500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 56,
+   "codice": "NU-0107-R2",
+   "descrizione": "KIT CARPENTERIA TRAVERSO CAVALLETTO NU L=5500",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 57,
+   "codice": "NU-0120-R2",
+   "descrizione": "CILINDRO IDRAULICO NU L=6000 (ALES 60 STELO 40 CORSA 690)",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 58,
+   "codice": "MC-I-0152",
+   "descrizione": "POMPA MAN.IDR.PAM-T25 - S.E. 25CC LT.3",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 59,
+   "codice": "9003I-R2",
+   "descrizione": "STAFFA FISSAGGIO POSTERIORE NU CAVALLETTO",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 60,
+   "codice": "NU-0079-R1",
+   "descrizione": "KIT CARPENTERIA STAFFA PISTONE SU NASTRO",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 61,
+   "codice": "MC-I-0048",
+   "descrizione": "REGOLATORE DI FLUSSO UNIDIREZIONALE 1/4\"",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 62,
+   "codice": "MC-I-0014",
+   "descrizione": "NIPLES 1/4\" - 1/4\"",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 63,
+   "codice": "MC-I-0053",
+   "descrizione": "PROLUNGA GAS M/F 1/4 1/4 L=22",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 64,
+   "codice": "MC-I-0104",
+   "descrizione": "CURVA 90 F 1/4\" F 1/4\"",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 65,
+   "codice": "MC-I-0063",
+   "descrizione": "TUBO 1/4 R2",
+   "um": "MT",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 66,
+   "codice": "RU-150-G",
+   "descrizione": "RUOTA D.150 GIREVOLE",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 67,
+   "codice": "TO-PE-0049",
+   "descrizione": "PERNO D20 L.229 CAVALLETTO NU",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 68,
+   "codice": "9003A",
+   "descrizione": "PIASTRA SUPPORTO RUOTA FVR258F",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 69,
+   "codice": "V-00005",
+   "descrizione": "DADO MEDIO M10 INOX",
+   "um": "PZ",
+   "qta": 18,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 70,
+   "codice": "V-00006",
+   "descrizione": "DADO MEDIO M12 INOX",
+   "um": "PZ",
+   "qta": 8,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 71,
+   "codice": "V-00007",
+   "descrizione": "DADO MEDIO M14 INOX",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 72,
+   "codice": "V-00047",
+   "descrizione": "RONDELLA PIANA M8 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 73,
+   "codice": "V-00048",
+   "descrizione": "RONDELLA PIANA M10 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 74,
+   "codice": "V-00049",
+   "descrizione": "RONDELLA PIANA M12 INOX",
+   "um": "PZ",
+   "qta": 8,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 75,
+   "codice": "V-00083",
+   "descrizione": "VITE A2-70 TE M8*40 UNI 5739",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 76,
+   "codice": "V-00089",
+   "descrizione": "VITE A2-70 TE M10*15 UNI 5739",
+   "um": "PZ",
+   "qta": 16,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 77,
+   "codice": "V-00099",
+   "descrizione": "VITE A2-70 TE M10*80 UNI 5737",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 78,
+   "codice": "V-00111",
+   "descrizione": "VITE A2-70 TE M12*70 UNI 5737",
+   "um": "PZ",
+   "qta": 8,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 79,
+   "codice": "V-00118",
+   "descrizione": "VITE A2-70 TE M14*35 UNI 5739",
+   "um": "PZ",
+   "qta": 2,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 80,
+   "codice": "V-00323",
+   "descrizione": "SEGER PER ESTERNI D.20 INOX",
+   "um": "PZ",
+   "qta": 4,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 81,
+   "codice": "ME-KB4A",
+   "descrizione": "QUADRO ELETTRICO KLINGER BORN 4 AMPERE",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 82,
+   "codice": "",
+   "descrizione": "KIT QUADRO ELETTRICO NU L=5000",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da trovare"
+  },
+  {
+   "pos": 83,
+   "codice": "9003AL-R2",
+   "descrizione": "STAFFA QUADRO ELETTRICO NU",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "confermato"
+  },
+  {
+   "pos": 84,
+   "codice": "",
+   "descrizione": "TUBO PASSACAVI NU L=5000",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da trovare"
+  },
+  {
+   "pos": 85,
+   "codice": "TI304-020-015",
+   "descrizione": "TUBO INOX 304 D. 20*1.5",
+   "um": "MT",
+   "qta": 2.4,
+   "prezzo": null,
+   "stato": "dedotto"
+  },
+  {
+   "pos": 86,
+   "codice": "",
+   "descrizione": "PROBOSCIDE DI SCARICO IN PVC",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "da trovare"
+  },
+  {
+   "pos": 87,
+   "codice": "MV-TXF010-000VAR",
+   "descrizione": "VARIATORE TXF010 E=PAM90B5-U=PAM90B5-B5",
+   "um": "PZ",
+   "qta": 1,
+   "prezzo": null,
+   "stato": "dedotto"
+  }
+ ]
+}

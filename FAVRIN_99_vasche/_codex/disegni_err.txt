@@ -1,0 +1,3970 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.177.4
+--------
+workdir: C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+model: gpt-6.2-sol
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a26ff9-9428-70c2-9fc6-d54c0f895b00
+--------
+user
+# Richiesta: resa grafica dei disegni schematici delle vasche a coclea (DXF e PNG)
+
+Lavori nella cartella corrente. Contiene:
+
+- `disegno_vs.py`: il codice che disegna la tavola (DXF con ezdxf, anteprima PNG con matplotlib). **È l'unico file che puoi modificare.**
+- `casi.json`: i dati d'ingresso di tre casi reali (vasca su misura VSS 7000x3000, vasca di listino VSA L4000, vasca di listino VSB L4000), cioè gli argomenti che il programma passa a `disegna(p, v, righe, carpe, codice, out_dxf)`.
+- `prima\`: i tre DXF e PNG prodotti oggi dal codice attuale. Guardali: sono il punto di partenza.
+- `prova_disegni.py`: disegna i tre casi in `out\` con il tuo `disegno_vs.py`.
+- `controlla_numeri.py`: confronta i numeri dei DXF di `prima\` e `out\` (quote, cartiglio, numeri dei testi).
+
+Non modificare `casi.json`, `prima\`, `prova_disegni.py`, `controlla_numeri.py`. Non creare file fuori da questa cartella. Niente rete, niente pacchetti nuovi: solo Python standard, ezdxf, matplotlib, numpy.
+
+## Obiettivo
+
+Oggi i fogli sono schemi poco leggibili: testi minuscoli o sovrapposti (distinta, "lato opposto"/"lato scarico", la riga sopra il cartiglio), cartiglio piccolo, nessuno spessore di linea, quote deboli, PNG a bassa risoluzione. Li vogliamo come **tavole A3 da ufficio tecnico**, leggibili a video e stampate su A3:
+
+1. **Cornice e cartiglio.** Cornice A3 con margini regolari (bordo 10 mm, 20 mm a sinistra per la rilegatura se vuoi), eventuale riquadro di riferimento. Cartiglio in basso a destra ben proporzionato e leggibile: tutte le voci di oggi (DENOMINAZIONE, CODICE, REVISIONE, OFFERTA, COMMESSA, DATA, SCALA, DISEGNO) restano attributi del blocco cartiglio con gli stessi nomi e gli stessi valori; puoi aggiungere testi fissi (formato A3, unità mm, "disegno schematico, non costruttivo", proiezione). La riga "FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)" resta.
+2. **Quote.** Stile di quotatura dedicato (per esempio `FAVRIN`) con frecce chiuse o tratti obliqui, testo 2,5-3,5 mm sulla carta, linee di richiamo staccate dal pezzo, scala del dimstyle (`dimscale`) pari alla scala del foglio, così in AutoCAD le quote nuove escono uguali. Le quote non si sovrappongono a testi o linee.
+3. **Spessori di linea.** Per layer: contorni macchina e sezione 0,50 mm; dettagli 0,35; testi 0,25; quote, assi, nascoste 0,18; cornice 0,70; cartiglio 0,35/0,50. Tipi di linea CENTER per gli assi e DASHED per le nascoste, con scala del tipo di linea coerente con la scala del foglio (si devono vedere i tratti, non una linea piena).
+4. **Viste.** Vista laterale e sezione alla stessa scala, allineate (stessa linea di terra), distanziate in modo regolare, titoli delle viste sotto ciascuna e centrati. Le scritte di servizio ("lato opposto", "lato scarico", "chiusino idraulico", "coclea antiponte", "protezione a cancello", kW del motore) leggibili e non sovrapposte; se serve, con una linea di richiamo (leader).
+5. **Dati e distinta.** Il blocco dei dati (lamiera, carpenteria, telai, nota "non costruttivo") e la distinta come tabelle con righe e colonne (pos, codice, descrizione, q.tà), testo almeno 1,8 mm sulla carta, colonne che non si accavallano. Oggi la distinta mostra solo una parte delle righe e scrive "... altre N righe": **devi mostrare almeno tutte le righe che si vedono oggi, meglio tutte**; se proprio non entrano, mantieni la riga "... altre N righe nella distinta del configuratore" con N giusto.
+6. **PNG.** Anteprima su fondo bianco, linee nere (o grigio per quote e assi), con gli spessori di linea visibili, proporzione A3, risoluzione circa 200 dpi, tempo per caso sotto i 10 secondi.
+
+## Vincoli che non si toccano
+
+- **Stesse misure.** Tutte le misure sono quelle di oggi: L utile, W, altezze HO e HS, altezza totale (650 + HO), diametro della coclea, posizioni di telai, motore, tunnel di scarico, antiponte. Non cambiare le costanti geometriche (650 da terra, 900 motoriduttore, 600 tunnel, raggio della canala D/2+25, ecc.) né i dati d'ingresso. Ogni quota di oggi deve restare, con lo stesso numero, e il numero scritto deve coincidere con la misura vera della quota (niente testo forzato diverso dalla geometria). Puoi aggiungere quote nuove solo se calcolate dagli stessi dati (per esempio 650 del telaio, la lunghezza del tunnel).
+- **Stessi testi e numeri.** Il contenuto dei testi resta (puoi cambiarne posizione, altezza, impaginazione e anche togliere il troncamento delle descrizioni); i numeri che compaiono oggi nei testi devono comparire anche dopo.
+- **Interfaccia.** `disegna(p, v, righe, carpe, codice, out_dxf)` restituisce un dizionario con almeno la chiave `"scala"` (intero, il denominatore della scala); `anteprima(dxf, png)` scrive il PNG. Il chiamante non cambia. Le scale ammesse restano quelle normalizzate (1:20 ... 1:75, puoi aggiungere 1:100).
+- **AutoCAD LT senza LISP.** Il DXF deve aprirsi e restare modificabile in AutoCAD LT: formato R2018 (o R2013), tutto nello spazio modello come oggi (cornice e cartiglio scalati), nessun oggetto proxy, nessun dato che serva a un programma esterno. Solo entità standard: LINE, LWPOLYLINE, CIRCLE, ARC, TEXT, MTEXT semplice, DIMENSION con stile di quotatura, LEADER o MULTILEADER semplice, INSERT con ATTRIB, HATCH se serve. Stili di testo con caratteri presenti in ogni AutoCAD/Windows (per esempio `isocp.shx`, `romans.shx` o Arial), nessun file di carattere esterno. I layer di oggi restano con i loro nomi (`1QUOTE`, `2ASSI`, `3TESTO`, `4NASCOSTA`, `5SEZIONE`, `6CORNICE`, `CARTIGLIO`, `DISTINTA`, `MACCHINA`); puoi aggiungerne altri. Spessori di linea impostati sui layer (e `$LWDISPLAY` attivo).
+- Niente nomi di clienti né numeri d'offerta inventati: il campo OFFERTA prende il valore che arriva in `p`.
+
+## Come verificare
+
+```
+py -3 -I prova_disegni.py
+py -3 -I controlla_numeri.py prima out
+```
+
+`controlla_numeri.py` deve finire con `ESITO: OK`. Guarda i tre PNG in `out\` accanto a quelli di `prima\` e correggi finché sono puliti (nessuna scritta sovrapposta, niente fuori cornice). Se nella tua sandbox Python non parte, dillo chiaramente nella risposta: i controlli li rifaccio io.
+
+## Risposta
+
+Alla fine scrivi in breve: cosa hai cambiato, l'esito di `controlla_numeri.py` (copiato), le quote aggiunte, i punti che non sei riuscito a sistemare, e ogni scelta che può dare fastidio in AutoCAD LT.
+
+codex
+Esamino il codice e le tre tavole di partenza. Poi aggiorno solo `disegno_vs.py` e verifico i DXF e i PNG generati con i controlli forniti.
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -LiteralPath prima; py -3 -I -c \"import sys,ezdxf,matplotlib,numpy; print(sys.version,ezdxf.__version__,matplotlib.__version__)\"; Get-Content -Raw -LiteralPath 'casi.json'" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -LiteralPath 'disegno_vs.py'; Get-Content -Raw -LiteralPath 'prova_disegni.py'; Get-Content -Raw -LiteralPath 'controlla_numeri.py'" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Location; Get-ChildItem -Force; rg --files --hidden -g AGENTS.md -g '"'!**/.git/**'"'" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ succeeded in 909ms:
+# -*- coding: utf-8 -*-
+"""Disegno schematico della vasca VS e VSS: vista laterale, sezione, quote principali, cartiglio Favrin, distinta.
+DXF R2018 con i layer dell'ufficio tecnico (come il prototipo NU di FAVRIN_90) e anteprima PNG."""
+import math
+from datetime import date
+
+SCALE = (20, 25, 30, 40, 50, 60, 75)
+
+
+def disegna(p, v, righe, carpe, codice, out_dxf):
+    import ezdxf
+    doc = ezdxf.new("R2018", setup=True)
+    doc.header["$INSUNITS"] = 4
+    for nome, col, lt in (("1QUOTE", 1, "CONTINUOUS"), ("2ASSI", 4, "CENTER"), ("3TESTO", 7, "CONTINUOUS"),
+                          ("4NASCOSTA", 8, "DASHED"), ("5SEZIONE", 3, "CONTINUOUS"), ("6CORNICE", 5, "CONTINUOUS"),
+                          ("CARTIGLIO", 5, "CONTINUOUS"), ("DISTINTA", 7, "CONTINUOUS"), ("MACCHINA", 7, "CONTINUOUS")):
+        if nome not in doc.layers:
+            doc.layers.add(nome, color=col, linetype=lt if lt in doc.linetypes else "CONTINUOUS")
+    msp = doc.modelspace()
+    L, W, HS, HO, D, NCO = v["L"], v["W"], v["HS"], v["HO"], v["D"], v["NCO"]
+    ht = 650.0                      # altezza della canala da terra (telaio)
+    lt = 600.0 if v["CH"] != "nessuno" else 0.0
+    mot = 900.0                     # ingombro del motoriduttore in testa
+    larg = mot + L + lt + 1200 + W + 1800
+    alt = ht + HO + 1400
+    s = next((x for x in SCALE if larg <= 0.74 * 420 * x and alt <= 0.50 * 297 * x), SCALE[-1])
+    Wf, Hf = 420.0 * s, 297.0 * s
+    th = 2.5 * s
+    q = {"layer": "1QUOTE"}
+    ov = {"dimtxt": th, "dimasz": th, "dimexe": th / 2, "dimexo": th / 2, "dimgap": th / 3}
+
+    def qlin(p1, p2, base, angle=0, txt="<>"):
+        d = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt, dxfattribs=q, override=ov)
+        d.render()
+
+    def pl(pts, layer="MACCHINA", close=False):
+        msp.add_lwpolyline(pts, close=close, dxfattribs={"layer": layer})
+
+    def testo(t, x, y, h=None, layer="3TESTO"):
+        msp.add_text(t, height=h or th, dxfattribs={"layer": layer}).set_placement((x, y))
+
+    # ---------------- vista laterale (dal lato scarico)
+    x0 = 0.04 * Wf + mot
+    y0 = 0.40 * Hf
+    rc = D / 2.0 + 25                                   # raggio della canala
+    yc = y0 + ht + rc                                   # asse coclea
+    pl([(x0, y0 + ht), (x0 + L, y0 + ht), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO)], close=True)
+    pl([(x0, y0 + ht + HS), (x0 + L, y0 + ht + HS)], "4NASCOSTA")       # bordo lato scarico (piu' basso)
+    if v["SCARICO"] == "lato" and p.get("sponda_idr"):
+        lsp = min(L, v["LSP"] or L)
+        pl([(x0 + (L - lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS + 120),
+            (x0 + (L - lsp) / 2, y0 + ht + HS + 120)], "5SEZIONE", close=True)
+        testo("sponda idraulica L=%d" % lsp, x0 + L / 2 - 6 * th, y0 + ht + HS + 200, th * 0.8)
+    msp.add_line((x0 - mot - 200, yc), (x0 + L + lt + 300, yc), dxfattribs={"layer": "2ASSI"})
+    # telai e piedi
+    nt = carpe["n_telai"]
+    for k in range(nt):
+        xk = x0 + 100 + k * (L - 200) / max(1, nt - 1)
+        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, y0 + ht), (xk - 25, y0 + ht)], close=True)
+    pl([(x0, y0 + 120), (x0 + L, y0 + 120)])
+    # motoriduttore in testa
+    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280), (x0 - mot, yc + 280)], close=True)
+    msp.add_circle((x0 - mot - 150, yc), 180, dxfattribs={"layer": "MACCHINA"})
+    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]), x0 - mot, yc + 360, th * 0.8)
+    # tunnel di scarico e chiusino
+    if lt:
+        pl([(x0 + L, yc - rc), (x0 + L + lt, yc - rc), (x0 + L + lt, yc + rc), (x0 + L, yc + rc)], close=True)
+        pl([(x0 + L + lt, yc - rc - 60), (x0 + L + lt + 40, yc - rc - 60), (x0 + L + lt + 40, yc + rc + 60), (x0 + L + lt, yc + rc + 60)],
+           "5SEZIONE", close=True)
+        testo("chiusino %s" % {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}.get(v["CH"], ""),
+              x0 + L - 100, yc - rc - 3 * th, th * 0.8)
+    if v["AP"]:
+        msp.add_line((x0, yc + rc + 650), (x0 + L, yc + rc + 650), dxfattribs={"layer": "4NASCOSTA"})
+        testo("coclea antiponte o300", x0 + 0.3 * L, yc + rc + 700, th * 0.8)
+    # protezione
+    if v["PROT"] in ("cancello", "ribaltamento"):
+        pl([(x0, y0 + ht + HO + 150), (x0 + L, y0 + ht + HO + 150)], "4NASCOSTA")
+        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"), x0 + 100, y0 + ht + HO + 250, th * 0.8)
+    msp.add_line((x0 - mot - 300, y0), (x0 + L + lt + 400, y0), dxfattribs={"layer": "2ASSI"})
+    qlin((x0, y0 + ht + HO), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO + 700), txt="L utile %d" % L)
+    qlin((x0 + L + lt + 200, y0), (x0 + L + lt + 200, y0 + ht + HO), (x0 + L + lt + 650, 0), angle=90, txt="%d" % (ht + HO))
+    qlin((x0 - mot - 450, y0 + ht), (x0 - mot - 450, y0 + ht + HS), (x0 - mot - 650, 0), angle=90, txt="%d" % HS)
+    testo("VISTA LATERALE (lato scarico)", x0, y0 - 3 * th)
+
+    # ---------------- sezione trasversale
+    xs = x0 + L + lt + 1500
+    ys = y0 + ht
+    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0     # larghezza della canala sul fondo
+    xa = xs + (W - fondo) / 2.0
+    xb = xa + fondo
+    pts = [(xs, ys + HO), (xa, ys + rc)]
+    if NCO == 1:
+        cx = [xs + W / 2.0]
+    else:
+        cx = [xa + rc, xb - rc]
+    pl(pts, "5SEZIONE")
+    pl([(xb, ys + rc), (xs + W, ys + HS)], "5SEZIONE")
+    for c in cx:
+        msp.add_arc((c, ys + rc), rc, 180, 360, dxfattribs={"layer": "5SEZIONE"})
+        msp.add_circle((c, ys + rc), D / 2.0, dxfattribs={"layer": "MACCHINA"})
+        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57), dxfattribs={"layer": "MACCHINA"})
+        msp.add_line((c, ys - 150), (c, ys + HO + 200), dxfattribs={"layer": "2ASSI"})
+    if NCO >= 2:
+        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150), (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
+    if v["AP"]:
+        msp.add_circle((xs + W * 0.30, ys + rc + 650), 150, dxfattribs={"layer": "MACCHINA"})
+    pl([(xs - 60, y0), (xs - 60, ys + HO), (xs - 10, ys + HO), (xs - 10, y0)], close=True)
+    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS), (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
+    pl([(xs - 60, ys - 50), (xs + W + 60, ys - 50)])
+    msp.add_line((xs - 400, y0), (xs + W + 400, y0), dxfattribs={"layer": "2ASSI"})
+    qlin((xs, ys + HO), (xs + W, ys + HO), (xs, ys + HO + 500), txt="W %d" % W)
+    qlin((xs - 250, ys), (xs - 250, ys + HO), (xs - 550, 0), angle=90, txt="%d" % HO)
+    qlin((xs + W + 250, ys), (xs + W + 250, ys + HS), (xs + W + 550, 0), angle=90, txt="%d" % HS)
+    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs, y0 - 3 * th)
+    testo("lato opposto", xs - 200, ys + HO + 900, th * 0.8)
+    testo("lato scarico", xs + W - 900, ys + HO + 900, th * 0.8)
+
+    # ---------------- dati principali
+    tx, ty = 0.04 * Wf, 0.35 * Hf
+    dati = ["Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" % ("%.1f" % v["SPL"]).replace(".", ","),
+            "Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
+            (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"], carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),
+            "Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),
+            "Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo"]
+    for t in dati:
+        testo(t, tx, ty, th * 0.8)
+        ty -= th * 1.4
+
+    # ---------------- cornice e cartiglio
+    pl([(0, 0), (Wf, 0), (Wf, Hf), (0, Hf)], "6CORNICE", close=True)
+    blk = doc.blocks.new("CARTIGLIO_VS_CFG")
+    bw, bh = 180, 40
+    blk.add_lwpolyline([(0, 0), (bw, 0), (bw, bh), (0, bh)], close=True)
+    for y in (10, 20, 30):
+        blk.add_line((0, y), (bw, y))
+    blk.add_line((110, 0), (110, bh))
+    campi = [("DENOMINAZIONE", 2, 32), ("CODICE", 2, 22), ("REVISIONE", 112, 22), ("OFFERTA", 2, 12), ("COMMESSA", 112, 12),
+             ("DATA", 2, 2), ("SCALA", 112, 32), ("DISEGNO", 112, 2)]
+    for tag, x, y in campi:
+        blk.add_attdef(tag, (x, y + 2), dxfattribs={"height": 3.0})
+        blk.add_text(tag.capitalize() + ":", dxfattribs={"height": 1.6}).set_placement((x, y + 7.2))
+    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", dxfattribs={"height": 2.2}).set_placement((2, bh + 2))
+    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (Wf - bw * s - 5 * s, 5 * s), dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s})
+    ins.add_auto_attribs({"DENOMINAZIONE": ("VASCA A COCLEA" if NCO == 1 else "VASCA A DUE COCLEE") + " %s L=%d" % (p["serie"], L),
+                          "CODICE": codice, "REVISIONE": "0", "OFFERTA": str(p.get("offerta") or ""), "COMMESSA": "",
+                          "DATA": date.today().strftime("%d/%m/%Y"), "SCALA": "1:%d" % s, "DISEGNO": "configuratore FAVRIN_99"})
+
+    # ---------------- distinta (in basso a sinistra, accanto al cartiglio)
+    bx, by = 0.04 * Wf, 0.27 * Hf
+    testo("DISTINTA COMMERCIALI %s  (generata dalle regole, da verificare)" % codice, bx, by, th * 0.8, "DISTINTA")
+    by -= th * 1.5
+    col2 = bx + 0.30 * Wf
+    yy, xx = by, bx
+    limite = 5 * s + th
+    mostrate = 0
+    for r in righe:
+        qv = r["qta"]
+        qs = ("%g" % qv) if isinstance(qv, (int, float)) else "?"
+        for dx_, t in ((0, "%d" % r["pos"]), (5, r["codice"] or "(da trovare)"), (30, str(r["descrizione"] or "")[:44]), (118, qs)):
+            testo(t, xx + dx_ * s, yy, th * 0.55, "DISTINTA")
+        yy -= th * 0.85
+        mostrate += 1
+        if yy < limite:
+            if xx == bx:
+                xx, yy = col2, by
+            else:
+                break
+    if mostrate < len(righe):
+        testo("... altre %d righe nella distinta del configuratore" % (len(righe) - mostrate), xx, yy, th * 0.55, "DISTINTA")
+    doc.saveas(out_dxf)
+    return {"scala": s}
+
+
+def anteprima(dxf, png):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import ezdxf
+    from ezdxf.addons.drawing import RenderContext, Frontend
+    from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
+    doc = ezdxf.readfile(dxf)
+    fig = plt.figure(figsize=(16, 11.3))
+    ax = fig.add_axes([0, 0, 1, 1])
+    ctx = RenderContext(doc)
+    ctx.set_current_layout(doc.modelspace())
+    try:
+        from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy, ColorPolicy
+        cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK)
+        Frontend(ctx, MatplotlibBackend(ax), config=cfg).draw_layout(doc.modelspace(), finalize=True)
+    except ImportError:
+        Frontend(ctx, MatplotlibBackend(ax)).draw_layout(doc.modelspace(), finalize=True)
+    fig.savefig(png, dpi=110, facecolor="white")
+    plt.close(fig)
+
+# -*- coding: utf-8 -*-
+"""Disegna i tre casi di esempio con il disegno_vs.py di questa cartella.
+
+    py -3 -I prova_disegni.py            -> out\\<caso>.dxf e out\\<caso>.png
+    py -3 -I controlla_numeri.py prima out
+
+casi.json contiene gli stessi dati che il configuratore passa a disegno_vs.disegna(p, v, righe, carpe, codice, out_dxf)."""
+import json
+import os
+import sys
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, QUI)
+import disegno_vs  # noqa: E402
+
+
+def main():
+    out = os.path.join(QUI, "out")
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(QUI, "casi.json"), encoding="utf-8") as fh:
+        casi = json.load(fh)
+    for nome, c in casi.items():
+        dxf = os.path.join(out, nome + ".dxf")
+        r = disegno_vs.disegna(c["p"], c["v"], c["righe"], c["carpe"], c["codice"], dxf)
+        disegno_vs.anteprima(dxf, os.path.join(out, nome + ".png"))
+        print(nome, r)
+
+
+if __name__ == "__main__":
+    main()
+
+# -*- coding: utf-8 -*-
+"""Confronta i numeri di due serie di DXF (prima e dopo la nuova grafica).
+
+    py -3 -I controlla_numeri.py prima out
+
+Per ogni DXF con lo stesso nome nelle due cartelle:
+  - QUOTE: il numero scritto su ogni quota deve coincidere con la misura vera della quota (entro 0,5 mm);
+    ogni quota di prima (testo e misura) deve esserci anche dopo;
+  - CARTIGLIO: gli attributi del blocco cartiglio devono essere uguali (tranne DATA);
+  - TESTI: ogni numero scritto nei testi di prima deve comparire anche dopo (i numeri in piu' si elencano).
+Esce con codice 1 se una quota o un attributo non torna."""
+import os
+import re
+import sys
+
+import ezdxf
+
+NUM = re.compile(r"\d+(?:[.,]\d+)?")
+
+
+def _testi(ent, out):
+    t = ent.dxftype()
+    if t == "TEXT":
+        out.append(ent.dxf.text)
+    elif t == "MTEXT":
+        out.append(ent.plain_text())
+    elif t == "INSERT":
+        for a in ent.attribs:
+            pass
+        try:
+            for e in ent.virtual_entities():
+                if e.dxftype() in ("TEXT", "MTEXT", "INSERT"):
+                    _testi(e, out)
+        except Exception:  # noqa: BLE001
+            pass
+
+
+def leggi(f):
+    doc = ezdxf.readfile(f)
+    msp = doc.modelspace()
+    quote, errori, attr, testi = [], [], {}, []
+    for d in msp.query("DIMENSION"):
+        m = d.get_measurement()
+        m = abs(m) if isinstance(m, (int, float)) else float(m.magnitude)
+        t = d.dxf.get("text", "") or "<>"
+        scritto = t.replace("<>", "%g" % round(m, 1))
+        nums = [float(x.replace(",", ".")) for x in NUM.findall(scritto)]
+        if not nums or all(abs(n - m) > 0.5 for n in nums):
+            errori.append("quota '%s' misura %.1f" % (scritto, m))
+        quote.append((re.sub(r"\s+", " ", scritto).strip(), round(m)))
+    for ins in msp.query("INSERT"):
+        for a in ins.attribs:
+            attr[a.dxf.tag] = a.dxf.text
+    for e in msp:
+        if e.dxftype() in ("TEXT", "MTEXT", "INSERT"):
+            _testi(e, testi)
+    testi += list(attr.values())
+    numeri = set()
+    for t in testi:
+        numeri.update(NUM.findall(t))
+    return {"quote": quote, "errori": errori, "attr": attr, "numeri": numeri, "testi": testi}
+
+
+def confronta(a, b, nome):
+    male = []
+    A, B = leggi(a), leggi(b)
+    for e in B["errori"]:
+        male.append("%s DOPO: %s" % (nome, e))
+    misure_b = {}
+    for t, m in B["quote"]:
+        misure_b.setdefault(m, []).append(t)
+    for t, m in A["quote"]:
+        n = NUM.findall(t)
+        if m not in misure_b or not any(set(n) <= set(NUM.findall(x)) for x in misure_b[m]):
+            male.append("%s: quota di prima '%s' (%d) non trovata dopo" % (nome, t, m))
+    for k, x in A["attr"].items():
+        if k == "DATA":
+            continue
+        if B["attr"].get(k) != x:
+            male.append("%s: cartiglio %s prima '%s' dopo '%s'" % (nome, k, x, B["attr"].get(k)))
+    persi = sorted(A["numeri"] - B["numeri"], key=lambda s: float(s.replace(",", ".")))
+    nuovi = sorted(B["numeri"] - A["numeri"], key=lambda s: float(s.replace(",", ".")))
+    print("== %s: quote prima %d dopo %d; numeri nei testi prima %d dopo %d" % (nome, len(A["quote"]), len(B["quote"]), len(A["numeri"]), len(B["numeri"])))
+    print("   quote dopo:", sorted(B["quote"], key=lambda x: x[1]))
+    if persi:
+        print("   numeri dei testi di prima che dopo non ci sono:", persi)
+    if nuovi:
+        print("   numeri nuovi nei testi:", nuovi)
+    return male
+
+
+def main(da, a):
+    male = []
+    for f in sorted(os.listdir(da)):
+        if f.lower().endswith(".dxf") and os.path.exists(os.path.join(a, f)):
+            male += confronta(os.path.join(da, f), os.path.join(a, f), f)
+    print()
+    print("ESITO:", "OK" if not male else "NON TORNA")
+    for m in male:
+        print("  -", m)
+    return 1 if male else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2]))
+
+
+ succeeded in 5311ms:
+
+
+    Directory: C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\prima
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+-a----        13/12/2026     16:13         156490 VSA_L4000.dxf                                                        
+-a----        13/12/2026     16:13          55015 VSA_L4000.png                                                        
+-a----        13/12/2026     16:13         156474 VSB_L4000.dxf                                                        
+-a----        13/12/2026     16:13          54471 VSB_L4000.png                                                        
+-a----        13/12/2026     16:13         155256 VSS_S04.dxf                                                          
+-a----        13/12/2026     16:13          57787 VSS_S04.png                                                          
+py : Termine 'py' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare 
+l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:2 car:35
++ Get-ChildItem -LiteralPath prima; py -3 -I -c "import sys,ezdxf,matpl ...
++                                   ~~
+    + CategoryInfo          : ObjectNotFound: (py:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+{
+ "VSS_S04": {
+  "p": {
+   "serie": "VSS",
+   "sezione": "S04",
+   "L": 7000,
+   "W": 3000,
+   "H_opp": 2400,
+   "H_sc": 1600,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 5.5,
+   "antiponte": true,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": false,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 7000.0,
+   "W": 3000.0,
+   "HS": 1600.0,
+   "HO": 2400.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 5.5,
+   "AP": true,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": false,
+   "VAR": false,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 10,
+   "NMOT": 1,
+   "SPL": 2.5,
+   "LM": 7.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-5.5KW",
+    "descrizione": "ME IE3 5,5 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0055",
+    "descrizione": "RID B123UC-I=89.87-PAM132 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA Ã¸114",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 9,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 10,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 11,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 12,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE Ã¸300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 14,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 8.0
+   },
+   {
+    "pos": 15,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 8.0
+   },
+   {
+    "pos": 16,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITÃ  PE30",
+    "qta": 8.0
+   },
+   {
+    "pos": 17,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 18,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 24,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO Ã¸20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO Ã¸20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 33,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 35,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 36,
+    "codice": "VS-0023-R3",
+    "descrizione": "KIT ROMPIPONTE MAGGIORATO B103",
+    "qta": 1.0
+   },
+   {
+    "pos": 37,
+    "codice": "9000AP-R1",
+    "descrizione": "FLANGIA SP.10 Di=65,2 De=87",
+    "qta": 2.0
+   },
+   {
+    "pos": 38,
+    "codice": "M-C-14-200-09",
+    "descrizione": "CHIAVETTA 14*200*9.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001BE",
+    "descrizione": "RINFORZO ROMPIPONTE MAGGIORATO",
+    "qta": 1.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AL",
+    "descrizione": "PIASTRA SUPPORTO FOLLE R.PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "MMEIE3-2.2KW",
+    "descrizione": "ME IE3 2,2 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "MR-B103-0010",
+    "descrizione": "RID B103SC-I=105.44-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 43,
+    "codice": "TO-AL-0024-R2",
+    "descrizione": "ALBERO VS. Ã¸50 L=460",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "TO-AL-0030",
+    "descrizione": "ALBERO SUPPORTO TERMINALE R.PONTE Ã¸60 L=",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "TO-BU-0011",
+    "descrizione": "BUSSOLA SUPPORTO ROMPI PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "TO-BU-0012",
+    "descrizione": "BUSSOLA SUPPORTO ROMPIPONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 47,
+    "codice": "TRA-LM-0106",
+    "descrizione": "RINFORZO SUPPORTO ROMPI PONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 48,
+    "codice": "TRA-TO-0001",
+    "descrizione": "SPINA BLOCCAGGIO BUSSOLA ROMPI PONTE",
+    "qta": 1.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-TU-0088-R",
+    "descrizione": "TUBO SOSTEGNO SUPPORTO ROMPI PONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "VS-0029",
+    "descrizione": "KIT CARPENTERIA SUPPORTO ROMPIPONTE",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "VS-0030",
+    "descrizione": "KIT CARPENTERIA SUPPORTO ROMPIPONTE + TU",
+    "qta": 2.0
+   },
+   {
+    "pos": 52,
+    "codice": "TI304-089-040",
+    "descrizione": "TUBO INOX 304 D. 88.9*4.0",
+    "qta": 7.0
+   },
+   {
+    "pos": 53,
+    "codice": "C-3030-090-SX-",
+    "descrizione": "COCLEA 300*300*90 SX SP. 5 / 3 AISI304",
+    "qta": 7.0
+   },
+   {
+    "pos": 54,
+    "codice": "VS-0020-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=7000",
+    "qta": 1.0
+   },
+   {
+    "pos": 55,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 56,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 57,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 58,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 59,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 60,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 62,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 63,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. Ã¸e=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 64,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA Ã¸59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 65,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 67,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 68,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 69,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 70,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 71,
+    "codice": "TRA-TU-0134-R",
+    "descrizione": "CANCELLO VS L=7000",
+    "qta": 1.0
+   },
+   {
+    "pos": 72,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. Ã¸ 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 73,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 76,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 77,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 78,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 79,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 80,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 81,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 82,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 83,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 84,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 7.0
+   },
+   {
+    "pos": 85,
+    "codice": "V-00092",
+    "descrizione": "VITE A2-70 TE M10*30 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 86,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 87,
+    "codice": "V-00117",
+    "descrizione": "VITE A2-70 TE M14*30 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 88,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 89,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 90,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 91,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 92,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 93,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 94,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 95,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 96,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 288.0,
+   "kg_fiancate": 774.2,
+   "kg_telaio_50x50": 516.8,
+   "kg_telaio_100x50": 152.9,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 1791.7,
+   "sv_fiancate": 5530.0,
+   "n_telai": 10
+  },
+  "codice": "VSS-7000-3000-2400/1600"
+ },
+ "VSA_L4000": {
+  "p": {
+   "serie": "VSA",
+   "sezione": "listino VSA",
+   "L": 4000,
+   "W": 2450,
+   "H_opp": 2060,
+   "H_sc": 1000,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 3.0,
+   "antiponte": false,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": true,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 4000.0,
+   "W": 2450.0,
+   "HS": 1000.0,
+   "HO": 2060.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 3.0,
+   "AP": false,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": true,
+   "VAR": true,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 6,
+   "NMOT": 1,
+   "SPL": 2.0,
+   "LM": 4.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-3.0KW",
+    "descrizione": "ME IE3 3,0 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0020",
+    "descrizione": "RID B123SC-I=180.4-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "MV-SF050-0001",
+    "descrizione": "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5 -COMPA",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA Ã¸114",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 9,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 10,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 11,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 12,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE Ã¸300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 14,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 15,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 5.0
+   },
+   {
+    "pos": 16,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 5.0
+   },
+   {
+    "pos": 17,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITÃ  PE30",
+    "qta": 5.0
+   },
+   {
+    "pos": 18,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 24,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO Ã¸20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO Ã¸20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 33,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 35,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 36,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 37,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 38,
+    "codice": "VS-0018-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=6000",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 43,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. Ã¸e=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 47,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA Ã¸59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 48,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 52,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 53,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 54,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. Ã¸ 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 55,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 56,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 57,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 58,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 59,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 60,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 62,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 63,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 64,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 65,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 67,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 68,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 69,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 70,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 71,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 72,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 73,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 76,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 161.5,
+   "kg_fiancate": 278.4,
+   "kg_telaio_50x50": 267.2,
+   "kg_telaio_100x50": 78.7,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 845.7,
+   "sv_fiancate": 4350.0,
+   "n_telai": 6
+  },
+  "codice": "VSA-4000"
+ },
+ "VSB_L4000": {
+  "p": {
+   "serie": "VSB",
+   "sezione": "listino VSB",
+   "L": 4000,
+   "W": 2000,
+   "H_opp": 1650,
+   "H_sc": 900,
+   "n_coclee": 1,
+   "d_coclea": 400,
+   "kw": 3.0,
+   "antiponte": false,
+   "chiusino": "idraulico_pompa",
+   "sponda_idr": false,
+   "L_sponda": 0,
+   "protezione": "cancello_manuale",
+   "scarico": "lato",
+   "quadro": true,
+   "offerta": "ESEMPIO"
+  },
+  "v": {
+   "L": 4000.0,
+   "W": 2000.0,
+   "HS": 900.0,
+   "HO": 1650.0,
+   "NCO": 1,
+   "D": 400,
+   "KW": 3.0,
+   "AP": false,
+   "CH": "pompa",
+   "SP": false,
+   "LSP": 0,
+   "CENTR": false,
+   "PROT": "cancello",
+   "QE": true,
+   "VAR": true,
+   "INV": false,
+   "GRIGLIA": false,
+   "SCARICO": "lato",
+   "KWAP": 2.2,
+   "SP2": 0,
+   "TELAI": 6,
+   "NMOT": 1,
+   "SPL": 2.0,
+   "LM": 4.0
+  },
+  "righe": [
+   {
+    "pos": 1,
+    "codice": "MMEIE3-3.0KW",
+    "descrizione": "ME IE3 3,0 KW (motore elettrico)",
+    "qta": 1.0
+   },
+   {
+    "pos": 2,
+    "codice": "MR-B123-0020",
+    "descrizione": "RID B123SC-I=180.4-PAM112 B5-B3",
+    "qta": 1.0
+   },
+   {
+    "pos": 3,
+    "codice": "MV-SF050-0001",
+    "descrizione": "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5 -COMPA",
+    "qta": 1.0
+   },
+   {
+    "pos": 4,
+    "codice": "TR-0018-R3",
+    "descrizione": "MOT. VS. B123 NO FLANGIA Ã¸114",
+    "qta": 1.0
+   },
+   {
+    "pos": 5,
+    "codice": "MR-B123-FC",
+    "descrizione": "FLANGIA USCITA FC PER B123",
+    "qta": 1.0
+   },
+   {
+    "pos": 6,
+    "codice": "9000B",
+    "descrizione": "RASAMENTO RALLE MOTORIZZAZIONE VASCHE",
+    "qta": 1.0
+   },
+   {
+    "pos": 7,
+    "codice": "9000C",
+    "descrizione": "RONDELLA DI BLOCCAGGIO MOTORE",
+    "qta": 1.0
+   },
+   {
+    "pos": 8,
+    "codice": "MP-0097",
+    "descrizione": "GUARNIZ. MOT. VASCHE 2012",
+    "qta": 1.0
+   },
+   {
+    "pos": 9,
+    "codice": "MC-AT-0001",
+    "descrizione": "ANELLO TENUTA VITON 65/90/10",
+    "qta": 2.0
+   },
+   {
+    "pos": 10,
+    "codice": "9000A-R2",
+    "descrizione": "FLANGIA ALBERO VASCHE SP. 10.0",
+    "qta": 4.0
+   },
+   {
+    "pos": 11,
+    "codice": "MC-B-0003",
+    "descrizione": "RALLA IGUS XTM 6290-020",
+    "qta": 2.0
+   },
+   {
+    "pos": 12,
+    "codice": "M-C-18-250-11",
+    "descrizione": "CHIAVETTA 18*250*11.0",
+    "qta": 1.0
+   },
+   {
+    "pos": 13,
+    "codice": "TO-FL-0004",
+    "descrizione": "FLANGIA VASCHE Ã¸300 SP20.0 B103-123",
+    "qta": 1.0
+   },
+   {
+    "pos": 14,
+    "codice": "MC-I-0014",
+    "descrizione": "NIPLES 1/4\" - 1/4\"",
+    "qta": 2.0
+   },
+   {
+    "pos": 15,
+    "codice": "TI304-114-040",
+    "descrizione": "TUBO INOX 304 D. 114.3*4.0",
+    "qta": 5.0
+   },
+   {
+    "pos": 16,
+    "codice": "C-4040-114-SX-",
+    "descrizione": "COCLEA 400*400*114 SX SP.  7 / 4 AISI304",
+    "qta": 5.0
+   },
+   {
+    "pos": 17,
+    "codice": "MP-0001-R1",
+    "descrizione": "POLIETIL. COCLEE FRESATO 30*17  DENSITÃ  PE30",
+    "qta": 5.0
+   },
+   {
+    "pos": 18,
+    "codice": "GU-0001-R5",
+    "descrizione": "GIUNZIONE ALBERO D114 SENZA SUPPORTO",
+    "qta": 1.0
+   },
+   {
+    "pos": 19,
+    "codice": "VS-0007-R3",
+    "descrizione": "KIT. CHIUSINO D400 MANUALE VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 20,
+    "codice": "9001AN",
+    "descrizione": "LAMIERA PARASPRUZZI VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 21,
+    "codice": "9001AO-R2",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 22,
+    "codice": "9001AP-R3",
+    "descrizione": "STAFFA CILINDRO CHIUSINO VS.",
+    "qta": 2.0
+   },
+   {
+    "pos": 23,
+    "codice": "9001AQ",
+    "descrizione": "SEMIFLANGIA GUARN CHIUSINO T500",
+    "qta": 2.0
+   },
+   {
+    "pos": 24,
+    "codice": "9001I",
+    "descrizione": "STAFFA SUPPORTO POMPA VS.",
+    "qta": 1.0
+   },
+   {
+    "pos": 25,
+    "codice": "K-CA5580",
+    "descrizione": "CHIUSINO VASCA - COPERCHIO T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 26,
+    "codice": "K-GZ-18P",
+    "descrizione": "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "qta": 1.0
+   },
+   {
+    "pos": 27,
+    "codice": "K-TLA5M61",
+    "descrizione": "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50",
+    "qta": 1.0
+   },
+   {
+    "pos": 28,
+    "codice": "TO-PE-0001-R1",
+    "descrizione": "PERNO Ã¸20  L.140 AISI304 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 29,
+    "codice": "TO-PE-0002-R1",
+    "descrizione": "PERNO Ã¸20  L.155 PORTA IDR.",
+    "qta": 1.0
+   },
+   {
+    "pos": 30,
+    "codice": "MC-I-0005",
+    "descrizione": "POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001)",
+    "qta": 1.0
+   },
+   {
+    "pos": 31,
+    "codice": "TRA-LM-0011",
+    "descrizione": "TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 32,
+    "codice": "TRA-LM-0013",
+    "descrizione": "BANDELLA PARASPRUZZI VASCHE D400",
+    "qta": 2.0
+   },
+   {
+    "pos": 33,
+    "codice": "TRA-LM-0012",
+    "descrizione": "LAM SUP TUNNEL VS D400",
+    "qta": 1.0
+   },
+   {
+    "pos": 34,
+    "codice": "VS-0026",
+    "descrizione": "CILINDRO IDRAULICO CHIUSINO VASCA UVA D40",
+    "qta": 1.0
+   },
+   {
+    "pos": 35,
+    "codice": "MC-I-0063",
+    "descrizione": "TUBO 1/4 R2",
+    "qta": 3.4
+   },
+   {
+    "pos": 36,
+    "codice": "9001BN",
+    "descrizione": "STAFFA CHIUSINO VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 37,
+    "codice": "9001AD",
+    "descrizione": "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 38,
+    "codice": "VS-0018-R1",
+    "descrizione": "KIT CANCELLO MANUALE VS L=6000",
+    "qta": 1.0
+   },
+   {
+    "pos": 39,
+    "codice": "9001AE",
+    "descrizione": "FIANCO CANCELLO",
+    "qta": 2.0
+   },
+   {
+    "pos": 40,
+    "codice": "9001AF",
+    "descrizione": "SUPPORTO ARGANELLO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 41,
+    "codice": "9001AH",
+    "descrizione": "STAFFA MICRO CANC VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 42,
+    "codice": "9001AI",
+    "descrizione": "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "qta": 3.0
+   },
+   {
+    "pos": 43,
+    "codice": "9001R",
+    "descrizione": "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "qta": 1.0
+   },
+   {
+    "pos": 44,
+    "codice": "9001T",
+    "descrizione": "SQUADRETTA STAFFA ARGANELLO",
+    "qta": 1.0
+   },
+   {
+    "pos": 45,
+    "codice": "MC-0077",
+    "descrizione": "ARGANELLO GOLIATH 4AF4 CE",
+    "qta": 1.0
+   },
+   {
+    "pos": 46,
+    "codice": "MP-0041",
+    "descrizione": "RUOTA/CARRUCOLA CANC. VS. Ã¸e=70 SP. 21",
+    "qta": 5.0
+   },
+   {
+    "pos": 47,
+    "codice": "MP-0042",
+    "descrizione": "RUOTA PVC CANC VASCA Ã¸59X33",
+    "qta": 4.0
+   },
+   {
+    "pos": 48,
+    "codice": "TO-PE-0015",
+    "descrizione": "PERNO RUOTA CANC. MAN. VS.",
+    "qta": 4.0
+   },
+   {
+    "pos": 49,
+    "codice": "TRA-LM-0036",
+    "descrizione": "GUIDA CANC VS 65X35X1000",
+    "qta": 2.0
+   },
+   {
+    "pos": 50,
+    "codice": "TRA-LM-0114",
+    "descrizione": "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "qta": 2.0
+   },
+   {
+    "pos": 51,
+    "codice": "TRA-LM-0115",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 52,
+    "codice": "TRA-LM-0116",
+    "descrizione": "RINFORZO RUOTE CANCELLO VS",
+    "qta": 1.0
+   },
+   {
+    "pos": 53,
+    "codice": "TRA-TU-0005",
+    "descrizione": "TUBO RUOTA CANC MAN VS",
+    "qta": 6.0
+   },
+   {
+    "pos": 54,
+    "codice": "MC-TR-0080",
+    "descrizione": "FUNE INOX. Ã¸ 4.0 BIX3",
+    "qta": 19.0
+   },
+   {
+    "pos": 55,
+    "codice": "ME-0001",
+    "descrizione": "SENSORE FINE CORSA (ART.FR692-D2)",
+    "qta": 1.0
+   },
+   {
+    "pos": 56,
+    "codice": "V-00049",
+    "descrizione": "RONDELLA PIANA M12 INOX",
+    "qta": 1.0
+   },
+   {
+    "pos": 57,
+    "codice": "V-00007",
+    "descrizione": "DADO MEDIO M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 58,
+    "codice": "V-00050",
+    "descrizione": "RONDELLA PIANA M14 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 59,
+    "codice": "V-00122",
+    "descrizione": "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 60,
+    "codice": "V-00105",
+    "descrizione": "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "qta": 1.0
+   },
+   {
+    "pos": 61,
+    "codice": "V-00047",
+    "descrizione": "RONDELLA PIANA M8 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 62,
+    "codice": "V-00082",
+    "descrizione": "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 63,
+    "codice": "V-00183",
+    "descrizione": "INSERTO ESAG. INOX M8 TESTA RID",
+    "qta": 4.0
+   },
+   {
+    "pos": 64,
+    "codice": "V-00323",
+    "descrizione": "SEGER PER ESTERNI D.20 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 65,
+    "codice": "V-00091",
+    "descrizione": "VITE A2-70 TE M10*25 UNI 5739 (GF)",
+    "qta": 4.0
+   },
+   {
+    "pos": 66,
+    "codice": "V-00005",
+    "descrizione": "DADO MEDIO M10 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 67,
+    "codice": "V-00048",
+    "descrizione": "RONDELLA PIANA M10 INOX",
+    "qta": 8.0
+   },
+   {
+    "pos": 68,
+    "codice": "V-00001",
+    "descrizione": "DADO MEDIO M4 INOX",
+    "qta": 4.0
+   },
+   {
+    "pos": 69,
+    "codice": "V-00004",
+    "descrizione": "DADO MEDIO M8 INOX",
+    "qta": 2.0
+   },
+   {
+    "pos": 70,
+    "codice": "V-00084",
+    "descrizione": "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 71,
+    "codice": "V-00094",
+    "descrizione": "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "qta": 6.0
+   },
+   {
+    "pos": 72,
+    "codice": "V-00191",
+    "descrizione": "VITE A2-70 TCEI M4*35 ISO 4762",
+    "qta": 2.0
+   },
+   {
+    "pos": 73,
+    "codice": "V-00367",
+    "descrizione": "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "qta": 2.0
+   },
+   {
+    "pos": 74,
+    "codice": "V-00188",
+    "descrizione": "MORSETTO PER FUNI INOX A4 5 8216",
+    "qta": 4.0
+   },
+   {
+    "pos": 75,
+    "codice": "V-00189",
+    "descrizione": "ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828",
+    "qta": 2.0
+   },
+   {
+    "pos": 76,
+    "codice": "SERVIZIO",
+    "descrizione": "Servizi: laser c/l, viteria e varie",
+    "qta": 1.0
+   }
+  ],
+  "carpe": {
+   "kg_teste": 105.6,
+   "kg_fiancate": 229.8,
+   "kg_telaio_50x50": 229.1,
+   "kg_telaio_100x50": 69.2,
+   "kg_tunnel": 26.4,
+   "kg_rinforzo": 33.5,
+   "kg_bicoclea": 0.0,
+   "kg_extra": 0.0,
+   "kg_totale": 693.6,
+   "sv_fiancate": 3590.0,
+   "n_telai": 6
+  },
+  "codice": "VSB-4000"
+ }
+}
+
+
+
+ exited 1 in 5261ms:
+
+Path                                                                     
+----                                                                     
+C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::C:\Users\rober\Desktop\DOCS DA 
+                    USB\favrin\FAVRIN_99_vasche\_codex\disegni\prima
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::C:\Users\rober\Desktop\DOCS DA 
+                    USB\favrin\FAVRIN_99_vasche\_codex\disegni
+PSChildName       : prima
+PSDrive           : C
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : True
+Name              : prima
+FullName          : C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\prima
+Parent            : disegni
+Exists            : True
+Root              : C:\
+Extension         : 
+CreationTime      : 13/12/2026 16:13:11
+CreationTimeUtc   : 13/12/2026 15:13:11
+LastAccessTime    : 13/12/2026 16:16:12
+LastAccessTimeUtc : 13/12/2026 15:16:12
+LastWriteTime     : 13/12/2026 16:13:30
+LastWriteTimeUtc  : 13/12/2026 15:13:30
+Attributes        : Directory
+Mode              : d-----
+BaseName          : prima
+Target            : {}
+LinkType          : 
+
+
+PSPath            : Microsoft.PowerShell.Core\FileSystem::C:\Users\rober\Desktop\DOCS DA 
+                    USB\favrin\FAVRIN_99_vasche\_codex\disegni\__pycache__
+PSParentPath      : Microsoft.PowerShell.Core\FileSystem::C:\Users\rober\Desktop\DOCS DA 
+                    USB\favrin\FAVRIN_99_vasche\_codex\disegni
+PSChildName       : __pycache__
+PSDrive           : C
+PSProvider        : Microsoft.PowerShell.Core\FileSystem
+PSIsContainer     : True
+Name              : __pycache__
+FullName          : C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\__pycache__
+Parent            : disegni
+Exists            : True
+Root              : C:\
+Extension         : 
+CreationTime      : 13/12/2026 16:14:24
+CreationTimeUtc   : 13/12/2026 15:14:24
+LastAccessTime    : 13/12/2026 16:16:12
+LastAccessTimeUtc : 13/12/2026 15:16:12
+LastWriteTime     : 13/12/2026 16:14:24
+LastWriteTimeUtc  : 13/12/2026 15:14:24
+Attributes        : Directory
+Mode              : d-----
+BaseName          : __pycache__
+Target            : {}
+LinkType          : 
+
+
+LastWriteTime : 13/12/2026 16:13:30
+Length        : 34674
+Name          : casi.json
+
+
+LastWriteTime : 13/12/2026 16:14:15
+Length        : 3883
+Name          : controlla_numeri.py
+
+
+LastWriteTime : 15/11/2026 03:27:38
+Length        : 10904
+Name          : disegno_vs.py
+
+
+LastWriteTime : 13/12/2026 16:14:22
+Length        : 969
+Name          : prova_disegni.py
+
+rg : Termine 'rg' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare 
+l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:2 car:37
++ Get-Location; Get-ChildItem -Force; rg --files --hidden -g AGENTS.md  ...
++                                     ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Get-ChildItem -LiteralPath prima -Name; $d = Get-Item -LiteralPath .; while ($d) { $a = Join-Path $d.FullName '"'AGENTS.md'; if (Test-Path -LiteralPath "'$a) { Get-Content -LiteralPath $a }; $d = $d.Parent }; Get-Command py,python -ErrorAction SilentlyContinue | Format-Table Name,Source; py -3 -I -c "import sys,ezdxf,matplotlib,numpy; print(sys.version,ezdxf.__version__,matplotlib.__version__)"' in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$c=Get-Content -Raw -Encoding UTF8 -LiteralPath casi.json | ConvertFrom-Json; foreach ($a in $c.PSObject.Properties) { $a.Name; $a.Value.v | ConvertTo-Json -Compress; $a.Value.righe.Count; $a.Value.righe | Sort-Object {$_.descrizione.Length} -Descending | Select-Object -First 4 | Format-Table }' in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ succeeded in 1360ms:
+VSS_S04
+{"L":7000.0,"W":3000.0,"HS":1600.0,"HO":2400.0,"NCO":1,"D":400,"KW":5.5,"AP":true,"CH":"pompa","SP":false,"LSP":0,"CENTR":false,"PROT":"cancello","QE":false,"VAR":false,"INV":false,"GRIGLIA":false,"SCARICO":"lato","KWAP":2.2,"SP2":0,"TELAI":10,"NMOT":1,"SPL":2.5,"LM":7.0}
+96
+
+pos codice     descrizione                                    qta
+--- ------     -----------                                    ---
+ 29 MC-I-0005  POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001) 1,0
+ 16 MP-0001-R1 POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30   8,0
+ 26 K-TLA5M61  CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50     1,0
+ 95 V-00189    ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828     2,0
+
+
+VSA_L4000
+{"L":4000.0,"W":2450.0,"HS":1000.0,"HO":2060.0,"NCO":1,"D":400,"KW":3.0,"AP":false,"CH":"pompa","SP":false,"LSP":0,"CENTR":false,"PROT":"cancello","QE":true,"VAR":true,"INV":false,"GRIGLIA":false,"SCARICO":"lato","KWAP":2.2,"SP2":0,"TELAI":6,"NMOT":1,"SPL":2.0,"LM":4.0}
+76
+
+pos codice     descrizione                                    qta
+--- ------     -----------                                    ---
+ 30 MC-I-0005  POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001) 1,0
+ 17 MP-0001-R1 POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30   5,0
+ 27 K-TLA5M61  CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50     1,0
+ 75 V-00189    ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828     2,0
+
+
+VSB_L4000
+{"L":4000.0,"W":2000.0,"HS":900.0,"HO":1650.0,"NCO":1,"D":400,"KW":3.0,"AP":false,"CH":"pompa","SP":false,"LSP":0,"CENTR":false,"PROT":"cancello","QE":true,"VAR":true,"INV":false,"GRIGLIA":false,"SCARICO":"lato","KWAP":2.2,"SP2":0,"TELAI":6,"NMOT":1,"SPL":2.0,"LM":4.0}
+76
+
+pos codice     descrizione                                    qta
+--- ------     -----------                                    ---
+ 30 MC-I-0005  POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001) 1,0
+ 17 MP-0001-R1 POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30   5,0
+ 27 K-TLA5M61  CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50     1,0
+ 75 V-00189    ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828     2,0
+
+
+
+ exited 1 in 5876ms:
+VSA_L4000.dxf
+VSA_L4000.png
+VSB_L4000.dxf
+VSB_L4000.png
+VSS_S04.dxf
+VSS_S04.png
+py : Termine 'py' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare 
+l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:2 car:286
++ ...  -ErrorAction SilentlyContinue | Format-Table Name,Source; py -3 -I - ...
++                                                                ~~
+    + CategoryInfo          : ObjectNotFound: (py:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$env:PATH -split '"';'; foreach ("'$p in @('"'C:\\Program Files','C:\\ProgramData','C:\\Users\\rober\\AppData\\Local\\Programs','C:\\Users\\rober\\AppData\\Local\\Python','C:\\Users\\rober\\AppData\\Local\\Microsoft\\WindowsApps','C:\\Users\\rober\\.codex','C:\\')) { if (Test-Path -LiteralPath "'$p) { Get-ChildItem -LiteralPath $p -Name -ErrorAction SilentlyContinue } }; Get-ItemProperty '"'HKCU:\\Software\\Python\\PythonCore\\*\\InstallPath','HKLM:\\Software\\Python\\PythonCore\\*\\InstallPath' -ErrorAction SilentlyContinue | Select-Object '(default)',ExecutablePath" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ exited 1 in 944ms:
+C:\Users\rober\.codex\tmp\arg0-windows\codex-arg0f7RCnU
+C:\Windows\system32
+C:\Windows
+C:\Windows\System32\Wbem
+C:\Windows\System32\WindowsPowerShell\v1.0\
+C:\Windows\System32\OpenSSH\
+C:\Program Files\nodejs\
+C:\Users\rober\AppData\Local\Programs\Python\Python311\Scripts\
+C:\Users\rober\AppData\Local\Programs\Python\Python311\
+C:\Users\rober\AppData\Local\Programs\Python\Python312\Scripts\
+C:\Users\rober\AppData\Local\Programs\Python\Python312\
+C:\Users\rober\AppData\Local\Programs\Python\Launcher\
+C:\Users\rober\AppData\Local\Microsoft\WindowsApps
+C:\Users\rober\AppData\Local\Python\bin
+C:\Users\rober\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build\bin
+C:\Users\rober\AppData\Roaming\npm
+C:\Users\rober\AppData\Local\Programs\Python\Python312
+C:\Users\rober\AppData\Local\Programs\Python\Python311
+C:\Program Files\nodejs
+Acer
+AcerCCAgent
+AcerDIAgent
+AcerQAAgent
+AMD
+Common Files
+CyberLink
+Google
+Internet Explorer
+Ledger Wallet
+Microsoft Analysis Services
+Microsoft Office
+Microsoft Office 15
+Microsoft OneDrive
+Microsoft SQL Server Compact Edition
+Microsoft Sync Framework
+Microsoft Synchronization Services
+ModifiableWindowsApps
+MSBuild
+nodejs
+OpenVPN
+Reference Assemblies
+Tesseract-OCR
+VideoLAN
+Windows Defender
+Windows Mail
+Windows Media Player
+Windows NT
+Windows Photo Viewer
+WindowsPowerShell
+XSense
+Acer
+AMD
+Claude
+CLSK
+Google
+install_backup
+install_clap
+Kaspersky Lab
+Microsoft
+Microsoft Help
+Microsoft OneDrive
+OEM
+OpenVPN
+Package Cache
+Packages
+Propagation
+regid.1991-06.com.microsoft
+SoftwareDistribution
+ssh
+USOPrivate
+USOShared
+Whesvc
+Test-Path : Accesso negato
+In riga:2 car:245
++ ... :\Users\rober\.codex','C:\')) { if (Test-Path -LiteralPath $p) { Get- ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\rober\...oft\WindowsApps:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+.sandbox
+.sandbox-bin
+.sandbox-secrets
+.tmp
+archived_sessions
+attachments
+automations
+browser
+cache
+code-review-plugin
+computer-use
+dictation-history
+drive-audit
+generated_images
+node_repl
+pets
+plugins
+project-chatgpt-pairing
+project-chatgpt-provisioning
+project-metadata-locks
+sessions
+skills
+sqlite
+thread-writer-locks
+tmp
+vendor_imports
+visualizations
+.codex-global-state.json
+.codex-global-state.json.bak
+.codex-global-state.sqlite
+.codex-provisioning-2e7116483e4f3aab.guard
+.codex-provisioning-342a0102d3422320.guard
+.codex-provisioning-6aa6c82e02fcb836.guard
+.codex-provisioning-8b78c482c11878f7.guard
+.desktop-created
+.sandbox_migration
+.sqlite-maintenance.lock
+auth.json
+auth.json.lock
+auth.lock
+cap_sid
+chrome-native-hosts-v2.json
+config.toml
+config.toml.copia_2026-12-01_prima_di_gmail_prompt
+goals_1.sqlite
+goals_1.sqlite-shm
+goals_1.sqlite-wal
+installation_id
+logs_2.sqlite
+logs_2.sqlite-shm
+logs_2.sqlite-wal
+memories_1.sqlite
+memories_1.sqlite-shm
+memories_1.sqlite-wal
+models_cache.codex_work_desktop.json
+models_cache.json
+queue_1.sqlite
+queue_1.sqlite-shm
+queue_1.sqlite-wal
+session_index.jsonl
+session_index.jsonl.lock
+state_5.sqlite
+state_5.sqlite-shm
+state_5.sqlite-wal
+thread_history_1.sqlite
+thread_history_1.sqlite-shm
+thread_history_1.sqlite-wal
+transcription-history.jsonl
+turn_metadata_1.sqlite
+turn_metadata_1.sqlite-shm
+turn_metadata_1.sqlite-wal
+inetpub
+Program Files
+Program Files (x86)
+Users
+Windows
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "& 'C:\\Users\\rober\\AppData\\Local\\Programs\\Python\\Python312\\python.exe' -I -c \"import sys,ezdxf,matplotlib,numpy; print(sys.version,ezdxf.__version__,matplotlib.__version__)\"; Get-ChildItem -Path 'C:\\Users\\rober\\AppData\\Local\\Packages' -Directory -ErrorAction SilentlyContinue | Where-Object Name -Like '*Python*' | Select-Object Name" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'foreach ($p in @('"'C:\\Users\\rober\\AppData\\Local\\Programs\\Python\\Python312','C:\\Users\\rober\\AppData\\Local\\Programs\\Python\\Python311','C:\\Users\\rober\\AppData\\Local\\Python\\bin','C:\\Users\\rober\\AppData\\Local\\Programs\\Python\\Launcher')) { Get-ChildItem -LiteralPath "'$p -Force -ErrorAction Continue | Select-Object Name }; Get-ChildItem -LiteralPath .. -Name; Get-Content -LiteralPath prima'"\\VSS_S04.dxf -TotalCount 20" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ exited 1 in 933ms:
+Impossibile eseguire il programma 'python.exe': Accesso negatoIn riga:2 car:1
++ & 'C:\Users\rober\AppData\Local\Programs\Python\Python312\python.exe' ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+In riga:2 car:1
++ & 'C:\Users\rober\AppData\Local\Programs\Python\Python312\python.exe' ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+
+ succeeded in 908ms:
+Get-ChildItem : Accesso al percorso 'C:\Users\rober\AppData\Local\Programs\Python\Python312' negato.
+In riga:2 car:234
++ ... uncher')) { Get-ChildItem -LiteralPath $p -Force -ErrorAction Continu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\rober\...ython\Python312:String) [Get-ChildItem], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Accesso al percorso 'C:\Users\rober\AppData\Local\Programs\Python\Python311' negato.
+In riga:2 car:234
++ ... uncher')) { Get-ChildItem -LiteralPath $p -Force -ErrorAction Continu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\rober\...ython\Python311:String) [Get-ChildItem], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Accesso al percorso 'C:\Users\rober\AppData\Local\Python\bin' negato.
+In riga:2 car:234
++ ... uncher')) { Get-ChildItem -LiteralPath $p -Force -ErrorAction Continu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\rober\AppData\Local\Python\bin:String) [Get-ChildItem], Unau 
+   thorizedAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Accesso al percorso 'C:\Users\rober\AppData\Local\Programs\Python\Launcher' negato.
+In riga:2 car:234
++ ... uncher')) { Get-ChildItem -LiteralPath $p -Force -ErrorAction Continu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\rober\...Python\Launcher:String) [Get-ChildItem], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : DirUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+disegni
+disegni_err.txt
+disegni_impronte_prima.txt
+disegni_log.txt
+disegni_richiesta.md
+disegni_risposta.md
+disegno_vs_originale.py
+genera_casi.py
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1032
+  9
+$ACADMAINTVER
+ 90
+4
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$files = Get-ChildItem -LiteralPath prima -Filter '"'*.dxf'; foreach ("'$f in $files) { $a = [IO.File]::ReadAllLines($f.FullName); $a | Select-String -Pattern '"'altre |configuratore FAVRIN_99|"'^1:[0-9]+$'"' | ForEach-Object Line; Write-Output "'$f.Name }; Get-Command node -ErrorAction SilentlyContinue | Select-Object Name,Source; git status --short' in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ exited 1 in 3711ms:
+Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo
+1:40
+configuratore FAVRIN_99
+... altre 10 righe nella distinta del configuratore
+VSA_L4000.dxf
+Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo
+1:40
+configuratore FAVRIN_99
+... altre 10 righe nella distinta del configuratore
+VSB_L4000.dxf
+Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo
+1:50
+configuratore FAVRIN_99
+... altre 30 righe nella distinta del configuratore
+VSS_S04.dxf
+
+Name     Source                          
+----     ------                          
+node.exe C:\Program Files\nodejs\node.exe
+git : Termine 'git' non riconosciuto come nome di cmdlet, funzione, programma eseguibile o file script. Controllare 
+l'ortografia del nome o verificare che il percorso sia incluso e corretto, quindi riprovare.
+In riga:2 car:323
++ ... ErrorAction SilentlyContinue | Select-Object Name,Source; git status  ...
++                                                               ~~~
+    + CategoryInfo          : ObjectNotFound: (git:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+
+
+codex
+Le tavole originali mostrano 66 righe di distinta per caso. Ho impostato l’impaginazione per ospitarne fino a 96 sullo stesso A3, mantenendo le scale originali di 1:40 e 1:50 per i tre esempi.
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-FileHash -LiteralPath 'casi.json','prova_disegni.py','controlla_numeri.py'; Get-ChildItem -LiteralPath prima -File | Get-FileHash; Get-Content -LiteralPath controlla_numeri.py -Tail 23" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ succeeded in 1415ms:
+
+Algorithm       Hash                                                                   Path                            
+---------       ----                                                                   ----                            
+SHA256          53C33516DEF75CFB85975AD95D48F21CCCC469C79C6DF536740867D5ABC6DCD5       C:\Users\rober\Desktop\DOCS D...
+SHA256          26D6742AD76CB523D503C5197F1BD003A9727CE5D611AC4F9AC8971CBB50EF83       C:\Users\rober\Desktop\DOCS D...
+SHA256          A1414C935CF58F6B8D0E4B1E4FBDB97E1DAF4CCC22122C734FE51ED4F988750D       C:\Users\rober\Desktop\DOCS D...
+SHA256          479B5A37260552A64F68C1034E28B14022874FABC8392795BEC16C37C7F344E4       C:\Users\rober\Desktop\DOCS D...
+SHA256          ED328F5DEEDB3554F82795D7E4711CFEEE1CAF9001116AFB5FF2833B05378C7A       C:\Users\rober\Desktop\DOCS D...
+SHA256          93BD4BBD8A7184985BA44CEE2B58E17DA77AD53EB45BE77D876E334ABA318623       C:\Users\rober\Desktop\DOCS D...
+SHA256          0A57348B7A4CBEE49C5F50790D4324C2B0F3D1D268EF6E9EC0CF9021E1482DFF       C:\Users\rober\Desktop\DOCS D...
+SHA256          8E62A56E7F68ABF5CE950833E6C92E25CA40530AF85033D5AF1FAAFE19F7C555       C:\Users\rober\Desktop\DOCS D...
+SHA256          276AC6FED8F06564DD7869CAFA13F588197BE2664452DEF0E5D18CFA3A3A009A       C:\Users\rober\Desktop\DOCS D...
+    print("== %s: quote prima %d dopo %d; numeri nei testi prima %d dopo %d" % (nome, len(A["quote"]), len(B["quote"]), len(A["numeri"]), len(B["numeri"])))
+    print("   quote dopo:", sorted(B["quote"], key=lambda x: x[1]))
+    if persi:
+        print("   numeri dei testi di prima che dopo non ci sono:", persi)
+    if nuovi:
+        print("   numeri nuovi nei testi:", nuovi)
+    return male
+
+
+def main(da, a):
+    male = []
+    for f in sorted(os.listdir(da)):
+        if f.lower().endswith(".dxf") and os.path.exists(os.path.join(a, f)):
+            male += confronta(os.path.join(da, f), os.path.join(a, f), f)
+    print()
+    print("ESITO:", "OK" if not male else "NON TORNA")
+    for m in male:
+        print("  -", m)
+    return 1 if male else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1], sys.argv[2]))
+
+
+
+apply patch
+patch: completed
+C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\disegno_vs.py
+diff --git a/disegno_vs.py b/disegno_vs.py
+deleted file mode 100644
+index a4741bbe4613b3ce76327a9e933e64a0218d962a..0000000000000000000000000000000000000000
+--- a/disegno_vs.py
++++ /dev/null
+@@ -1,193 +0,0 @@
+-# -*- coding: utf-8 -*-
+-"""Disegno schematico della vasca VS e VSS: vista laterale, sezione, quote principali, cartiglio Favrin, distinta.
+-DXF R2018 con i layer dell'ufficio tecnico (come il prototipo NU di FAVRIN_90) e anteprima PNG."""
+-import math
+-from datetime import date
+-
+-SCALE = (20, 25, 30, 40, 50, 60, 75)
+-
+-
+-def disegna(p, v, righe, carpe, codice, out_dxf):
+-    import ezdxf
+-    doc = ezdxf.new("R2018", setup=True)
+-    doc.header["$INSUNITS"] = 4
+-    for nome, col, lt in (("1QUOTE", 1, "CONTINUOUS"), ("2ASSI", 4, "CENTER"), ("3TESTO", 7, "CONTINUOUS"),
+-                          ("4NASCOSTA", 8, "DASHED"), ("5SEZIONE", 3, "CONTINUOUS"), ("6CORNICE", 5, "CONTINUOUS"),
+-                          ("CARTIGLIO", 5, "CONTINUOUS"), ("DISTINTA", 7, "CONTINUOUS"), ("MACCHINA", 7, "CONTINUOUS")):
+-        if nome not in doc.layers:
+-            doc.layers.add(nome, color=col, linetype=lt if lt in doc.linetypes else "CONTINUOUS")
+-    msp = doc.modelspace()
+-    L, W, HS, HO, D, NCO = v["L"], v["W"], v["HS"], v["HO"], v["D"], v["NCO"]
+-    ht = 650.0                      # altezza della canala da terra (telaio)
+-    lt = 600.0 if v["CH"] != "nessuno" else 0.0
+-    mot = 900.0                     # ingombro del motoriduttore in testa
+-    larg = mot + L + lt + 1200 + W + 1800
+-    alt = ht + HO + 1400
+-    s = next((x for x in SCALE if larg <= 0.74 * 420 * x and alt <= 0.50 * 297 * x), SCALE[-1])
+-    Wf, Hf = 420.0 * s, 297.0 * s
+-    th = 2.5 * s
+-    q = {"layer": "1QUOTE"}
+-    ov = {"dimtxt": th, "dimasz": th, "dimexe": th / 2, "dimexo": th / 2, "dimgap": th / 3}
+-
+-    def qlin(p1, p2, base, angle=0, txt="<>"):
+-        d = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt, dxfattribs=q, override=ov)
+-        d.render()
+-
+-    def pl(pts, layer="MACCHINA", close=False):
+-        msp.add_lwpolyline(pts, close=close, dxfattribs={"layer": layer})
+-
+-    def testo(t, x, y, h=None, layer="3TESTO"):
+-        msp.add_text(t, height=h or th, dxfattribs={"layer": layer}).set_placement((x, y))
+-
+-    # ---------------- vista laterale (dal lato scarico)
+-    x0 = 0.04 * Wf + mot
+-    y0 = 0.40 * Hf
+-    rc = D / 2.0 + 25                                   # raggio della canala
+-    yc = y0 + ht + rc                                   # asse coclea
+-    pl([(x0, y0 + ht), (x0 + L, y0 + ht), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO)], close=True)
+-    pl([(x0, y0 + ht + HS), (x0 + L, y0 + ht + HS)], "4NASCOSTA")       # bordo lato scarico (piu' basso)
+-    if v["SCARICO"] == "lato" and p.get("sponda_idr"):
+-        lsp = min(L, v["LSP"] or L)
+-        pl([(x0 + (L - lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS + 120),
+-            (x0 + (L - lsp) / 2, y0 + ht + HS + 120)], "5SEZIONE", close=True)
+-        testo("sponda idraulica L=%d" % lsp, x0 + L / 2 - 6 * th, y0 + ht + HS + 200, th * 0.8)
+-    msp.add_line((x0 - mot - 200, yc), (x0 + L + lt + 300, yc), dxfattribs={"layer": "2ASSI"})
+-    # telai e piedi
+-    nt = carpe["n_telai"]
+-    for k in range(nt):
+-        xk = x0 + 100 + k * (L - 200) / max(1, nt - 1)
+-        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, y0 + ht), (xk - 25, y0 + ht)], close=True)
+-    pl([(x0, y0 + 120), (x0 + L, y0 + 120)])
+-    # motoriduttore in testa
+-    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280), (x0 - mot, yc + 280)], close=True)
+-    msp.add_circle((x0 - mot - 150, yc), 180, dxfattribs={"layer": "MACCHINA"})
+-    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]), x0 - mot, yc + 360, th * 0.8)
+-    # tunnel di scarico e chiusino
+-    if lt:
+-        pl([(x0 + L, yc - rc), (x0 + L + lt, yc - rc), (x0 + L + lt, yc + rc), (x0 + L, yc + rc)], close=True)
+-        pl([(x0 + L + lt, yc - rc - 60), (x0 + L + lt + 40, yc - rc - 60), (x0 + L + lt + 40, yc + rc + 60), (x0 + L + lt, yc + rc + 60)],
+-           "5SEZIONE", close=True)
+-        testo("chiusino %s" % {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}.get(v["CH"], ""),
+-              x0 + L - 100, yc - rc - 3 * th, th * 0.8)
+-    if v["AP"]:
+-        msp.add_line((x0, yc + rc + 650), (x0 + L, yc + rc + 650), dxfattribs={"layer": "4NASCOSTA"})
+-        testo("coclea antiponte o300", x0 + 0.3 * L, yc + rc + 700, th * 0.8)
+-    # protezione
+-    if v["PROT"] in ("cancello", "ribaltamento"):
+-        pl([(x0, y0 + ht + HO + 150), (x0 + L, y0 + ht + HO + 150)], "4NASCOSTA")
+-        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"), x0 + 100, y0 + ht + HO + 250, th * 0.8)
+-    msp.add_line((x0 - mot - 300, y0), (x0 + L + lt + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((x0, y0 + ht + HO), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO + 700), txt="L utile %d" % L)
+-    qlin((x0 + L + lt + 200, y0), (x0 + L + lt + 200, y0 + ht + HO), (x0 + L + lt + 650, 0), angle=90, txt="%d" % (ht + HO))
+-    qlin((x0 - mot - 450, y0 + ht), (x0 - mot - 450, y0 + ht + HS), (x0 - mot - 650, 0), angle=90, txt="%d" % HS)
+-    testo("VISTA LATERALE (lato scarico)", x0, y0 - 3 * th)
+-
+-    # ---------------- sezione trasversale
+-    xs = x0 + L + lt + 1500
+-    ys = y0 + ht
+-    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0     # larghezza della canala sul fondo
+-    xa = xs + (W - fondo) / 2.0
+-    xb = xa + fondo
+-    pts = [(xs, ys + HO), (xa, ys + rc)]
+-    if NCO == 1:
+-        cx = [xs + W / 2.0]
+-    else:
+-        cx = [xa + rc, xb - rc]
+-    pl(pts, "5SEZIONE")
+-    pl([(xb, ys + rc), (xs + W, ys + HS)], "5SEZIONE")
+-    for c in cx:
+-        msp.add_arc((c, ys + rc), rc, 180, 360, dxfattribs={"layer": "5SEZIONE"})
+-        msp.add_circle((c, ys + rc), D / 2.0, dxfattribs={"layer": "MACCHINA"})
+-        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57), dxfattribs={"layer": "MACCHINA"})
+-        msp.add_line((c, ys - 150), (c, ys + HO + 200), dxfattribs={"layer": "2ASSI"})
+-    if NCO >= 2:
+-        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150), (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
+-    if v["AP"]:
+-        msp.add_circle((xs + W * 0.30, ys + rc + 650), 150, dxfattribs={"layer": "MACCHINA"})
+-    pl([(xs - 60, y0), (xs - 60, ys + HO), (xs - 10, ys + HO), (xs - 10, y0)], close=True)
+-    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS), (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
+-    pl([(xs - 60, ys - 50), (xs + W + 60, ys - 50)])
+-    msp.add_line((xs - 400, y0), (xs + W + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((xs, ys + HO), (xs + W, ys + HO), (xs, ys + HO + 500), txt="W %d" % W)
+-    qlin((xs - 250, ys), (xs - 250, ys + HO), (xs - 550, 0), angle=90, txt="%d" % HO)
+-    qlin((xs + W + 250, ys), (xs + W + 250, ys + HS), (xs + W + 550, 0), angle=90, txt="%d" % HS)
+-    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs, y0 - 3 * th)
+-    testo("lato opposto", xs - 200, ys + HO + 900, th * 0.8)
+-    testo("lato scarico", xs + W - 900, ys + HO + 900, th * 0.8)
+-
+-    # ---------------- dati principali
+-    tx, ty = 0.04 * Wf, 0.35 * Hf
+-    dati = ["Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" % ("%.1f" % v["SPL"]).replace(".", ","),
+-            "Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
+-            (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"], carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),
+-            "Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),
+-            "Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo"]
+-    for t in dati:
+-        testo(t, tx, ty, th * 0.8)
+-        ty -= th * 1.4
+-
+-    # ---------------- cornice e cartiglio
+-    pl([(0, 0), (Wf, 0), (Wf, Hf), (0, Hf)], "6CORNICE", close=True)
+-    blk = doc.blocks.new("CARTIGLIO_VS_CFG")
+-    bw, bh = 180, 40
+-    blk.add_lwpolyline([(0, 0), (bw, 0), (bw, bh), (0, bh)], close=True)
+-    for y in (10, 20, 30):
+-        blk.add_line((0, y), (bw, y))
+-    blk.add_line((110, 0), (110, bh))
+-    campi = [("DENOMINAZIONE", 2, 32), ("CODICE", 2, 22), ("REVISIONE", 112, 22), ("OFFERTA", 2, 12), ("COMMESSA", 112, 12),
+-             ("DATA", 2, 2), ("SCALA", 112, 32), ("DISEGNO", 112, 2)]
+-    for tag, x, y in campi:
+-        blk.add_attdef(tag, (x, y + 2), dxfattribs={"height": 3.0})
+-        blk.add_text(tag.capitalize() + ":", dxfattribs={"height": 1.6}).set_placement((x, y + 7.2))
+-    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", dxfattribs={"height": 2.2}).set_placement((2, bh + 2))
+-    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (Wf - bw * s - 5 * s, 5 * s), dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s})
+-    ins.add_auto_attribs({"DENOMINAZIONE": ("VASCA A COCLEA" if NCO == 1 else "VASCA A DUE COCLEE") + " %s L=%d" % (p["serie"], L),
+-                          "CODICE": codice, "REVISIONE": "0", "OFFERTA": str(p.get("offerta") or ""), "COMMESSA": "",
+-                          "DATA": date.today().strftime("%d/%m/%Y"), "SCALA": "1:%d" % s, "DISEGNO": "configuratore FAVRIN_99"})
+-
+-    # ---------------- distinta (in basso a sinistra, accanto al cartiglio)
+-    bx, by = 0.04 * Wf, 0.27 * Hf
+-    testo("DISTINTA COMMERCIALI %s  (generata dalle regole, da verificare)" % codice, bx, by, th * 0.8, "DISTINTA")
+-    by -= th * 1.5
+-    col2 = bx + 0.30 * Wf
+-    yy, xx = by, bx
+-    limite = 5 * s + th
+-    mostrate = 0
+-    for r in righe:
+-        qv = r["qta"]
+-        qs = ("%g" % qv) if isinstance(qv, (int, float)) else "?"
+-        for dx_, t in ((0, "%d" % r["pos"]), (5, r["codice"] or "(da trovare)"), (30, str(r["descrizione"] or "")[:44]), (118, qs)):
+-            testo(t, xx + dx_ * s, yy, th * 0.55, "DISTINTA")
+-        yy -= th * 0.85
+-        mostrate += 1
+-        if yy < limite:
+-            if xx == bx:
+-                xx, yy = col2, by
+-            else:
+-                break
+-    if mostrate < len(righe):
+-        testo("... altre %d righe nella distinta del configuratore" % (len(righe) - mostrate), xx, yy, th * 0.55, "DISTINTA")
+-    doc.saveas(out_dxf)
+-    return {"scala": s}
+-
+-
+-def anteprima(dxf, png):
+-    import matplotlib
+-    matplotlib.use("Agg")
+-    import matplotlib.pyplot as plt
+-    import ezdxf
+-    from ezdxf.addons.drawing import RenderContext, Frontend
+-    from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
+-    doc = ezdxf.readfile(dxf)
+-    fig = plt.figure(figsize=(16, 11.3))
+-    ax = fig.add_axes([0, 0, 1, 1])
+-    ctx = RenderContext(doc)
+-    ctx.set_current_layout(doc.modelspace())
+-    try:
+-        from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy, ColorPolicy
+-        cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK)
+-        Frontend(ctx, MatplotlibBackend(ax), config=cfg).draw_layout(doc.modelspace(), finalize=True)
+-    except ImportError:
+-        Frontend(ctx, MatplotlibBackend(ax)).draw_layout(doc.modelspace(), finalize=True)
+-    fig.savefig(png, dpi=110, facecolor="white")
+-    plt.close(fig)
+
+apply patch
+patch: completed
+C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\disegno_vs.py
+diff --git a/disegno_vs.py b/disegno_vs.py
+index a4741bbe4613b3ce76327a9e933e64a0218d962a..f8a7fb95c1f1421b66cf9868129def0a3441b56f
+--- a/disegno_vs.py
++++ b/disegno_vs.py
+@@ -1,193 +1,380 @@
+ # -*- coding: utf-8 -*-
+-"""Disegno schematico della vasca VS e VSS: vista laterale, sezione, quote principali, cartiglio Favrin, distinta.
+-DXF R2018 con i layer dell'ufficio tecnico (come il prototipo NU di FAVRIN_90) e anteprima PNG."""
+-import math
++"""Tavola schematica A3 delle vasche a coclea, in DXF R2018 e PNG."""
+ from datetime import date
+ 
+-SCALE = (20, 25, 30, 40, 50, 60, 75)
+ 
++SCALE = (20, 25, 30, 40, 50, 60, 75, 100)
++A3 = (420, 297)
++CORNICE = (20, 10, 410, 287)
++STILE_QUOTE = "FAVRIN"
++TITOLI = "FAVRIN_TITOLI"
++TERRA = 200
++
+ 
+-def disegna(p, v, righe, carpe, codice, out_dxf):
+-    import ezdxf
+-    doc = ezdxf.new("R2018", setup=True)
++def _imposta_dxf(doc, s):
+     doc.header["$INSUNITS"] = 4
+-    for nome, col, lt in (("1QUOTE", 1, "CONTINUOUS"), ("2ASSI", 4, "CENTER"), ("3TESTO", 7, "CONTINUOUS"),
+-                          ("4NASCOSTA", 8, "DASHED"), ("5SEZIONE", 3, "CONTINUOUS"), ("6CORNICE", 5, "CONTINUOUS"),
+-                          ("CARTIGLIO", 5, "CONTINUOUS"), ("DISTINTA", 7, "CONTINUOUS"), ("MACCHINA", 7, "CONTINUOUS")):
+-        if nome not in doc.layers:
+-            doc.layers.add(nome, color=col, linetype=lt if lt in doc.linetypes else "CONTINUOUS")
+-    msp = doc.modelspace()
+-    L, W, HS, HO, D, NCO = v["L"], v["W"], v["HS"], v["HO"], v["D"], v["NCO"]
+-    ht = 650.0                      # altezza della canala da terra (telaio)
+-    lt = 600.0 if v["CH"] != "nessuno" else 0.0
+-    mot = 900.0                     # ingombro del motoriduttore in testa
+-    larg = mot + L + lt + 1200 + W + 1800
+-    alt = ht + HO + 1400
+-    s = next((x for x in SCALE if larg <= 0.74 * 420 * x and alt <= 0.50 * 297 * x), SCALE[-1])
+-    Wf, Hf = 420.0 * s, 297.0 * s
+-    th = 2.5 * s
+-    q = {"layer": "1QUOTE"}
+-    ov = {"dimtxt": th, "dimasz": th, "dimexe": th / 2, "dimexo": th / 2, "dimgap": th / 3}
++    doc.header["$LWDISPLAY"] = 1
++    doc.header["$LTSCALE"] = s
++    doc.styles.get("Standard").dxf.font = "arial.ttf"
++    doc.styles.new(TITOLI, dxfattribs={"font": "arialbd.ttf"})
++
++    # Pattern e parametri del dimstyle espressi in mm di carta.
++    doc.linetypes.add("CENTER", pattern=[13, 8, -2, 1, -2], description="Asse")
++    doc.linetypes.add("DASHED", pattern=[5, 3, -2], description="Nascosta")
++    for nome, lt, spessore in (
++        ("1QUOTE", "Continuous", 18),
++        ("2ASSI", "CENTER", 18),
++        ("3TESTO", "Continuous", 25),
++        ("4NASCOSTA", "DASHED", 18),
++        ("5SEZIONE", "Continuous", 50),
++        ("6CORNICE", "Continuous", 70),
++        ("CARTIGLIO", "Continuous", 50),
++        ("DISTINTA", "Continuous", 25),
++        ("MACCHINA", "Continuous", 50),
++        ("DETTAGLI", "Continuous", 35),
++        ("RICHIAMI", "Continuous", 18),
++        ("CARTIGLIO_GRIGLIA", "Continuous", 35),
++        ("TABELLA_BORDI", "Continuous", 35),
++        ("TABELLA_GRIGLIA", "Continuous", 13),
++    ):
++        doc.layers.add(nome, color=7, linetype=lt, lineweight=spessore)
+ 
++    doc.dimstyles.new(STILE_QUOTE, dxfattribs={
++        "dimscale": s,
++        "dimtxt": 2.8,
++        "dimasz": 2.2,  # freccia chiusa piena, standard AutoCAD
++        "dimexo": 1.15,
++        "dimexe": 1.4,
++        "dimgap": 0.85,
++        "dimtad": 1,
++        "dimdec": 1,
++        "dimzin": 8,
++        "dimdsep": 44,
++        "dimlfac": 1,
++    })
++    doc.header["$DIMSTYLE"] = STILE_QUOTE
++    doc.header["$DIMSCALE"] = s
++    doc.set_modelspace_vport(height=A3[1] * s, center=(A3[0] * s / 2, A3[1] * s / 2))
++
++
++def _ingombri_viste(L, W, lt, mot, s):
++    # Distanze dalla spalla sinistra di ciascuna vista, in mm modello,
++    # comprendendo la quotatura e lo spazio per il testo verticale.
++    sx = mot + 330 + 12 * s
++    dx = L + lt + 400 + 10 * s
++    sez = max(400, 60 + 12 * s)
++    return sx, dx, sez, W + sez
++
++
++def _disegna_viste(msp, p, v, carpe, s, ht, lt, mot):
++    from ezdxf.enums import TextEntityAlignment
++
++    L, W, HS, HO, D, NCO = (v[k] for k in ("L", "W", "HS", "HO", "D", "NCO"))
++    sx, dx, ss, sd = _ingombri_viste(L, W, lt, mot, s)
++    sinistra, _, destra, _ = CORNICE
++    spazio = (destra - sinistra - 8) * s - (sx + dx + ss + sd)
++    margine = max(0, (spazio - 12 * s) / 3)
++    x0 = (sinistra + 4) * s + margine + sx
++    xs = x0 + dx + 12 * s + margine + ss
++    y0 = TERRA * s
++    ys = y0 + ht
++    rc = D / 2.0 + 25
++    yc = ys + rc
++    xt = x0 + L + lt
++    alto = ys + HO
++    guardia = v["PROT"] in ("cancello", "ribaltamento")
++    alto_sagoma = alto + (150 if guardia else 0)
++
+     def qlin(p1, p2, base, angle=0, txt="<>"):
+-        d = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt, dxfattribs=q, override=ov)
+-        d.render()
++        dim = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt,
++                                 dimstyle=STILE_QUOTE, dxfattribs={"layer": "1QUOTE"})
++        dim.render()
+ 
+     def pl(pts, layer="MACCHINA", close=False):
+         msp.add_lwpolyline(pts, close=close, dxfattribs={"layer": layer})
+ 
+-    def testo(t, x, y, h=None, layer="3TESTO"):
+-        msp.add_text(t, height=h or th, dxfattribs={"layer": layer}).set_placement((x, y))
++    def linea(p1, p2, layer):
++        msp.add_line(p1, p2, dxfattribs={"layer": layer})
+ 
+-    # ---------------- vista laterale (dal lato scarico)
+-    x0 = 0.04 * Wf + mot
+-    y0 = 0.40 * Hf
+-    rc = D / 2.0 + 25                                   # raggio della canala
+-    yc = y0 + ht + rc                                   # asse coclea
+-    pl([(x0, y0 + ht), (x0 + L, y0 + ht), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO)], close=True)
+-    pl([(x0, y0 + ht + HS), (x0 + L, y0 + ht + HS)], "4NASCOSTA")       # bordo lato scarico (piu' basso)
++    def testo(t, x, y, h=2.3, align=TextEntityAlignment.CENTER, stile="Standard"):
++        msp.add_text(t, height=h * s, dxfattribs={"layer": "3TESTO", "style": stile}
++                     ).set_placement((x, y), align=align)
++
++    # Vista laterale dal lato scarico.
++    pl([(x0, ys), (x0 + L, ys), (x0 + L, alto), (x0, alto)], close=True)
++    linea((x0, ys + HS), (x0 + L, ys + HS), "4NASCOSTA")
+     if v["SCARICO"] == "lato" and p.get("sponda_idr"):
+         lsp = min(L, v["LSP"] or L)
+-        pl([(x0 + (L - lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS + 120),
+-            (x0 + (L - lsp) / 2, y0 + ht + HS + 120)], "5SEZIONE", close=True)
+-        testo("sponda idraulica L=%d" % lsp, x0 + L / 2 - 6 * th, y0 + ht + HS + 200, th * 0.8)
+-    msp.add_line((x0 - mot - 200, yc), (x0 + L + lt + 300, yc), dxfattribs={"layer": "2ASSI"})
+-    # telai e piedi
++        a = x0 + (L - lsp) / 2
++        b = a + lsp
++        ysp = ys + HS + 120
++        pl([(a, ys + HS), (b, ys + HS), (b, ysp), (a, ysp)], "5SEZIONE", close=True)
++        if ysp + 5 * s < alto or ysp > alto_sagoma:
++            ynota = ysp + 1.6 * s
++        else:
++            ynota = ys + HS - 4.1 * s
++        testo("sponda idraulica L=%d" % lsp, x0 + L * 0.71, ynota)
++        alto_sagoma = max(alto_sagoma, ysp, ynota + 2.3 * s)
++
++    linea((x0 - mot - 200, yc), (xt + 300, yc), "2ASSI")
+     nt = carpe["n_telai"]
+     for k in range(nt):
+         xk = x0 + 100 + k * (L - 200) / max(1, nt - 1)
+-        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, y0 + ht), (xk - 25, y0 + ht)], close=True)
+-    pl([(x0, y0 + 120), (x0 + L, y0 + 120)])
+-    # motoriduttore in testa
+-    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280), (x0 - mot, yc + 280)], close=True)
++        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, ys), (xk - 25, ys)], close=True)
++    linea((x0, y0 + 120), (x0 + L, y0 + 120), "DETTAGLI")
++    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280),
++        (x0 - mot, yc + 280)], close=True)
+     msp.add_circle((x0 - mot - 150, yc), 180, dxfattribs={"layer": "MACCHINA"})
+-    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]), x0 - mot, yc + 360, th * 0.8)
+-    # tunnel di scarico e chiusino
++    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]),
++          x0 - 2 * s, yc + max(280, rc) + 2 * s, align=TextEntityAlignment.RIGHT)
++
+     if lt:
+-        pl([(x0 + L, yc - rc), (x0 + L + lt, yc - rc), (x0 + L + lt, yc + rc), (x0 + L, yc + rc)], close=True)
+-        pl([(x0 + L + lt, yc - rc - 60), (x0 + L + lt + 40, yc - rc - 60), (x0 + L + lt + 40, yc + rc + 60), (x0 + L + lt, yc + rc + 60)],
+-           "5SEZIONE", close=True)
+-        testo("chiusino %s" % {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}.get(v["CH"], ""),
+-              x0 + L - 100, yc - rc - 3 * th, th * 0.8)
++        pl([(x0 + L, yc - rc), (xt, yc - rc), (xt, yc + rc), (x0 + L, yc + rc)], close=True)
++        pl([(xt, yc - rc - 60), (xt + 40, yc - rc - 60),
++            (xt + 40, yc + rc + 60), (xt, yc + rc + 60)], "5SEZIONE", close=True)
++        chiusino = {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}
++        nx = xt - 2 * s
++        testo("chiusino %s" % chiusino.get(v["CH"], ""), nx, y0 - 6 * s,
++              align=TextEntityAlignment.RIGHT)
++        pl([(xt + 40, yc - rc - 60), (xt + 40, y0 - 5 * s),
++            (nx + s, y0 - 5 * s)], "RICHIAMI")
+     if v["AP"]:
+-        msp.add_line((x0, yc + rc + 650), (x0 + L, yc + rc + 650), dxfattribs={"layer": "4NASCOSTA"})
+-        testo("coclea antiponte o300", x0 + 0.3 * L, yc + rc + 700, th * 0.8)
+-    # protezione
+-    if v["PROT"] in ("cancello", "ribaltamento"):
+-        pl([(x0, y0 + ht + HO + 150), (x0 + L, y0 + ht + HO + 150)], "4NASCOSTA")
+-        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"), x0 + 100, y0 + ht + HO + 250, th * 0.8)
+-    msp.add_line((x0 - mot - 300, y0), (x0 + L + lt + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((x0, y0 + ht + HO), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO + 700), txt="L utile %d" % L)
+-    qlin((x0 + L + lt + 200, y0), (x0 + L + lt + 200, y0 + ht + HO), (x0 + L + lt + 650, 0), angle=90, txt="%d" % (ht + HO))
+-    qlin((x0 - mot - 450, y0 + ht), (x0 - mot - 450, y0 + ht + HS), (x0 - mot - 650, 0), angle=90, txt="%d" % HS)
+-    testo("VISTA LATERALE (lato scarico)", x0, y0 - 3 * th)
++        yap = yc + rc + 650
++        linea((x0, yap), (x0 + L, yap), "4NASCOSTA")
++        # Sposta la nota sotto l'antiponte se il bordo o la protezione sono vicini.
++        ostacoli = (ys + HS, alto, alto + 150) if guardia else (ys + HS, alto)
++        spazio_sopra = all(not 0 < y - yap < 5 * s for y in ostacoli)
++        testo("coclea antiponte o300", x0 + 0.32 * L, yap + (1.6 if spazio_sopra else -4.1) * s)
++        alto_sagoma = max(alto_sagoma, yap + 4 * s)
++    if guardia:
++        linea((x0, alto + 150), (x0 + L, alto + 150), "4NASCOSTA")
++        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"),
++              x0 + L * 0.25, alto + 150 + 1.6 * s)
++
++    linea((x0 - mot - 300, y0), (xt + 400, y0), "2ASSI")
++    alto_quota = max(alto + (150 if guardia else 0) + 8 * s, alto_sagoma + 4 * s)
++    bordo = alto + (150 if guardia else 0)
++    qlin((x0, bordo), (x0 + L, bordo), (x0, alto_quota), txt="L utile <>")
++    qlin((xt + 400, y0), (x0 + L, alto), (xt + 400 + 6 * s, y0), angle=90)
++    xhs = x0 - mot - 330
++    qlin((xhs, ys), (xhs, ys + HS), (xhs - 6 * s, ys), angle=90)
++    centro = (x0 - mot - 330 + xt + (40 if lt else 0)) / 2
++    testo("VISTA LATERALE (lato scarico)", centro, y0 - 8 * s, 2.8, stile=TITOLI)
+ 
+-    # ---------------- sezione trasversale
+-    xs = x0 + L + lt + 1500
+-    ys = y0 + ht
+-    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0     # larghezza della canala sul fondo
++    # Sezione trasversale, sulla stessa linea di terra.
++    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0
+     xa = xs + (W - fondo) / 2.0
+     xb = xa + fondo
+-    pts = [(xs, ys + HO), (xa, ys + rc)]
+-    if NCO == 1:
+-        cx = [xs + W / 2.0]
+-    else:
+-        cx = [xa + rc, xb - rc]
+-    pl(pts, "5SEZIONE")
++    cx = [xs + W / 2.0] if NCO == 1 else [xa + rc, xb - rc]
++    pl([(xs, alto), (xa, ys + rc)], "5SEZIONE")
+     pl([(xb, ys + rc), (xs + W, ys + HS)], "5SEZIONE")
+     for c in cx:
+         msp.add_arc((c, ys + rc), rc, 180, 360, dxfattribs={"layer": "5SEZIONE"})
+         msp.add_circle((c, ys + rc), D / 2.0, dxfattribs={"layer": "MACCHINA"})
+-        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57), dxfattribs={"layer": "MACCHINA"})
+-        msp.add_line((c, ys - 150), (c, ys + HO + 200), dxfattribs={"layer": "2ASSI"})
++        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57),
++                       dxfattribs={"layer": "DETTAGLI"})
++        linea((c, ys - 150), (c, alto + 200), "2ASSI")
+     if NCO >= 2:
+-        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150), (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
++        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150),
++            (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
+     if v["AP"]:
+         msp.add_circle((xs + W * 0.30, ys + rc + 650), 150, dxfattribs={"layer": "MACCHINA"})
+-    pl([(xs - 60, y0), (xs - 60, ys + HO), (xs - 10, ys + HO), (xs - 10, y0)], close=True)
+-    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS), (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
+-    pl([(xs - 60, ys - 50), (xs + W + 60, ys - 50)])
+-    msp.add_line((xs - 400, y0), (xs + W + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((xs, ys + HO), (xs + W, ys + HO), (xs, ys + HO + 500), txt="W %d" % W)
+-    qlin((xs - 250, ys), (xs - 250, ys + HO), (xs - 550, 0), angle=90, txt="%d" % HO)
+-    qlin((xs + W + 250, ys), (xs + W + 250, ys + HS), (xs + W + 550, 0), angle=90, txt="%d" % HS)
+-    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs, y0 - 3 * th)
+-    testo("lato opposto", xs - 200, ys + HO + 900, th * 0.8)
+-    testo("lato scarico", xs + W - 900, ys + HO + 900, th * 0.8)
+ 
+-    # ---------------- dati principali
+-    tx, ty = 0.04 * Wf, 0.35 * Hf
+-    dati = ["Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" % ("%.1f" % v["SPL"]).replace(".", ","),
+-            "Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
+-            (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"], carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),
+-            "Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),
+-            "Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo"]
+-    for t in dati:
+-        testo(t, tx, ty, th * 0.8)
+-        ty -= th * 1.4
++    pl([(xs - 60, y0), (xs - 60, alto), (xs - 10, alto), (xs - 10, y0)], close=True)
++    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS),
++        (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
++    linea((xs - 60, ys - 50), (xs + W + 60, ys - 50), "DETTAGLI")
++    linea((xs - 400, y0), (xs + W + 400, y0), "2ASSI")
+ 
+-    # ---------------- cornice e cartiglio
+-    pl([(0, 0), (Wf, 0), (Wf, Hf), (0, Hf)], "6CORNICE", close=True)
++    yw = max(alto, ys + HS) + 7 * s
++    qlin((xs, alto), (xs + W, ys + HS), (xs, yw), txt="W <>")
++    qlin((xs - 60, ys), (xs - 60, alto), (xs - 60 - 7 * s, ys), angle=90)
++    qlin((xs + W + 60, ys), (xs + W + 60, ys + HS), (xs + W + 60 + 7 * s, ys), angle=90)
++    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs + W / 2, y0 - 8 * s,
++          2.8, stile=TITOLI)
++    spalla = max(0, (44 * s - W) / 2)
++    testo("lato opposto", xs - spalla, yw + 6 * s, align=TextEntityAlignment.LEFT)
++    testo("lato scarico", xs + W + spalla, yw + 6 * s, align=TextEntityAlignment.RIGHT)
++
++
++def _disegna_foglio(doc, msp, p, v, righe, carpe, codice, s):
++    from ezdxf.enums import TextEntityAlignment
++    from ezdxf.fonts import fonts
++
++    # La gabbia è definita in mm carta. Solo i punti inseriti in modelspace
++    # vengono moltiplicati per il denominatore della scala.
++    normale = fonts.make_font("arial.ttf", cap_height=1.0)
++    grassetto = fonts.make_font("arialbd.ttf", cap_height=1.0)
++
++    def larghezza(t, h, spazio, stile):
++        font = grassetto if stile == TITOLI else normale
++        misura = font.text_width(t) * h
++        return min(1.0, spazio / (misura * 1.03)) if misura else 1.0
++
++    def linea(x1, y1, x2, y2, layer):
++        msp.add_line((x1 * s, y1 * s), (x2 * s, y2 * s), dxfattribs={"layer": layer})
++
++    def riquadro(x1, y1, x2, y2, layer):
++        msp.add_lwpolyline([(x1 * s, y1 * s), (x2 * s, y1 * s),
++                            (x2 * s, y2 * s), (x1 * s, y2 * s)],
++                           close=True, dxfattribs={"layer": layer})
++
++    def testo(t, x, y, h, layer, spazio=None, stile="Standard", centro=False):
++        width = larghezza(t, h, spazio, stile) if spazio is not None else 1.0
++        align = TextEntityAlignment.CENTER if centro else TextEntityAlignment.LEFT
++        msp.add_text(t, height=h * s, dxfattribs={"layer": layer, "style": stile, "width": width}
++                     ).set_placement((x * s, y * s), align=align)
++
++    riquadro(*CORNICE, "6CORNICE")
++
++    # Dati e cartiglio condividono la fascia inferiore.
++    dati = (
++        ("MATERIALE", ("Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" %
++                      ("%.1f" % v["SPL"]).replace(".", ","),)),
++        ("CARPENTERIA", ("Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
++                        (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"],
++                         carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),)),
++        ("TELAI", ("Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),)),
++        ("NOTA", ("Disegno schematico generato dal configuratore FAVRIN_99:",
++                  "misure di ingombro, non costruttivo")),
++    )
++    riquadro(24, 14, 206, 64, "TABELLA_BORDI")
++    testo("DATI PRINCIPALI", 27, 59, 2.7, "3TESTO", stile=TITOLI)
++    linea(24, 56, 206, 56, "TABELLA_BORDI")
++    linea(51, 14, 51, 56, "TABELLA_GRIGLIA")
++    for i, (voce, valori) in enumerate(dati):
++        y = 56 - 10.5 * i
++        if i:
++            linea(24, y, 206, y, "TABELLA_GRIGLIA")
++        testo(voce, 27, y - 6, 2, "3TESTO", stile=TITOLI)
++        for j, valore in enumerate(valori):
++            testo(valore, 54, y - (4.4 if len(valori) > 1 else 6) - 3.4 * j,
++                  2.05, "3TESTO", spazio=149)
++
+     blk = doc.blocks.new("CARTIGLIO_VS_CFG")
+-    bw, bh = 180, 40
++    bw, bh, divisione = 196, 50, 136
++    # Il bordo è ByLayer. La griglia usa un layer più sottile nel blocco.
+     blk.add_lwpolyline([(0, 0), (bw, 0), (bw, bh), (0, bh)], close=True)
+-    for y in (10, 20, 30):
+-        blk.add_line((0, y), (bw, y))
+-    blk.add_line((110, 0), (110, bh))
+-    campi = [("DENOMINAZIONE", 2, 32), ("CODICE", 2, 22), ("REVISIONE", 112, 22), ("OFFERTA", 2, 12), ("COMMESSA", 112, 12),
+-             ("DATA", 2, 2), ("SCALA", 112, 32), ("DISEGNO", 112, 2)]
+-    for tag, x, y in campi:
+-        blk.add_attdef(tag, (x, y + 2), dxfattribs={"height": 3.0})
+-        blk.add_text(tag.capitalize() + ":", dxfattribs={"height": 1.6}).set_placement((x, y + 7.2))
+-    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", dxfattribs={"height": 2.2}).set_placement((2, bh + 2))
+-    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (Wf - bw * s - 5 * s, 5 * s), dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s})
+-    ins.add_auto_attribs({"DENOMINAZIONE": ("VASCA A COCLEA" if NCO == 1 else "VASCA A DUE COCLEE") + " %s L=%d" % (p["serie"], L),
+-                          "CODICE": codice, "REVISIONE": "0", "OFFERTA": str(p.get("offerta") or ""), "COMMESSA": "",
+-                          "DATA": date.today().strftime("%d/%m/%Y"), "SCALA": "1:%d" % s, "DISEGNO": "configuratore FAVRIN_99"})
++    griglia = {"layer": "CARTIGLIO_GRIGLIA"}
++    for y in (10, 20, 30, 40):
++        blk.add_line((0, y), (bw, y), dxfattribs=griglia)
++    blk.add_line((divisione, 0), (divisione, 40), dxfattribs=griglia)
++    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", height=3.0,
++                 dxfattribs={"style": TITOLI}).set_placement((3, 43.9))
++    blk.add_text("A3  |  mm", height=2.6, dxfattribs={"style": TITOLI}
++                 ).set_placement((bw - 3, 44), align=TextEntityAlignment.RIGHT)
+ 
+-    # ---------------- distinta (in basso a sinistra, accanto al cartiglio)
+-    bx, by = 0.04 * Wf, 0.27 * Hf
+-    testo("DISTINTA COMMERCIALI %s  (generata dalle regole, da verificare)" % codice, bx, by, th * 0.8, "DISTINTA")
+-    by -= th * 1.5
+-    col2 = bx + 0.30 * Wf
+-    yy, xx = by, bx
+-    limite = 5 * s + th
+-    mostrate = 0
+-    for r in righe:
+-        qv = r["qta"]
+-        qs = ("%g" % qv) if isinstance(qv, (int, float)) else "?"
+-        for dx_, t in ((0, "%d" % r["pos"]), (5, r["codice"] or "(da trovare)"), (30, str(r["descrizione"] or "")[:44]), (118, qs)):
+-            testo(t, xx + dx_ * s, yy, th * 0.55, "DISTINTA")
+-        yy -= th * 0.85
+-        mostrate += 1
+-        if yy < limite:
+-            if xx == bx:
+-                xx, yy = col2, by
+-            else:
+-                break
+-    if mostrate < len(righe):
+-        testo("... altre %d righe nella distinta del configuratore" % (len(righe) - mostrate), xx, yy, th * 0.55, "DISTINTA")
++    campi = (
++        ("DENOMINAZIONE", ("VASCA A COCLEA" if v["NCO"] == 1 else "VASCA A DUE COCLEE")
++         + " %s L=%d" % (p["serie"], v["L"]), 0, 30, 3.2),
++        ("SCALA", "1:%d" % s, divisione, 30, 3.0),
++        ("CODICE", codice, 0, 20, 2.8),
++        ("REVISIONE", "0", divisione, 20, 2.6),
++        ("OFFERTA", str(p.get("offerta") or ""), 0, 10, 2.6),
++        ("COMMESSA", "", divisione, 10, 2.6),
++        ("DATA", date.today().strftime("%d/%m/%Y"), 0, 0, 2.6),
++        ("DISEGNO", "configuratore FAVRIN_99", divisione, 0, 2.6),
++    )
++    for tag, valore, x, y, h in campi:
++        spazio = (divisione if x == 0 else bw - divisione) - 6
++        stile = TITOLI if tag in ("DENOMINAZIONE", "CODICE") else "Standard"
++        blk.add_attdef(tag, (x + 3, y + 1.65), dxfattribs={
++            "height": h, "style": stile, "width": larghezza(valore, h, spazio, stile),
++        })
++        blk.add_text(tag.capitalize() + ":", height=1.8
++                     ).set_placement((x + 3, y + 6.7))
++    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (210 * s, 14 * s),
++                           dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s, "zscale": s})
++    ins.add_auto_attribs({tag: valore for tag, valore, _, _, _ in campi})
++
++    # Tre pannelli consentono fino a 96 righe con caratteri da 1,8 mm.
++    testa, passo = 174.6, 3.2
++    per_pannello = min(32, (len(righe) + 2) // 3)
++    testo("DISTINTA COMMERCIALI %s" % codice, 24, 180, 2.7, "DISTINTA", spazio=280, stile=TITOLI)
++    testo("(generata dalle regole, da verificare)", 311, 180, 2, "DISTINTA", spazio=95)
++    for indice in range(3):
++        righe_pannello = righe[indice * per_pannello:(indice + 1) * per_pannello]
++        if not righe_pannello and indice:
++            break
++        x = 24 + indice * 128
++        griglia_y = testa - 5.2
++        fondo = griglia_y - len(righe_pannello) * passo
++        bordi = (0, 9, 36, 112, 124)
++        riquadro(x, fondo, x + bordi[-1], testa, "TABELLA_BORDI")
++        if righe_pannello:
++            linea(x, griglia_y, x + bordi[-1], griglia_y, "TABELLA_BORDI")
++        for bordo in bordi[1:-1]:
++            linea(x + bordo, fondo, x + bordo, testa, "TABELLA_GRIGLIA")
++        for col, nome in enumerate(("POS", "CODICE", "DESCRIZIONE", "Q.TÀ")):
++            testo(nome, x + bordi[col] + 1.5, testa - 3.5, 1.9, "DISTINTA", stile=TITOLI)
++
++        for j, r in enumerate(righe_pannello):
++            y = griglia_y - j * passo
++            if j:
++                linea(x, y, x + bordi[-1], y, "TABELLA_GRIGLIA")
++            qv = r["qta"]
++            qs = "%g" % qv if isinstance(qv, (int, float)) else "?"
++            celle = ("%d" % r["pos"], r["codice"] or "(da trovare)", str(r["descrizione"] or ""), qs)
++            for col, t in enumerate(celle):
++                a, b = bordi[col:col + 2]
++                centro = col in (0, 3)
++                testo(t, x + ((a + b) / 2 if centro else a + 1.5), y - 2.45,
++                      1.8, "DISTINTA", spazio=b - a - 3, centro=centro)
++
++    residue = len(righe) - 3 * per_pannello
++    if residue > 0:
++        testo("... altre %d righe nella distinta del configuratore" % residue,
++              24, 185, 1.8, "DISTINTA")
++
++
++def disegna(p, v, righe, carpe, codice, out_dxf):
++    import ezdxf
++
++    L, W, HO, HS = (v[k] for k in ("L", "W", "HO", "HS"))
++    ht = 650.0
++    lt = 600.0 if v["CH"] != "nessuno" else 0.0
++    mot = 900.0
++    # Conserva il criterio originario e aumenta il denominatore se cornice,
++    # quote e note richiedono più spazio nella fascia delle viste.
++    larg = mot + L + lt + 1200 + W + 1800
++    alt = ht + HO + 1400
++    s = next((x for x in SCALE
++              if larg <= 0.74 * A3[0] * x and alt <= 0.50 * A3[1] * x
++              and sum(_ingombri_viste(L, W, lt, mot, x)) <= (CORNICE[2] - CORNICE[0] - 20) * x
++              and ht + max(HO, HS) <= (CORNICE[3] - TERRA - 17) * x), SCALE[-1])
++
++    doc = ezdxf.new("R2018")
++    _imposta_dxf(doc, s)
++    msp = doc.modelspace()
++    _disegna_viste(msp, p, v, carpe, s, ht, lt, mot)
++    _disegna_foglio(doc, msp, p, v, righe, carpe, codice, s)
+     doc.saveas(out_dxf)
+     return {"scala": s}
+ 
+ 
+ def anteprima(dxf, png):
+-    import matplotlib
+-    matplotlib.use("Agg")
+-    import matplotlib.pyplot as plt
+     import ezdxf
+-    from ezdxf.addons.drawing import RenderContext, Frontend
++    from ezdxf.addons.drawing import Frontend, RenderContext
++    from ezdxf.addons.drawing.config import BackgroundPolicy, ColorPolicy, Configuration
+     from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
++    from matplotlib.backends.backend_agg import FigureCanvasAgg
++    from matplotlib.figure import Figure
++
+     doc = ezdxf.readfile(dxf)
+-    fig = plt.figure(figsize=(16, 11.3))
++    msp = doc.modelspace()
++    fig = Figure(figsize=(A3[0] / 25.4, A3[1] / 25.4), dpi=200, facecolor="white")
++    FigureCanvasAgg(fig)
+     ax = fig.add_axes([0, 0, 1, 1])
+-    ctx = RenderContext(doc)
+-    ctx.set_current_layout(doc.modelspace())
+-    try:
+-        from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy, ColorPolicy
+-        cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK)
+-        Frontend(ctx, MatplotlibBackend(ax), config=cfg).draw_layout(doc.modelspace(), finalize=True)
+-    except ImportError:
+-        Frontend(ctx, MatplotlibBackend(ax)).draw_layout(doc.modelspace(), finalize=True)
+-    fig.savefig(png, dpi=110, facecolor="white")
+-    plt.close(fig)
++    backend = MatplotlibBackend(ax)
++    cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK,
++                        lineweight_scaling=1.0, min_dash_length=0.1)
++    Frontend(RenderContext(doc), backend, config=cfg).draw_layout(msp, finalize=False)
++    if STILE_QUOTE in doc.dimstyles:
++        s = doc.dimstyles.get(STILE_QUOTE).dxf.dimscale
++        ax.set_xlim(0, A3[0] * s)
++        ax.set_ylim(0, A3[1] * s)
++        ax.set_aspect("equal", adjustable="box")
++    else:
++        backend.finalize()
++    ax.set_axis_off()
++    fig.savefig(png)
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command '$env:MPLCONFIGDIR = Join-Path (Get-Location).Path '"'__pycache__'; "'$env:XDG_CACHE_HOME = $env:MPLCONFIGDIR; $tempo = [Diagnostics.Stopwatch]::StartNew(); py -3 -I -B prova_disegni.py; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }; Write-Output ('"'Secondi totali: {0:N2}' -f "'$tempo.Elapsed.TotalSeconds); py -3 -I -B controlla_numeri.py prima out; exit $LASTEXITCODE' in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+2026-12-13T15:22:36.064413Z ERROR codex_app_server::bespoke_event_handling: client approval request failed
+ exited 1:
+2026-12-13T15:22:36.069764Z ERROR codex_core::tools::router: error=exec_command failed: CreateProcess { message: "Rejected(\"approval request failed\")" }
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "@'
+const fs = require(\"node:fs\");
+const cases = JSON.parse(fs.readFileSync(\"casi.json\", \"utf8\"));
+const numbers = s => String(s).match(/\\d+(?:[.,]\\d+)?/g) || [];
+for (const [name, c] of Object.entries(cases)) {
+    const lines = fs.readFileSync(\"prima/\" + name + \".dxf\", \"utf8\").split(/\\r?\\n/);
+    const entities = [];
+    let ent = null;
+    for (let i=0; i+1<lines.length; i+=2) {
+        const [code, value] = [Number(lines[i]), lines[i+1]];
+        if (code === 0) { ent = {type: value, data: {}}; entities.push(ent); }
+        else if (ent) ent.data[code] = value;
+    }
+    const before = entities.filter(e => e.type===\"TEXT\" && e.data[8]===\"DISTINTA\");
+    const planned = c.righe.flatMap(r => [r.pos, r.codice || \"(da trovare)\", r.descrizione || \"\", typeof r.qta===\"number\" ? r.qta : \"?\"]);
+    const prevNumbers = new Set(before.flatMap(e => numbers(e.data[1])));
+    const newNumbers = new Set([c.codice, ...planned].flatMap(numbers));
+    const missing = [...prevNumbers].filter(n => "'!newNumbers.has(n));
+    const dims = entities.filter(e => e.type==="DIMENSION").map(e=>e.data[1]);
+    const attr = Object.fromEntries(entities.filter(e => e.type==="ATTRIB").map(e=>[e.data[2], e.data[1]]));
+    const v=c.v, L=v.L, W=v.W, ht=650, mot=900, lt=v.CH!=="nessuno"?600:0;
+    const footprint = s=>[mot+330+12*s, L+lt+400+10*s, Math.max(400,60+12*s), W+Math.max(400,60+12*s)];
+    const s=[20,25,30,40,50,60,75,100].find(s=>mot+L+lt+1200+W+1800<=.74*420*s &&
+        ht+v.HO+1400<=.5*297*s && footprint(s).reduce((a,b)=>a+b)<=370*s && ht+Math.max(v.HO,v.HS)<=70*s);
+    const [sx,dx,ss,sd]=footprint(s);
+    const margin=(382*s-(sx+dx+ss+sd)-12*s)/3;
+    const x0=24+(margin+sx)/s, xs=x0+(dx+12*s+margin+ss)/s;
+    const rows=Math.min(32, Math.ceil(c.righe.length/3));
+    console.log(JSON.stringify({name, dims, attr, s, rows:c.righe.length, missing, x0, xs, tableBottom:169.4-3.2*rows,
+        topOfViews:200+(ht+v.HO)/s+13+2.3}));
+}
+'"'@ | node -" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ succeeded in 1414ms:
+{"name":"VSS_S04","dims":["L utile 7000","3050","1600","W 3000","2400","1600"],"attr":{"DENOMINAZIONE":"VASCA A COCLEA VSS L=7000","CODICE":"VSS-7000-3000-2400/1600","REVISIONE":"0","OFFERTA":"ESEMPIO","COMMESSA":"","DATA":"13/12/2026","SCALA":"1:50","DISEGNO":"configuratore FAVRIN_99"},"s":50,"rows":96,"missing":["06900"],"x0":86.26666666666665,"xs":307.1333333333333,"tableBottom":67,"topOfViews":276.3}
+{"name":"VSA_L4000","dims":["L utile 4000","2710","1000","W 2450","2060","1000"],"attr":{"DENOMINAZIONE":"VASCA A COCLEA VSA L=4000","CODICE":"VSA-4000","REVISIONE":"0","OFFERTA":"ESEMPIO","COMMESSA":"","DATA":"13/12/2026","SCALA":"1:40","DISEGNO":"configuratore FAVRIN_99"},"s":40,"rows":76,"missing":["06900"],"x0":101.41666666666667,"xs":296.58333333333337,"tableBottom":86.2,"topOfViews":283.05}
+{"name":"VSB_L4000","dims":["L utile 4000","2300","900","W 2000","1650","900"],"attr":{"DENOMINAZIONE":"VASCA A COCLEA VSB L=4000","CODICE":"VSB-4000","REVISIONE":"0","OFFERTA":"ESEMPIO","COMMESSA":"","DATA":"13/12/2026","SCALA":"1:40","DISEGNO":"configuratore FAVRIN_99"},"s":40,"rows":76,"missing":["06900"],"x0":105.16666666666667,"xs":304.08333333333337,"tableBottom":86.2,"topOfViews":272.8}
+
+codex
+La sandbox nega l’accesso a Python e la richiesta di esecuzione autorizzata non è andata a buon fine. Ho verificato sui DXF originali i valori attesi delle quote, del cartiglio e delle scale. Ora completo il controllo statico delle posizioni e dei limiti del foglio.
+apply patch
+patch: completed
+C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni\disegno_vs.py
+diff --git a/disegno_vs.py b/disegno_vs.py
+index a4741bbe4613b3ce76327a9e933e64a0218d962a..1be52c3e289a15ac8351541fe9a3ccb83fe60fb8
+--- a/disegno_vs.py
++++ b/disegno_vs.py
+@@ -1,193 +1,389 @@
+ # -*- coding: utf-8 -*-
+-"""Disegno schematico della vasca VS e VSS: vista laterale, sezione, quote principali, cartiglio Favrin, distinta.
+-DXF R2018 con i layer dell'ufficio tecnico (come il prototipo NU di FAVRIN_90) e anteprima PNG."""
+-import math
++"""Tavola schematica A3 delle vasche a coclea, in DXF R2018 e PNG."""
+ from datetime import date
+ 
+-SCALE = (20, 25, 30, 40, 50, 60, 75)
+ 
++SCALE = (20, 25, 30, 40, 50, 60, 75, 100)
++A3 = (420, 297)
++CORNICE = (20, 10, 410, 287)
++STILE_QUOTE = "FAVRIN"
++TITOLI = "FAVRIN_TITOLI"
++TERRA = 200
++
+ 
+-def disegna(p, v, righe, carpe, codice, out_dxf):
+-    import ezdxf
+-    doc = ezdxf.new("R2018", setup=True)
++def _imposta_dxf(doc, s):
+     doc.header["$INSUNITS"] = 4
+-    for nome, col, lt in (("1QUOTE", 1, "CONTINUOUS"), ("2ASSI", 4, "CENTER"), ("3TESTO", 7, "CONTINUOUS"),
+-                          ("4NASCOSTA", 8, "DASHED"), ("5SEZIONE", 3, "CONTINUOUS"), ("6CORNICE", 5, "CONTINUOUS"),
+-                          ("CARTIGLIO", 5, "CONTINUOUS"), ("DISTINTA", 7, "CONTINUOUS"), ("MACCHINA", 7, "CONTINUOUS")):
+-        if nome not in doc.layers:
+-            doc.layers.add(nome, color=col, linetype=lt if lt in doc.linetypes else "CONTINUOUS")
+-    msp = doc.modelspace()
+-    L, W, HS, HO, D, NCO = v["L"], v["W"], v["HS"], v["HO"], v["D"], v["NCO"]
+-    ht = 650.0                      # altezza della canala da terra (telaio)
+-    lt = 600.0 if v["CH"] != "nessuno" else 0.0
+-    mot = 900.0                     # ingombro del motoriduttore in testa
+-    larg = mot + L + lt + 1200 + W + 1800
+-    alt = ht + HO + 1400
+-    s = next((x for x in SCALE if larg <= 0.74 * 420 * x and alt <= 0.50 * 297 * x), SCALE[-1])
+-    Wf, Hf = 420.0 * s, 297.0 * s
+-    th = 2.5 * s
+-    q = {"layer": "1QUOTE"}
+-    ov = {"dimtxt": th, "dimasz": th, "dimexe": th / 2, "dimexo": th / 2, "dimgap": th / 3}
++    doc.header["$LWDISPLAY"] = 1
++    doc.header["$LTSCALE"] = s
++    doc.styles.get("Standard").dxf.font = "arial.ttf"
++    doc.styles.new(TITOLI, dxfattribs={"font": "arialbd.ttf"})
++
++    # Pattern e parametri del dimstyle espressi in mm di carta.
++    doc.linetypes.add("CENTER", pattern=[13, 8, -2, 1, -2], description="Asse")
++    doc.linetypes.add("DASHED", pattern=[5, 3, -2], description="Nascosta")
++    for nome, lt, spessore in (
++        ("1QUOTE", "Continuous", 18),
++        ("2ASSI", "CENTER", 18),
++        ("3TESTO", "Continuous", 25),
++        ("4NASCOSTA", "DASHED", 18),
++        ("5SEZIONE", "Continuous", 50),
++        ("6CORNICE", "Continuous", 70),
++        ("CARTIGLIO", "Continuous", 50),
++        ("DISTINTA", "Continuous", 25),
++        ("MACCHINA", "Continuous", 50),
++        ("DETTAGLI", "Continuous", 35),
++        ("RICHIAMI", "Continuous", 18),
++        ("CARTIGLIO_GRIGLIA", "Continuous", 35),
++        ("TABELLA_BORDI", "Continuous", 35),
++        ("TABELLA_GRIGLIA", "Continuous", 13),
++    ):
++        doc.layers.add(nome, color=7, linetype=lt, lineweight=spessore)
+ 
++    parametri = {
++        "dimscale": s,
++        "dimtxt": 2.8,
++        "dimasz": 2.2,  # freccia chiusa piena, standard AutoCAD
++        "dimexo": 1.15,
++        "dimexe": 1.4,
++        "dimgap": 0.85,
++        "dimtad": 1,
++        "dimdec": 1,
++        "dimzin": 8,
++        "dimdsep": 44,
++        "dimlfac": 1,
++        "dimlunit": 2,
++    }
++    doc.dimstyles.new(STILE_QUOTE, dxfattribs=parametri)
++    doc.header["$DIMSTYLE"] = STILE_QUOTE
++    for nome, valore in parametri.items():
++        variabile = "$" + nome.upper()
++        if variabile in doc.header:
++            doc.header[variabile] = valore
++    if "$MSLTSCALE" in doc.header:
++        doc.header["$MSLTSCALE"] = 0
++    doc.set_modelspace_vport(height=A3[1] * s, center=(A3[0] * s / 2, A3[1] * s / 2))
++
++
++def _ingombri_viste(L, W, lt, mot, s):
++    # Distanze dalla spalla sinistra di ciascuna vista, in mm modello,
++    # comprendendo la quotatura e lo spazio per il testo verticale.
++    sx = mot + 330 + 12 * s
++    dx = L + lt + 400 + 10 * s
++    sez = max(400, 60 + 12 * s)
++    return sx, dx, sez, W + sez
++
++
++def _disegna_viste(msp, p, v, carpe, s, ht, lt, mot):
++    from ezdxf.enums import TextEntityAlignment
++
++    L, W, HS, HO, D, NCO = (v[k] for k in ("L", "W", "HS", "HO", "D", "NCO"))
++    sx, dx, ss, sd = _ingombri_viste(L, W, lt, mot, s)
++    sinistra, _, destra, _ = CORNICE
++    spazio = (destra - sinistra - 8) * s - (sx + dx + ss + sd)
++    margine = max(0, (spazio - 12 * s) / 3)
++    x0 = (sinistra + 4) * s + margine + sx
++    xs = x0 + dx + 12 * s + margine + ss
++    y0 = TERRA * s
++    ys = y0 + ht
++    rc = D / 2.0 + 25
++    yc = ys + rc
++    xt = x0 + L + lt
++    alto = ys + HO
++    guardia = v["PROT"] in ("cancello", "ribaltamento")
++    alto_sagoma = alto + (150 if guardia else 0)
++
+     def qlin(p1, p2, base, angle=0, txt="<>"):
+-        d = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt, dxfattribs=q, override=ov)
+-        d.render()
++        dim = msp.add_linear_dim(base=base, p1=p1, p2=p2, angle=angle, text=txt,
++                                 dimstyle=STILE_QUOTE, dxfattribs={"layer": "1QUOTE"})
++        dim.render()
+ 
+     def pl(pts, layer="MACCHINA", close=False):
+         msp.add_lwpolyline(pts, close=close, dxfattribs={"layer": layer})
+ 
+-    def testo(t, x, y, h=None, layer="3TESTO"):
+-        msp.add_text(t, height=h or th, dxfattribs={"layer": layer}).set_placement((x, y))
++    def linea(p1, p2, layer):
++        msp.add_line(p1, p2, dxfattribs={"layer": layer})
++
++    def testo(t, x, y, h=2.3, align=TextEntityAlignment.CENTER, stile="Standard"):
++        etichetta = msp.add_text(t, height=h * s, dxfattribs={"layer": "3TESTO", "style": stile})
++        etichetta.set_placement((x, y), align=align)
+ 
+-    # ---------------- vista laterale (dal lato scarico)
+-    x0 = 0.04 * Wf + mot
+-    y0 = 0.40 * Hf
+-    rc = D / 2.0 + 25                                   # raggio della canala
+-    yc = y0 + ht + rc                                   # asse coclea
+-    pl([(x0, y0 + ht), (x0 + L, y0 + ht), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO)], close=True)
+-    pl([(x0, y0 + ht + HS), (x0 + L, y0 + ht + HS)], "4NASCOSTA")       # bordo lato scarico (piu' basso)
++    # Vista laterale dal lato scarico.
++    pl([(x0, ys), (x0 + L, ys), (x0 + L, alto), (x0, alto)], close=True)
++    linea((x0, ys + HS), (x0 + L, ys + HS), "4NASCOSTA")
+     if v["SCARICO"] == "lato" and p.get("sponda_idr"):
+         lsp = min(L, v["LSP"] or L)
+-        pl([(x0 + (L - lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS), (x0 + (L + lsp) / 2, y0 + ht + HS + 120),
+-            (x0 + (L - lsp) / 2, y0 + ht + HS + 120)], "5SEZIONE", close=True)
+-        testo("sponda idraulica L=%d" % lsp, x0 + L / 2 - 6 * th, y0 + ht + HS + 200, th * 0.8)
+-    msp.add_line((x0 - mot - 200, yc), (x0 + L + lt + 300, yc), dxfattribs={"layer": "2ASSI"})
+-    # telai e piedi
++        a = x0 + (L - lsp) / 2
++        b = a + lsp
++        ysp = ys + HS + 120
++        pl([(a, ys + HS), (b, ys + HS), (b, ysp), (a, ysp)], "5SEZIONE", close=True)
++        if ysp + 5 * s < alto or ysp > alto_sagoma:
++            ynota = ysp + 1.6 * s
++        else:
++            ynota = ys + HS - 4.1 * s
++        testo("sponda idraulica L=%d" % lsp, x0 + L * 0.71, ynota)
++        alto_sagoma = max(alto_sagoma, ysp, ynota + 2.3 * s)
++
++    linea((x0 - mot - 200, yc), (xt + 300, yc), "2ASSI")
+     nt = carpe["n_telai"]
+     for k in range(nt):
+         xk = x0 + 100 + k * (L - 200) / max(1, nt - 1)
+-        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, y0 + ht), (xk - 25, y0 + ht)], close=True)
+-    pl([(x0, y0 + 120), (x0 + L, y0 + 120)])
+-    # motoriduttore in testa
+-    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280), (x0 - mot, yc + 280)], close=True)
++        pl([(xk - 25, y0), (xk + 25, y0), (xk + 25, ys), (xk - 25, ys)], close=True)
++    linea((x0, y0 + 120), (x0 + L, y0 + 120), "DETTAGLI")
++    pl([(x0 - mot, yc - 280), (x0 - 80, yc - 280), (x0 - 80, yc + 280),
++        (x0 - mot, yc + 280)], close=True)
+     msp.add_circle((x0 - mot - 150, yc), 180, dxfattribs={"layer": "MACCHINA"})
+-    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]), x0 - mot, yc + 360, th * 0.8)
+-    # tunnel di scarico e chiusino
++    testo("%s%g kW" % ("2 x " if v["NMOT"] >= 2 else "", v["KW"]),
++          x0 - 2 * s, yc + max(280, rc) + 2 * s, align=TextEntityAlignment.RIGHT)
++
+     if lt:
+-        pl([(x0 + L, yc - rc), (x0 + L + lt, yc - rc), (x0 + L + lt, yc + rc), (x0 + L, yc + rc)], close=True)
+-        pl([(x0 + L + lt, yc - rc - 60), (x0 + L + lt + 40, yc - rc - 60), (x0 + L + lt + 40, yc + rc + 60), (x0 + L + lt, yc + rc + 60)],
+-           "5SEZIONE", close=True)
+-        testo("chiusino %s" % {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}.get(v["CH"], ""),
+-              x0 + L - 100, yc - rc - 3 * th, th * 0.8)
++        pl([(x0 + L, yc - rc), (xt, yc - rc), (xt, yc + rc), (x0 + L, yc + rc)], close=True)
++        pl([(xt, yc - rc - 60), (xt + 40, yc - rc - 60),
++            (xt + 40, yc + rc + 60), (xt, yc + rc + 60)], "5SEZIONE", close=True)
++        chiusino = {"pompa": "idraulico", "centralina": "idraulico", "manuale": "manuale"}
++        nx = xt - 2 * s
++        testo("chiusino %s" % chiusino.get(v["CH"], ""), nx, y0 - 6 * s,
++              align=TextEntityAlignment.RIGHT)
++        pl([(xt + 40, yc - rc - 60), (xt + 40, y0 - 5 * s),
++            (nx + s, y0 - 5 * s)], "RICHIAMI")
+     if v["AP"]:
+-        msp.add_line((x0, yc + rc + 650), (x0 + L, yc + rc + 650), dxfattribs={"layer": "4NASCOSTA"})
+-        testo("coclea antiponte o300", x0 + 0.3 * L, yc + rc + 700, th * 0.8)
+-    # protezione
+-    if v["PROT"] in ("cancello", "ribaltamento"):
+-        pl([(x0, y0 + ht + HO + 150), (x0 + L, y0 + ht + HO + 150)], "4NASCOSTA")
+-        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"), x0 + 100, y0 + ht + HO + 250, th * 0.8)
+-    msp.add_line((x0 - mot - 300, y0), (x0 + L + lt + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((x0, y0 + ht + HO), (x0 + L, y0 + ht + HO), (x0, y0 + ht + HO + 700), txt="L utile %d" % L)
+-    qlin((x0 + L + lt + 200, y0), (x0 + L + lt + 200, y0 + ht + HO), (x0 + L + lt + 650, 0), angle=90, txt="%d" % (ht + HO))
+-    qlin((x0 - mot - 450, y0 + ht), (x0 - mot - 450, y0 + ht + HS), (x0 - mot - 650, 0), angle=90, txt="%d" % HS)
+-    testo("VISTA LATERALE (lato scarico)", x0, y0 - 3 * th)
++        yap = yc + rc + 650
++        linea((x0, yap), (x0 + L, yap), "4NASCOSTA")
++        # Sposta la nota sotto l'antiponte se il bordo o la protezione sono vicini.
++        ostacoli = (ys + HS, alto, alto + 150) if guardia else (ys + HS, alto)
++        spazio_sopra = all(not 0 < y - yap < 5 * s for y in ostacoli)
++        testo("coclea antiponte o300", x0 + 0.32 * L, yap + (1.6 if spazio_sopra else -4.1) * s)
++        alto_sagoma = max(alto_sagoma, yap + 4 * s)
++    if guardia:
++        linea((x0, alto + 150), (x0 + L, alto + 150), "4NASCOSTA")
++        testo("protezione %s" % ("a cancello" if v["PROT"] == "cancello" else "a ribaltamento"),
++              x0 + L * 0.25, alto + 150 + 1.6 * s)
+ 
+-    # ---------------- sezione trasversale
+-    xs = x0 + L + lt + 1500
+-    ys = y0 + ht
+-    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0     # larghezza della canala sul fondo
++    linea((x0 - mot - 300, y0), (xt + 400, y0), "2ASSI")
++    bordo = alto + (150 if guardia else 0)
++    alto_quota = max(bordo + 8 * s, alto_sagoma + 4 * s)
++    qlin((x0, bordo), (x0 + L, bordo), (x0, alto_quota), txt="L utile <>")
++    qlin((xt + 400, y0), (x0 + L, alto), (xt + 400 + 6 * s, y0), angle=90)
++    xhs = x0 - mot - 330
++    qlin((xhs, ys), (xhs, ys + HS), (xhs - 6 * s, ys), angle=90)
++    centro = (x0 - mot - 330 + xt + (40 if lt else 0)) / 2
++    testo("VISTA LATERALE (lato scarico)", centro, y0 - 8 * s, 2.8, stile=TITOLI)
++
++    # Sezione trasversale, sulla stessa linea di terra.
++    fondo = D + 50.0 if NCO == 1 else 2 * D + 200.0
+     xa = xs + (W - fondo) / 2.0
+     xb = xa + fondo
+-    pts = [(xs, ys + HO), (xa, ys + rc)]
+-    if NCO == 1:
+-        cx = [xs + W / 2.0]
+-    else:
+-        cx = [xa + rc, xb - rc]
+-    pl(pts, "5SEZIONE")
++    cx = [xs + W / 2.0] if NCO == 1 else [xa + rc, xb - rc]
++    pl([(xs, alto), (xa, ys + rc)], "5SEZIONE")
+     pl([(xb, ys + rc), (xs + W, ys + HS)], "5SEZIONE")
+     for c in cx:
+         msp.add_arc((c, ys + rc), rc, 180, 360, dxfattribs={"layer": "5SEZIONE"})
+         msp.add_circle((c, ys + rc), D / 2.0, dxfattribs={"layer": "MACCHINA"})
+-        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57), dxfattribs={"layer": "MACCHINA"})
+-        msp.add_line((c, ys - 150), (c, ys + HO + 200), dxfattribs={"layer": "2ASSI"})
++        msp.add_circle((c, ys + rc), {300: 45, 400: 57, 500: 84}.get(D, 57),
++                       dxfattribs={"layer": "DETTAGLI"})
++        linea((c, ys - 150), (c, alto + 200), "2ASSI")
+     if NCO >= 2:
+-        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150), (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
++        pl([(cx[0] + rc, ys + rc), (cx[0] + rc, ys + rc + 150),
++            (cx[1] - rc, ys + rc + 150), (cx[1] - rc, ys + rc)], "5SEZIONE")
+     if v["AP"]:
+         msp.add_circle((xs + W * 0.30, ys + rc + 650), 150, dxfattribs={"layer": "MACCHINA"})
+-    pl([(xs - 60, y0), (xs - 60, ys + HO), (xs - 10, ys + HO), (xs - 10, y0)], close=True)
+-    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS), (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
+-    pl([(xs - 60, ys - 50), (xs + W + 60, ys - 50)])
+-    msp.add_line((xs - 400, y0), (xs + W + 400, y0), dxfattribs={"layer": "2ASSI"})
+-    qlin((xs, ys + HO), (xs + W, ys + HO), (xs, ys + HO + 500), txt="W %d" % W)
+-    qlin((xs - 250, ys), (xs - 250, ys + HO), (xs - 550, 0), angle=90, txt="%d" % HO)
+-    qlin((xs + W + 250, ys), (xs + W + 250, ys + HS), (xs + W + 550, 0), angle=90, txt="%d" % HS)
+-    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs, y0 - 3 * th)
+-    testo("lato opposto", xs - 200, ys + HO + 900, th * 0.8)
+-    testo("lato scarico", xs + W - 900, ys + HO + 900, th * 0.8)
+ 
+-    # ---------------- dati principali
+-    tx, ty = 0.04 * Wf, 0.35 * Hf
+-    dati = ["Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" % ("%.1f" % v["SPL"]).replace(".", ","),
+-            "Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
+-            (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"], carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),
+-            "Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),
+-            "Disegno schematico generato dal configuratore FAVRIN_99: misure di ingombro, non costruttivo"]
+-    for t in dati:
+-        testo(t, tx, ty, th * 0.8)
+-        ty -= th * 1.4
++    pl([(xs - 60, y0), (xs - 60, alto), (xs - 10, alto), (xs - 10, y0)], close=True)
++    pl([(xs + W + 10, y0), (xs + W + 10, ys + HS),
++        (xs + W + 60, ys + HS), (xs + W + 60, y0)], close=True)
++    linea((xs - 60, ys - 50), (xs + W + 60, ys - 50), "DETTAGLI")
++    linea((xs - 400, y0), (xs + W + 400, y0), "2ASSI")
++
++    yw = max(alto, ys + HS) + 7 * s
++    qlin((xs, alto), (xs + W, ys + HS), (xs, yw), txt="W <>")
++    qlin((xs - 60, ys), (xs - 60, alto), (xs - 60 - 7 * s, ys), angle=90)
++    qlin((xs + W + 60, ys), (xs + W + 60, ys + HS), (xs + W + 60 + 7 * s, ys), angle=90)
++    testo("SEZIONE  coclea%s o%d" % (" x2" if NCO >= 2 else "", D), xs + W / 2, y0 - 8 * s,
++          2.8, stile=TITOLI)
++    spalla = max(0, (44 * s - W) / 2)
++    testo("lato opposto", xs - spalla, yw + 6 * s, align=TextEntityAlignment.LEFT)
++    testo("lato scarico", xs + W + spalla, yw + 6 * s, align=TextEntityAlignment.RIGHT)
++
++
++def _disegna_foglio(doc, msp, p, v, righe, carpe, codice, s):
++    from ezdxf.enums import TextEntityAlignment
++    from ezdxf.fonts import fonts
++
++    # La gabbia è definita in mm carta. Solo i punti inseriti in modelspace
++    # vengono moltiplicati per il denominatore della scala.
++    normale = fonts.make_font("arial.ttf", cap_height=1.0)
++    grassetto = fonts.make_font("arialbd.ttf", cap_height=1.0)
++
++    def larghezza(t, h, spazio, stile):
++        font = grassetto if stile == TITOLI else normale
++        misura = font.text_width(t) * h
++        return min(1.0, spazio / (misura * 1.03)) if misura else 1.0
++
++    def linea(x1, y1, x2, y2, layer):
++        msp.add_line((x1 * s, y1 * s), (x2 * s, y2 * s), dxfattribs={"layer": layer})
++
++    def riquadro(x1, y1, x2, y2, layer):
++        msp.add_lwpolyline([(x1 * s, y1 * s), (x2 * s, y1 * s),
++                            (x2 * s, y2 * s), (x1 * s, y2 * s)],
++                           close=True, dxfattribs={"layer": layer})
++
++    def testo(t, x, y, h, layer, spazio=None, stile="Standard", centro=False):
++        width = larghezza(t, h, spazio, stile) if spazio is not None else 1.0
++        align = TextEntityAlignment.CENTER if centro else TextEntityAlignment.LEFT
++        etichetta = msp.add_text(t, height=h * s,
++                               dxfattribs={"layer": layer, "style": stile, "width": width})
++        etichetta.set_placement((x * s, y * s), align=align)
++
++    riquadro(*CORNICE, "6CORNICE")
+ 
+-    # ---------------- cornice e cartiglio
+-    pl([(0, 0), (Wf, 0), (Wf, Hf), (0, Hf)], "6CORNICE", close=True)
++    # Dati e cartiglio condividono la fascia inferiore.
++    dati = (
++        ("MATERIALE", ("Lamiera AISI304 sp. %s mm, tubi 50x50 e 100x50" %
++                      ("%.1f" % v["SPL"]).replace(".", ","),)),
++        ("CARPENTERIA", ("Carpenteria stimata %d kg (fiancate %d, testate %d, telai %d, tunnel %d)" %
++                        (carpe["kg_totale"], carpe["kg_fiancate"], carpe["kg_teste"],
++                         carpe["kg_telaio_50x50"] + carpe["kg_telaio_100x50"], carpe["kg_tunnel"]),)),
++        ("TELAI", ("Telai %d, sviluppo fiancate %d mm" % (carpe["n_telai"], carpe["sv_fiancate"]),)),
++        ("NOTA", ("Disegno schematico generato dal configuratore FAVRIN_99:",
++                  "misure di ingombro, non costruttivo")),
++    )
++    riquadro(24, 14, 206, 64, "TABELLA_BORDI")
++    testo("DATI PRINCIPALI", 27, 59, 2.7, "3TESTO", stile=TITOLI)
++    linea(24, 56, 206, 56, "TABELLA_BORDI")
++    linea(51, 14, 51, 56, "TABELLA_GRIGLIA")
++    for i, (voce, valori) in enumerate(dati):
++        y = 56 - 10.5 * i
++        if i:
++            linea(24, y, 206, y, "TABELLA_GRIGLIA")
++        testo(voce, 27, y - 6, 2, "3TESTO", stile=TITOLI)
++        for j, valore in enumerate(valori):
++            testo(valore, 54, y - (4.4 if len(valori) > 1 else 6) - 3.4 * j,
++                  2.05, "3TESTO", spazio=149)
++
+     blk = doc.blocks.new("CARTIGLIO_VS_CFG")
+-    bw, bh = 180, 40
++    bw, bh, divisione = 196, 50, 136
++    # Il bordo sul layer 0 eredita il layer dell'inserimento.
+     blk.add_lwpolyline([(0, 0), (bw, 0), (bw, bh), (0, bh)], close=True)
+-    for y in (10, 20, 30):
+-        blk.add_line((0, y), (bw, y))
+-    blk.add_line((110, 0), (110, bh))
+-    campi = [("DENOMINAZIONE", 2, 32), ("CODICE", 2, 22), ("REVISIONE", 112, 22), ("OFFERTA", 2, 12), ("COMMESSA", 112, 12),
+-             ("DATA", 2, 2), ("SCALA", 112, 32), ("DISEGNO", 112, 2)]
+-    for tag, x, y in campi:
+-        blk.add_attdef(tag, (x, y + 2), dxfattribs={"height": 3.0})
+-        blk.add_text(tag.capitalize() + ":", dxfattribs={"height": 1.6}).set_placement((x, y + 7.2))
+-    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", dxfattribs={"height": 2.2}).set_placement((2, bh + 2))
+-    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (Wf - bw * s - 5 * s, 5 * s), dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s})
+-    ins.add_auto_attribs({"DENOMINAZIONE": ("VASCA A COCLEA" if NCO == 1 else "VASCA A DUE COCLEE") + " %s L=%d" % (p["serie"], L),
+-                          "CODICE": codice, "REVISIONE": "0", "OFFERTA": str(p.get("offerta") or ""), "COMMESSA": "",
+-                          "DATA": date.today().strftime("%d/%m/%Y"), "SCALA": "1:%d" % s, "DISEGNO": "configuratore FAVRIN_99"})
++    griglia = {"layer": "CARTIGLIO_GRIGLIA"}
++    etichetta = {"layer": "3TESTO"}
++    for y in (10, 20, 30, 40):
++        blk.add_line((0, y), (bw, y), dxfattribs=griglia)
++    blk.add_line((divisione, 0), (divisione, 40), dxfattribs=griglia)
++    blk.add_text("FAVRIN S.r.l. - Bigolino di Valdobbiadene (TV)", height=3.0,
++                 dxfattribs={**etichetta, "style": TITOLI}).set_placement((3, 43.9))
++    blk.add_text("A3  |  mm", height=2.6, dxfattribs={**etichetta, "style": TITOLI}
++                 ).set_placement((bw - 3, 44), align=TextEntityAlignment.RIGHT)
++
++    campi = (
++        ("DENOMINAZIONE", ("VASCA A COCLEA" if v["NCO"] == 1 else "VASCA A DUE COCLEE")
++         + " %s L=%d" % (p["serie"], v["L"]), 0, 30, 3.2),
++        ("SCALA", "1:%d" % s, divisione, 30, 3.0),
++        ("CODICE", codice, 0, 20, 2.8),
++        ("REVISIONE", "0", divisione, 20, 2.6),
++        ("OFFERTA", str(p.get("offerta") or ""), 0, 10, 2.6),
++        ("COMMESSA", "", divisione, 10, 2.6),
++        ("DATA", date.today().strftime("%d/%m/%Y"), 0, 0, 2.6),
++        ("DISEGNO", "configuratore FAVRIN_99", divisione, 0, 2.6),
++    )
++    for tag, valore, x, y, h in campi:
++        spazio = (divisione if x == 0 else bw - divisione) - 6
++        stile = TITOLI if tag in ("DENOMINAZIONE", "CODICE") else "Standard"
++        blk.add_attdef(tag, (x + 3, y + 1.65), dxfattribs={
++            **etichetta, "height": h, "style": stile, "width": larghezza(valore, h, spazio, stile),
++        })
++        blk.add_text(tag.capitalize() + ":", height=1.8,
++                     dxfattribs=etichetta).set_placement((x + 3, y + 6.7))
++    ins = msp.add_blockref("CARTIGLIO_VS_CFG", (210 * s, 14 * s),
++                           dxfattribs={"layer": "CARTIGLIO", "xscale": s, "yscale": s, "zscale": s})
++    ins.add_auto_attribs({tag: valore for tag, valore, _, _, _ in campi})
++
++    # Tre pannelli consentono fino a 96 righe con caratteri da 1,8 mm.
++    testa, passo = 174.6, 3.2
++    per_pannello = min(32, (len(righe) + 2) // 3)
++    testo("DISTINTA COMMERCIALI %s" % codice, 24, 180, 2.7, "DISTINTA", spazio=280, stile=TITOLI)
++    testo("(generata dalle regole, da verificare)", 311, 180, 2, "DISTINTA", spazio=95)
++    for indice in range(3):
++        righe_pannello = righe[indice * per_pannello:(indice + 1) * per_pannello]
++        if not righe_pannello and indice:
++            break
++        x = 24 + indice * 128
++        griglia_y = testa - 5.2
++        fondo = griglia_y - len(righe_pannello) * passo
++        bordi = (0, 9, 36, 112, 124)
++        riquadro(x, fondo, x + bordi[-1], testa, "TABELLA_BORDI")
++        if righe_pannello:
++            linea(x, griglia_y, x + bordi[-1], griglia_y, "TABELLA_BORDI")
++        for bordo in bordi[1:-1]:
++            linea(x + bordo, fondo, x + bordo, testa, "TABELLA_GRIGLIA")
++        for col, nome in enumerate(("POS", "CODICE", "DESCRIZIONE", "Q.TÀ")):
++            testo(nome, x + bordi[col] + 1.5, testa - 3.5, 1.9, "DISTINTA", stile=TITOLI)
++
++        for j, r in enumerate(righe_pannello):
++            y = griglia_y - j * passo
++            if j:
++                linea(x, y, x + bordi[-1], y, "TABELLA_GRIGLIA")
++            qv = r["qta"]
++            qs = "%g" % qv if isinstance(qv, (int, float)) else "?"
++            celle = ("%d" % r["pos"], r["codice"] or "(da trovare)", str(r["descrizione"] or ""), qs)
++            for col, t in enumerate(celle):
++                a, b = bordi[col:col + 2]
++                centro = col in (0, 3)
++                testo(t, x + ((a + b) / 2 if centro else a + 1.5), y - 2.45,
++                      1.8, "DISTINTA", spazio=b - a - 3, centro=centro)
+ 
+-    # ---------------- distinta (in basso a sinistra, accanto al cartiglio)
+-    bx, by = 0.04 * Wf, 0.27 * Hf
+-    testo("DISTINTA COMMERCIALI %s  (generata dalle regole, da verificare)" % codice, bx, by, th * 0.8, "DISTINTA")
+-    by -= th * 1.5
+-    col2 = bx + 0.30 * Wf
+-    yy, xx = by, bx
+-    limite = 5 * s + th
+-    mostrate = 0
+-    for r in righe:
+-        qv = r["qta"]
+-        qs = ("%g" % qv) if isinstance(qv, (int, float)) else "?"
+-        for dx_, t in ((0, "%d" % r["pos"]), (5, r["codice"] or "(da trovare)"), (30, str(r["descrizione"] or "")[:44]), (118, qs)):
+-            testo(t, xx + dx_ * s, yy, th * 0.55, "DISTINTA")
+-        yy -= th * 0.85
+-        mostrate += 1
+-        if yy < limite:
+-            if xx == bx:
+-                xx, yy = col2, by
+-            else:
+-                break
+-    if mostrate < len(righe):
+-        testo("... altre %d righe nella distinta del configuratore" % (len(righe) - mostrate), xx, yy, th * 0.55, "DISTINTA")
++    residue = len(righe) - 3 * per_pannello
++    if residue > 0:
++        testo("... altre %d righe nella distinta del configuratore" % residue,
++              24, 185, 1.8, "DISTINTA")
++
++
++def disegna(p, v, righe, carpe, codice, out_dxf):
++    import ezdxf
++
++    L, W, HO, HS = (v[k] for k in ("L", "W", "HO", "HS"))
++    ht = 650.0
++    lt = 600.0 if v["CH"] != "nessuno" else 0.0
++    mot = 900.0
++    # Conserva il criterio originario e aumenta il denominatore se cornice,
++    # quote e note richiedono più spazio nella fascia delle viste.
++    larg = mot + L + lt + 1200 + W + 1800
++    alt = ht + HO + 1400
++    s = next((x for x in SCALE
++              if larg <= 0.74 * A3[0] * x and alt <= 0.50 * A3[1] * x
++              and sum(_ingombri_viste(L, W, lt, mot, x)) <= (CORNICE[2] - CORNICE[0] - 20) * x
++              and ht + max(HO, HS) <= (CORNICE[3] - TERRA - 17) * x), SCALE[-1])
++
++    doc = ezdxf.new("R2018")
++    _imposta_dxf(doc, s)
++    msp = doc.modelspace()
++    _disegna_viste(msp, p, v, carpe, s, ht, lt, mot)
++    _disegna_foglio(doc, msp, p, v, righe, carpe, codice, s)
+     doc.saveas(out_dxf)
+     return {"scala": s}
+ 
+ 
+ def anteprima(dxf, png):
+-    import matplotlib
+-    matplotlib.use("Agg")
+-    import matplotlib.pyplot as plt
+     import ezdxf
+-    from ezdxf.addons.drawing import RenderContext, Frontend
++    from ezdxf.addons.drawing import Frontend, RenderContext
++    from ezdxf.addons.drawing.config import BackgroundPolicy, ColorPolicy, Configuration
+     from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
++    from matplotlib.backends.backend_agg import FigureCanvasAgg
++    from matplotlib.figure import Figure
++
+     doc = ezdxf.readfile(dxf)
+-    fig = plt.figure(figsize=(16, 11.3))
++    msp = doc.modelspace()
++    fig = Figure(figsize=(A3[0] / 25.4, A3[1] / 25.4), dpi=200, facecolor="white")
++    FigureCanvasAgg(fig)
+     ax = fig.add_axes([0, 0, 1, 1])
+-    ctx = RenderContext(doc)
+-    ctx.set_current_layout(doc.modelspace())
+-    try:
+-        from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy, ColorPolicy
+-        cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK)
+-        Frontend(ctx, MatplotlibBackend(ax), config=cfg).draw_layout(doc.modelspace(), finalize=True)
+-    except ImportError:
+-        Frontend(ctx, MatplotlibBackend(ax)).draw_layout(doc.modelspace(), finalize=True)
+-    fig.savefig(png, dpi=110, facecolor="white")
+-    plt.close(fig)
++    backend = MatplotlibBackend(ax)
++    cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK,
++                        lineweight_scaling=1.0, min_dash_length=0.1)
++    Frontend(RenderContext(doc), backend, config=cfg).draw_layout(msp, finalize=False)
++    if STILE_QUOTE in doc.dimstyles:
++        s = doc.dimstyles.get(STILE_QUOTE).dxf.dimscale
++        ax.set_xlim(0, A3[0] * s)
++        ax.set_ylim(0, A3[1] * s)
++        ax.set_aspect("equal", adjustable="box")
++    else:
++        backend.finalize()
++    ax.set_axis_off()
++    fig.savefig(png)
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-ChildItem -Force -Name; Get-FileHash -LiteralPath 'casi.json','prova_disegni.py','controlla_numeri.py' | Select-Object -ExpandProperty Hash; Get-ChildItem -LiteralPath prima -File | Get-FileHash | Select-Object -ExpandProperty Hash; Select-String -LiteralPath 'disegno_vs.py' -Pattern '"'^def '"', 'dimasz','\\"'$LTSCALE'"','limite','dpi=200' | Select-Object LineNumber,Line" in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command 'Add-Type -AssemblyName System.Drawing
+function Get-Larghezza($testo, $h, $stile = '"'Regular') {
+    "'$tracciato = [Drawing.Drawing2D.GraphicsPath]::new()
+    $font = [Drawing.FontFamily]::new('"'Arial')
+    try {
+        "'$tracciato.AddString($testo, $font, [int][Drawing.FontStyle]$stile, [single]($h / 0.716), [Drawing.PointF]::new(0,0), [Drawing.StringFormat]::GenericTypographic)
+        return $tracciato.GetBounds().Width
+    } finally { $font.Dispose(); $tracciato.Dispose() }
+}
+$casi = Get-Content -Raw -Encoding UTF8 -LiteralPath casi.json | ConvertFrom-Json
+foreach ($caso in $casi.PSObject.Properties) {
+    $v = $caso.Value.v
+    $s = if ($v.L -eq 7000) {50} else {40}
+    $centro = ($v.L + 600 + 40 - 1230) / (2 * $s)
+    $dxNota = ($v.L + 600) / $s - 2
+    $gap = ($dxNota - (Get-Larghezza '"'chiusino idraulico' 2.3)) - ("'$centro + (Get-Larghezza '"'VISTA LATERALE (lato scarico)' 2.8 'Bold') / 2)
+    "'$larghDesc = ($caso.Value.righe | ForEach-Object { Get-Larghezza $_.descrizione 1.8 } | Measure-Object -Maximum).Maximum
+    [pscustomobject]@{caso=$caso.Name; separazione_nota_titolo_mm=[math]::Round($gap,1); larghezza_massima_descrizione_mm=[math]::Round($larghDesc,1); spazio_descrizione_mm=73}
+}' in C:\Users\rober\Desktop\DOCS DA USB\favrin\FAVRIN_99_vasche\_codex\disegni
+ succeeded in 1273ms:
+prima
+__pycache__
+casi.json
+controlla_numeri.py
+disegno_vs.py
+prova_disegni.py
+53C33516DEF75CFB85975AD95D48F21CCCC469C79C6DF536740867D5ABC6DCD5
+26D6742AD76CB523D503C5197F1BD003A9727CE5D611AC4F9AC8971CBB50EF83
+A1414C935CF58F6B8D0E4B1E4FBDB97E1DAF4CCC22122C734FE51ED4F988750D
+479B5A37260552A64F68C1034E28B14022874FABC8392795BEC16C37C7F344E4
+ED328F5DEEDB3554F82795D7E4711CFEEE1CAF9001116AFB5FF2833B05378C7A
+93BD4BBD8A7184985BA44CEE2B58E17DA77AD53EB45BE77D876E334ABA318623
+0A57348B7A4CBEE49C5F50790D4324C2B0F3D1D268EF6E9EC0CF9021E1482DFF
+8E62A56E7F68ABF5CE950833E6C92E25CA40530AF85033D5AF1FAAFE19F7C555
+276AC6FED8F06564DD7869CAFA13F588197BE2664452DEF0E5D18CFA3A3A009A
+
+LineNumber Line                                                                              
+---------- ----                                                                              
+        14 def _imposta_dxf(doc, s):                                                         
+        17     doc.header["$LTSCALE"] = s                                                    
+        45         "dimasz": 2.2,  # freccia chiusa piena, standard AutoCAD                  
+        67 def _ingombri_viste(L, W, lt, mot, s):                                            
+        76 def _disegna_viste(msp, p, v, carpe, s, ht, lt, mot):                             
+       207 def _disegna_foglio(doc, msp, p, v, righe, carpe, codice, s):                     
+       339 def disegna(p, v, righe, carpe, codice, out_dxf):                                 
+       364 def anteprima(dxf, png):                                                          
+       374     fig = Figure(figsize=(A3[0] / 25.4, A3[1] / 25.4), dpi=200, facecolor="white")
+
+
+
+ succeeded in 3747ms:
+
+caso      separazione_nota_titolo_mm larghezza_massima_descrizione_mm spazio_descrizione_mm
+----      -------------------------- -------------------------------- ---------------------
+VSS_S04                         32,5                             60,9                    73
+VSA_L4000                       17,0                             60,9                    73
+VSB_L4000                       17,0                             60,9                    73
+
+
+
+codex
+Ho modificato solo [disegno_vs.py](<C:/Users/rober/Desktop/DOCS DA USB/favrin/FAVRIN_99_vasche/_codex/disegni/disegno_vs.py>). La tavola ora ha cornice A3, cartiglio a otto attributi, viste allineate, spessori per layer, quote native con stile `FAVRIN` e anteprima PNG a 200 dpi. La distinta è impaginata per mostrare tutte le righe dei tre casi, rispettivamente 96, 76 e 76.
+
+Ho mantenuto le sei quote originali per caso, senza aggiungerne. Le scale restano 1:50 per la VSS e 1:40 per le VSA e VSB. Nella distinta ho ripristinato il codice completo `ME069001`, che nei DXF di partenza era tagliato a `ME06900`.
+
+**Esito di `controlla_numeri.py` non disponibile.** La sandbox ha negato l’accesso a Python e la richiesta di esecuzione è stata rifiutata. Restano da verificare la generazione dei file in `out`, la resa dei PNG e il tempo per caso.
+
+In AutoCAD LT la tavola è interamente nello spazio modello. Per la stampa su A3 orizzontale va impostata la scala indicata nel cartiglio. L’apertura e la stampa in LT restano da verificare.
+tokens used
+61.786

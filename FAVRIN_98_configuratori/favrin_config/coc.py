@@ -247,7 +247,7 @@ def _consuntivi():
 # ------------------------------------------------------------------ disegno
 def disegna(p, amb, righe, codice):
     dis = Disegno()
-    campi = {"DENOMINAZIONE": ("%s COCLEA %s D%d L=%d" % (amb["TIPO"].upper(), amb["CANALA"].upper(), amb["D"], amb["L"]))[:44],
+    campi = {"DENOMINAZIONE": "%s COCLEA %s D%d L=%d" % (amb["TIPO"].upper(), amb["CANALA"].upper(), amb["D"], amb["L"]),
              "CODICE": codice, "OFFERTA": p.get("OFFERTA") or "", "CLIENTE": p.get("CLIENTE") or "", "DATA": oggi(),
              "DISEGNO": "configuratore FAVRIN_98", "REVISIONE": "0"}
     _foglio_vista(dis, p, amb, campi)
@@ -259,16 +259,54 @@ def _foglio_vista(dis, p, amb, campi):
     L, D, A = amb["L"], amb["D"], math.radians(amb["INCL"])
     larg, alt = float(amb["CAN"]["larg"]), float(amb["CAN"]["alt"])
     u, n = (math.cos(A), math.sin(A)), (-math.sin(A), math.cos(A))
-    hx = L * u[0] + 1500
-    hy = L * u[1] + alt + 1500
-    s = next((x for x in (10, 15, 20, 25, 30, 40, 50, 60, 75, 100, 125, 150, 200) if hx / x <= 285 and hy / x <= 175), 250)
     f = dis.foglio("Vista quotata", 420.0, 297.0)
-    f.cornice(dict(campi, SCALA="1:%d" % s))
     h0 = 300.0 if amb["TIPO"] == "elevatore" else 450.0          # altezza del fondo canala in coda
-    v = Vista(f, (25 + 600 / s, 100), s)
 
     def P(x, y):                                     # x lungo la canala, y sopra il fondo
         return (x * u[0] + y * n[0], h0 + x * u[1] + y * n[1])
+
+    m0 = P(L, alt * 0.2)
+    motore = [m0, P(L + 700, alt * 0.2), P(L + 700, alt * 0.2 + 380), P(L, alt * 0.2 + 380)]
+    tramoggia = []
+    if amb["CARICO"] != "nessuno":
+        b = 1200.0 if amb["CARICO"] == "tramoggia_grande" else 600.0
+        t0, t1 = P(150, alt), P(150 + b, alt)
+        tramoggia = [t0, (t0[0] - 200, t0[1] + 500), (t1[0] + 200, t1[1] + 500), t1]
+    top = P(L, alt)
+    ingombri = [(-600, 0), (L * u[0] + 1300, 0), P(0, alt), top, P(L, alt + 60), *motore, *tramoggia]
+    xmin = min(x for x, _ in ingombri)
+    xmax = max(x for x, _ in ingombri)
+    ymax = max(y for _, y in ingombri)
+    dist_L = max(x * n[0] + (y - h0) * n[1] - alt for x, y in motore + tramoggia)
+    scale = (5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 75, 100, 125, 150, 200, 250)
+    s = next(x for x in scale if (xmax - xmin) / x <= 270 and ymax / x <= 120)
+    y_tabella = 104
+    y_libero = y_tabella + 3 + 3.5  # bordo superiore del titolo della tabella
+    y_mezzo = (y_libero + f.H - 10) / 2
+    h_titolo = 3.8
+    dist_quota = max(8, dist_L / s + 5.5)
+    y_titolo = max(top[1] / s + n[1] * dist_quota, ymax / s + 5) + 10
+    v = Vista(f, (153 - (xmin + xmax) / (2 * s), y_mezzo - (y_titolo + h_titolo) / 2), s)
+
+    # La sezione usa lo spazio a destra della vista, compresa la sua quota verticale.
+    xmot = max(x for x, _ in motore)
+    xq = max(top[0], xmot) + 7 * s
+    destra_vista = v.P((xmax, 0))[0]
+    if amb["INCL"]:
+        destra_vista = max(destra_vista, v.P((xq, 0))[0] + 4)
+    sx_sezione, dx_sezione = max(260, destra_vista + 6), f.W - 26
+    y_min_sezione = -8 - 1.2 - 2.5  # linea di quota, distacco e testo della larghezza
+    y_titolo_sezione = 14
+    altezza_libera = f.H - 10 - y_libero - 20  # 10 mm sopra e sotto la sezione quotata
+    ss = next((x for x in scale if (larg + 20) / x <= dx_sezione - sx_sezione
+               and alt / x + y_titolo_sezione + h_titolo - y_min_sezione <= altezza_libera), scale[-1])
+    y_max_sezione = alt / ss + y_titolo_sezione + h_titolo
+    w = Vista(f, ((sx_sezione + dx_sezione) / 2, y_mezzo - (y_min_sezione + y_max_sezione) / 2), ss)
+
+    f.cornice(dict(campi, SCALA="1:%d / 1:%d" % (s, ss)))
+    f.testo((153, v.o[1] + y_titolo), "VISTA LATERALE 1:%d" % s, h_titolo, allinea="centro", grassetto=True)
+    f.testo((w.o[0], w.o[1] + alt / ss + y_titolo_sezione), "SEZIONE CANALA 1:%d" % ss, h_titolo,
+            allinea="centro", grassetto=True, larghezza=dx_sezione - sx_sezione)
 
     v.poli([P(0, 0), P(L, 0), P(L, alt), P(0, alt)], True, "MACCHINA")
     r = D / 2.0
@@ -288,14 +326,12 @@ def _foglio_vista(dis, p, amb, campi):
         x = L * i / amb["TRONCONI"]
         v.poli([P(x - 15, -40), P(x + 15, -40), P(x + 15, alt + 40), P(x - 15, alt + 40)], True, "MACCHINA")
     # motore in testa, carico in coda, scarico
-    m0 = P(L, alt * 0.2)
-    v.poli([m0, (m0[0] + 700 * u[0], m0[1] + 700 * u[1]), (m0[0] + 700 * u[0] + 380 * n[0], m0[1] + 700 * u[1] + 380 * n[1]),
-            (m0[0] + 380 * n[0], m0[1] + 380 * n[1])], True, "MACCHINA")
-    v.testo((m0[0] + 120, m0[1] + 450), "%s kW" % amb["KWT"], 2.2, "3TESTO")
-    if amb["CARICO"] != "nessuno":
-        b = 1200.0 if amb["CARICO"] == "tramoggia_grande" else 600.0
-        t0, t1 = P(150, alt), P(150 + b, alt)
-        v.poli([t0, (t0[0] - 200, t0[1] + 500), (t1[0] + 200, t1[1] + 500), t1], False, "MACCHINA")
+    v.poli(motore, True, "MACCHINA")
+    mx = (min(x for x, _ in motore) + max(x for x, _ in motore)) / 2
+    my = max(y for _, y in motore)
+    f.testo(v.P((mx, my + 3 * s)), "%s kW" % amb["KWT"], allinea="centro")
+    if tramoggia:
+        v.poli(tramoggia, layer="MACCHINA")
     if amb["SCARICO"] == "basso":
         s0, s1 = P(L - 400, 0), P(L - 50, 0)
         v.poli([s0, (s0[0], s0[1] - 300), (s1[0], s1[1] - 300), s1], False, "MACCHINA")
@@ -317,26 +353,26 @@ def _foglio_vista(dis, p, amb, campi):
             a = P(x, 0)
             v.linea(a, (a[0], 0), "MACCHINA")
     # quote
-    v.quota(P(0, alt), P(L, alt), 8, "L = %d" % L)
+    v.quota(P(0, alt), top, dist_quota, "L = %d" % L)
     if amb["INCL"]:
-        top = P(L, alt)
-        v.quota((top[0] + 900, 0), (top[0] + 900, top[1]), -4, "%d" % round(top[1]))
-        v.testo(P(800, -350), "%d°" % amb["INCL"], 2.4, "1QUOTE")
+        # L'estremità del motore può intercettare il richiamo orizzontale alla testa.
+        xrichiamo = xmot if min(y for _, y in motore) < top[1] < my else top[0]
+        v.quota((xq, 0), (xq, top[1]), 0, "%d" % round(top[1]),
+                riferimenti=((min(L * u[0] + 1300, xq - 3 * s), 0), (xrichiamo, top[1])), lato_testo=-1)
+        f.quota_angolare(v.P(P(0, 0)), min(20, L / (3 * s)), 0, amb["INCL"], "%d°" % amb["INCL"])
     # sezione della canala
-    ss = next(x for x in (5, 10, 15, 20, 25, 30, 40, 50, 60, 80, 100) if larg / x <= 55 and alt / x <= 60)
-    w = Vista(f, (372, 200), ss)
     _sezione(w, amb, larg, alt)
-    f.testo((340, 200 + alt / ss + 12), "SEZIONE CANALA (1:%d)" % ss, 2.4, "3TESTO")
-    w.quota((-larg / 2, 0), (larg / 2, 0), -6, "%d" % larg)
-    w.quota((larg / 2, 0), (larg / 2, alt), -6, "%d" % alt)
+    w.quota((-larg / 2, 0), (larg / 2, 0), -8, "%d" % larg, lato_testo=-1)
+    w.quota((larg / 2, 0), (larg / 2, alt), -8, "%d" % alt, lato_testo=-1)
     dati = [["Tipo", "%s, %s" % (amb["TIPO"], "%d g/min" % amb["GIRI"])], ["Canala", "%s %dx%d" % (amb["CANALA"], larg, alt)],
             ["Coclea", "ø%d p%d albero ø%d%s" % (amb["D"], amb["P"], amb["ALBERO"], " x2" if amb["N_COC"] == 2 else "")],
             ["Lunghezza utile", "%d mm" % L], ["Inclinazione", "%d°" % amb["INCL"] if amb["INCL"] else "-"],
             ["Motore", "%s kW%s (voce %s)" % (amb["KWT"], " x2" if amb["N_MOT"] == 2 else "", amb["MCOD"])],
             ["Supporti intermedi", "%d" % amb["SUPPORTI"]], ["Tronconi", "%d" % amb["TRONCONI"]], ["Materiale", amb["MAT"]],
             ["Copertura", amb["COPERTURA"]], ["Carico / scarico", "%s / %s" % (amb["CARICO"].replace("_", " "), amb["SCARICO"])]]
-    f.tabella(15, 84, [("Dato", 36), ("Valore", 110)], dati, h=4.4, testo_h=2.0, layer="3TESTO", titolo="DATI DELLA CONFIGURAZIONE")
-    f.testo((15, 24), "Disegno generato dalle regole: misure da verificare prima della produzione.", 1.8, "3TESTO")
+    f.tabella(16, y_tabella, [("Dato", 49), ("Valore", 122)], dati, h=5.1, titolo="DATI DELLA CONFIGURAZIONE",
+              intestazione=False, valori_misti=(1,))
+    f.nota()
     return f
 
 
@@ -356,7 +392,7 @@ def _sezione(w, amb, larg, alt):
     elif amb["CANALA"] == "V":
         g = r + 15
         yc = g + 5
-        w.poli([(-larg / 2, alt), (-g, yc), ], False, "MACCHINA")
+        w.linea((-larg / 2, alt), (-g, yc))
         w.arco((0, yc), g, 180, 360, "MACCHINA")
         w.poli([(g, yc), (larg / 2, alt)], False, "MACCHINA")
         w.linea((-larg / 2, alt), (larg / 2, alt), "MACCHINA")
