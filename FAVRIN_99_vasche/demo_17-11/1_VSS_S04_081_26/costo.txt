@@ -1,0 +1,26 @@
+Vasca a coclea VSS L=7000  VSS-7000-3000-2400/1600
+Parametri: {"serie": "VSS", "sezione": "S04", "L": 7000, "W": 3000, "H_opp": 2400, "H_sc": 1600, "n_coclee": 1, "n_motori": 1, "kw": 5.5, "regolazione": "fissa", "antiponte": true, "chiusino": "idraulico_pompa", "sponda_idr": false, "protezione": "cancello_manuale", "griglia": false, "quadro": false, "antionda": true, "sp": 2.5}
+Griglia: in griglia (S04 3000x2400/1600)
+
+COSTO
+  commerciali (distinta Onda): 6.047 euro, 96 righe, 96 con prezzo, stati {'confermato': 22, 'da confermare': 3, 'dedotto': 71}
+  carpenteria: 1.792 kg x 3.0 euro/kg = 5.375 euro (fiancate 774, testate 288, telai 670, tunnel 26, bicoclea 0)
+  lavoro: 134.8 ore (officina 130.8, disegno 4.0) = 5.628 euro
+  TOTALE COSTO: 17.050 euro
+  costo senza le ore di disegno (confrontabile col consuntivo, come la prova a ritroso): 16.850 euro
+
+PREZZO
+  proposto dalla pagina: 28.590 euro (offerte simili: prezzo vecchio x costo nuovo / costo vecchio (mediana di 25))
+  da costo x ricarico: 26.250 euro
+  offerte simili, modo pagina: 28.590 euro
+  offerte simili, modo cieco (solo offerte precedenti): 30.910 euro
+  ATTENZIONE: nel modo pagina tra le offerte simili c'e' l'offerta vera 081_26
+  voci di listino 2026: Protezione antinfortunistica mobile manuale "a cancello" con 1.350; Coclea rompiponte ø300 p300 con motoriduttore ad assi ortogo 4.950; Bandella antionda sv. 625 sporgenza 300 mm. dentro la vasca  2.205
+
+AVVISI
+
+FILE: VSS-7000-3000-2400_1600_081_26_demo.dxf, VSS-7000-3000-2400_1600_081_26_demo.png
+
+CONFRONTO CON LA STAMPA ONDA 081-26\vss_70.pdf
+  codici: stampa 71, configuratore 96, in comune 65; solo in stampa 6, solo nel configuratore 31
+  totale stampa 5.819 euro, commerciali del configuratore 6.047 euro

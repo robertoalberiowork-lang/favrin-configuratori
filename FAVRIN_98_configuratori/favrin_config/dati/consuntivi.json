@@ -1,0 +1,60 @@
+{
+ "NU": {
+  "commesse": 402,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3077.3,
+   "p25": 2686.2,
+   "p75": 3626.1,
+   "n": 400
+  },
+  "rapportini": {
+   "mediana": 564.2,
+   "p25": 384.4,
+   "p75": 920.0,
+   "n": 401
+  },
+  "servizi": {
+   "mediana": 430.0,
+   "p25": 310.0,
+   "p75": 664.2,
+   "n": 384
+  },
+  "venduto": {
+   "mediana": 7200.0,
+   "p25": 5900.0,
+   "p75": 8800.0,
+   "n": 402
+  },
+  "nota": "commesse ondaiQ con descrizione NU; costo_rap = lavoro registrato a rapportino"
+ },
+ "COC": {
+  "commesse": 308,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3107.3,
+   "p25": 1738.4,
+   "p75": 4924.4,
+   "n": 301
+  },
+  "rapportini": {
+   "mediana": 2619.6,
+   "p25": 1416.6,
+   "p75": 3806.6,
+   "n": 282
+  },
+  "servizi": {
+   "mediana": 1295.6,
+   "p25": 664.8,
+   "p75": 2260.0,
+   "n": 280
+  },
+  "venduto": {
+   "mediana": 11000.0,
+   "p25": 6140.0,
+   "p75": 15500.0,
+   "n": 308
+  },
+  "nota": "commesse ondaiQ con descrizione COC; costo_rap = lavoro registrato a rapportino"
+ }
+}

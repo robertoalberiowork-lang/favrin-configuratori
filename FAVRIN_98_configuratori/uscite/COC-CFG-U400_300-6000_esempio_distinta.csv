@@ -1,0 +1,24 @@
+﻿pos;gruppo;codice;descrizione;um;qta;prezzo;importo;stato;fonte;fonte_prezzo
+1;Motorizzazione;MMEIE3-7.5KW;MOTORE IE3 7,5 KW 4P B5;PZ;1;567,24;567,24;confermato;codice dalla potenza (anagrafica MMEIE3);anagrafica Onda 2026 (14 righe)
+2;Motorizzazione;MR-B123-0022;RIDUTTORE PER 7,5 KW (90 g/min);PZ;1;873,29;873,29;confermato;foglio Motori: rapporto da scegliere per i giri;anagrafica Onda 2025 (2 righe)
+3;Motorizzazione;MR-B123-BR;BRACCIO DI REAZIONE;PZ;1;52,50;52,50;confermato;"foglio Motori; i riduttori epicicloidali STM non hanno braccio (stampe 360_22, 136-26, 097_21, 697_23)";anagrafica Onda 2025 (4 righe)
+4;Motorizzazione;TR-0018-R3;TRASMISSIONE ALBERO COCLEA;PZ;1;233,15;233,15;confermato;foglio Motori (bicoclea: TR-0015, stampe 465_22, 483_22, 556-25);anagrafica Onda 2026 (26 righe)
+5;Trasmissione;TO-AL-0002-R1;ALBERO COLLEGAMENTO RIDUTTORE D114;PZ;1;34,69;34,69;dedotto;stampa 288-25;anagrafica Onda 2025 (4 righe)
+6;Trasmissione;TO-FL-0007-R1;FLANGIA SP.15.0 MOT. VS. TUBO D114;PZ;1;32,81;32,81;dedotto;stampa 288-25;anagrafica Onda 2025 (6 righe)
+7;Trasmissione;TR-0017-R3;SUPPORTO LATO SCARICO TUBO D114;PZ;1;128,84;128,84;dedotto;anagrafica TR-0016/0017/0025/0028;anagrafica Onda 2026 (6 righe)
+8;Coclea;C-4030-114-SX;COCLEA 400*300*114 SX AISI304;MT;6,0;80,25;481,50;confermato;stampe 080-25, 124-25, 288-25 (a metro);anagrafica Onda 2024 (4 righe)
+9;Coclea;TI304-114-040;TUBO INOX D.114 SP. 4.0 (albero coclea);MT;6,0;31,05;186,30;confermato;stampe 080-25, 124-25, 288-25;anagrafica Onda 2026 (28 righe)
+10;Giunzioni;GU-0009-R8;GIUNZIONE ALBERO D114 CON SUPPORTO;PZ;1;270,37;270,37;dedotto;stampa 080-25 (D90), anagrafica (D114, D168);anagrafica Onda 2025 (10 righe)
+11;Giunzioni;COC-0023;KIT CARPENTERIA SUPPORTO GIUNZIONE D114;PZ;1;20,49;20,49;dedotto;stampa 080-25;anagrafica Onda 2025 (2 righe)
+12;Giunzioni;V-00004;DADO MEDIO M8 INOX;PZ;4;0,02;0,08;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+13;Giunzioni;V-00007;DADO MEDIO M14 INOX;PZ;2;0,11;0,22;confermato;stampa 080-25;anagrafica Onda 2026 (2 righe)
+14;Giunzioni;V-00047;RONDELLA PIANA M8 INOX;PZ;4;0,01;0,04;confermato;stampa 080-25;anagrafica Onda 2026 (6 righe)
+15;Giunzioni;V-00126;VITE A2-70 TE M14*110 UNI 5737;PZ;2;0,76;1,52;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+16;Giunzioni;V-00080;VITE A2-70 TE M8*25 UNI 5739;PZ;4;0,06;0,24;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+17;Carpenteria;;CANALA U 570x590 L=6000 lamiera AISI304 sp. 2.0 e tubo 50x50 (laser c/l, peso stimato);KG;156;3,20;499,20;stima;"peso: stima geometrica (domanda C05); materiale a kg come la lamiera AISI304 della stampa 7556";regola Excel
+18;Carpenteria;;COPERTURA LAMIERA L=6000;M;6,0;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+19;Carpenteria;;TRAMOGGIA / INGRESSO DI CARICO FLANGIATO;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+20;Carpenteria;;SCARICO BASSO;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+21;Carpenteria;;CAVALLETTO Cavalletto tubo 80x80 mm: lungh max elevatore 7000 mm;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+22;Carpenteria;;COFANO MOTORIZZAZIONE;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+23;Carpenteria;;SCIVOLO DI SCARICO MANUALE;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";

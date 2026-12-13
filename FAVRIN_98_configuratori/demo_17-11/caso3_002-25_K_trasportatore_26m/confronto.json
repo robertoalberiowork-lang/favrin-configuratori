@@ -1,0 +1,115 @@
+{
+ "caso": "caso3_002-25_K_trasportatore_26m",
+ "titolo": "Trasportatore a coclea U ø400 p400, 26,8 m, 3 tronconi, vinaccia esausta (pos. K)",
+ "offerta": "002-25 R2, pos. K",
+ "cliente": "Barison Industry",
+ "canale": "intermediario",
+ "data_offerta": "06/03/2025",
+ "parametri_inseriti": {
+  "TIPO": "trasportatore",
+  "SEZIONE": "U400",
+  "L": 26800,
+  "INCL": 0,
+  "KW": "auto",
+  "COFANO": false,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "grigliato",
+  "CARICO": "nessuno",
+  "SCARICO": "assiale",
+  "SCIVOLO": "nessuno",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "vinaccia esausta",
+  "OFFERTA": "002-25-R2-K",
+  "CLIENTE": "Barison Industry"
+ },
+ "configuratore_auto": {
+  "kw": 18.5,
+  "regola_kw": "foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+  "supporti": 5,
+  "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+  "tronconi": 3,
+  "voce_motore": "M15",
+  "listino_lordo": 51428.0,
+  "netto_foglio": 35999.6,
+  "prezzo_canale": 35640.0,
+  "costo_acquisto": 8090.67,
+  "ore": 159.0,
+  "costo_totale": 14768.67,
+  "copertura": {
+   "righe": 20,
+   "con_codice": 15,
+   "con_prezzo": 14,
+   "da_trovare": 5,
+   "per_stato": {
+    "da trovare": 5,
+    "dedotto": 7,
+    "confermato": 7,
+    "stima": 1
+   }
+  },
+  "avvisi": [
+   "potenza 18,5 kW per motore: foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+   "5 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 3 tronconi dalla lunghezza"
+  ],
+  "errore_netto_pct": 1.7,
+  "errore_canale_pct": 0.7
+ },
+ "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+  "parametri": {
+   "KW": "11",
+   "SUPPORTI": "4",
+   "TRONCONI": "3"
+  },
+  "listino_lordo": 47878.0,
+  "netto_foglio": 33514.6,
+  "prezzo_canale": 33180.0,
+  "errore_netto_pct": -5.3,
+  "errore_canale_pct": -6.3,
+  "avvisi": [
+   "motorizzazione 11 kW: codici da confermare"
+  ]
+ },
+ "confronto_omogeneo": null,
+ "offerta_vera": {
+  "prezzo": 35400,
+  "kw": 11.0,
+  "supporti_intermedi": 4,
+  "tronconi": 3,
+  "motoriduttore": "assi ortogonali (testo)",
+  "supporti_nota": "testo: N°04 supporti intermedi e supporto terminale; foglio a mano: 5 supp. coclea",
+  "tronconi_nota": "testo: N°03 tronconi; foglio a mano: N°02 giunt. canala",
+  "prezzo_nota": "foglio a mano: 27 m canala U ø400 p400, copertura grigliato, 2 giunzioni canala, 5 supporti, motore 11 kW, scarico assiale: 35.400",
+  "appoggi": "piedi di sostegno regolabili (testo)"
+ },
+ "fonti": {
+  "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 002_25 pos. K; originale _server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2.doc",
+  "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2.pdf, pagina 4",
+  "disegno": "_server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2_Barison.dwg (impianto del cliente)"
+ },
+ "file_configuratore": [
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K.dxf",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_distinta.csv",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_distinta_leggibile.md",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f1.png",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f2.png",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_listino_2026.csv",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_prezzo_per_canale.csv",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_risultato.json",
+  "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_testo_offerta.txt"
+ ],
+ "file_favrin": [
+  "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag1.png",
+  "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag2.png",
+  "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag3.png",
+  "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag4.png",
+  "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag5.png"
+ ]
+}

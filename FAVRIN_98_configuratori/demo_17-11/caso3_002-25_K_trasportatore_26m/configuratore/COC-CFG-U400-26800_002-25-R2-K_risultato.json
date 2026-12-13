@@ -1,0 +1,197 @@
+{
+ "famiglia": "COC",
+ "codice_macchina": "COC-CFG-U400-26800",
+ "titolo": "Trasportatore a coclea U ø400 p400 L=26800",
+ "parametri": {
+  "TIPO": "trasportatore",
+  "SEZIONE": "U400",
+  "L": 26800,
+  "INCL": 0,
+  "KW": "auto",
+  "COFANO": false,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "grigliato",
+  "CARICO": "nessuno",
+  "SCARICO": "assiale",
+  "SCIVOLO": "nessuno",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "vinaccia esausta",
+  "PRODOTTO_ALTRO": "",
+  "OFFERTA": "002-25-R2-K",
+  "CLIENTE": "Barison Industry"
+ },
+ "costo_acquisto": 8090.67,
+ "ore_stimate": 159.0,
+ "tariffa_oraria": 42.0,
+ "costo_lavoro": 6678.0,
+ "costo_totale": 14768.67,
+ "listino": {
+  "righe": [
+   {
+    "voce": "CA9 - Canalina ad \"U\" coclea ø400 p400 albero ø114 dimensioni 588x594/578h con telaio in tubo 50x50 e piedini di appoggio",
+    "codice_listino": "CA9",
+    "qta": 26.8,
+    "um": "m.",
+    "prezzo": 900.0,
+    "importo": 24120.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CO2 - Copertura in grigliato maglia 66x33 h. 20 mm per canalina ad \"U\"",
+    "codice_listino": "CO2",
+    "qta": 26.8,
+    "um": "m.",
+    "prezzo": 260.0,
+    "importo": 6968.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "M15 - 18,5 kW. Riduttore epicicloidale  n=30 g./min. Supporto esterno reggi spinta cuscinetto",
+    "codice_listino": "M15",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 9900.0,
+    "importo": 9900.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "G3 - Giunzione coclea ø400 con bronzina di supporto in teflon caricato vetro composta da due pezzi e telaio di supporto",
+    "codice_listino": "G3",
+    "qta": 5,
+    "um": "n°",
+    "prezzo": 1500.0,
+    "importo": 7500.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "F1 - Giunzione flangiata canala ad \"U\"",
+    "codice_listino": "F1",
+    "qta": 2,
+    "um": "N°",
+    "prezzo": 490.0,
+    "importo": 980.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "T1 - Scarico assiale con flangia",
+    "codice_listino": "T1",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 960.0,
+    "importo": 960.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CV1 - Cavalletto tubo 50x50 mm: tutte le tipologie di trasportatori orizzontali",
+    "codice_listino": "CV1",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 1000.0,
+    "importo": 1000.0,
+    "fonte": "listino 2026, foglio COC"
+   }
+  ],
+  "totale_cad": 51428.0,
+  "quantita": 1,
+  "totale": 51428.0,
+  "sconto_foglio_pct": 30.0,
+  "netto_foglio": 35999.6,
+  "note": [
+   "il foglio COC riporta in fondo uno sconto del 30%: il netto e' quello del foglio, non una politica nuova"
+  ],
+  "per_canale": [
+   {
+    "canale": "intermediario",
+    "rapporto": 0.693,
+    "prezzo": 35640.0,
+    "voci": 453,
+    "nota": "rivenditori, agenti, integratori (canale del volume 46)"
+   },
+   {
+    "canale": "cliente finale",
+    "rapporto": 0.832,
+    "prezzo": 42790.0,
+    "voci": 4,
+    "nota": "pochi casi: da leggere con cautela"
+   },
+   {
+    "canale": "non indicato",
+    "rapporto": 0.707,
+    "prezzo": 36360.0,
+    "voci": 46,
+    "nota": "offerte senza canale nel volume 46"
+   }
+  ]
+ },
+ "dxf": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K.dxf",
+ "png": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f1.png",
+ "testo_offerta": "N°01 Trasportatore a coclea per vinaccia esausta interamente realizzato in AISI304 con le seguenti caratteristiche:\n- Lunghezza utile: 26800 mm.\n- Altezza max. 590 mm.\n- Largh. Max. 570 mm.\n- Carpenteria in lam. Sp. 2.0 e tubo 50x50\n- Coclea ø400 p400 con albero ø114 con N°05 Supporto intermedio con bussola in teflon\n- Scarico assiale con flangia\n- Motorizzazione con motoriduttore epicicloidale e motore 400 V. 18,5 kW.\n- Trasportatore realizzato in N°03 tronconi con flangia di giunzione\n- Cavalletto di sostegno in tubo 50x50 mm.\n- Copertura della coclea in grigliato\n- Dichiarazione di incorporazione per quasi macchina (senza impianto elettrico)",
+ "avvisi": [
+  "potenza 18,5 kW per motore: foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+  "5 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 3 tronconi dalla lunghezza"
+ ],
+ "copertura": {
+  "righe": 20,
+  "con_codice": 15,
+  "con_prezzo": 14,
+  "da_trovare": 5,
+  "per_stato": {
+   "da trovare": 5,
+   "dedotto": 7,
+   "confermato": 7,
+   "stima": 1
+  }
+ },
+ "creato": "2026-11-16 21:53:29",
+ "png_fogli": [
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f1.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f2.png"
+ ],
+ "csv": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_distinta.csv",
+ "kw": 18.5,
+ "supporti": 5,
+ "tronconi": 3,
+ "regola_kw": "foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+ "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+ "classe_prodotto": "vinaccia",
+ "giunzioni_senza_supporto": 0,
+ "voce_motore": "M15",
+ "quantita": 1,
+ "confronto_consuntivi": {
+  "commesse": 308,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3107.3,
+   "p25": 1738.4,
+   "p75": 4924.4,
+   "n": 301
+  },
+  "rapportini": {
+   "mediana": 2619.6,
+   "p25": 1416.6,
+   "p75": 3806.6,
+   "n": 282
+  },
+  "servizi": {
+   "mediana": 1295.6,
+   "p25": 664.8,
+   "p75": 2260.0,
+   "n": 280
+  },
+  "venduto": {
+   "mediana": 11000.0,
+   "p25": 6140.0,
+   "p75": 15500.0,
+   "n": 308
+  },
+  "nota": "commesse ondaiQ con descrizione COC; costo_rap = lavoro registrato a rapportino"
+ }
+}

@@ -1,0 +1,23 @@
+Vasca a due coclee VSS L=6000  VSS-6000-2800-2000/1200-BIC
+Parametri: {"serie": "VSS", "sezione": "libera", "L": 6000, "W": 2800, "H_opp": 2000, "H_sc": 1200, "n_coclee": 2, "n_motori": 2, "kw": 3.0, "regolazione": "fissa", "antiponte": false, "chiusino": "idraulico_pompa", "sponda_idr": false, "protezione": "cancello_manuale", "griglia": false, "quadro": false, "antionda": true, "sp": 2.5}
+Griglia: fuori griglia (None)
+
+COSTO
+  commerciali (distinta Onda): 7.231 euro, 51 righe, 51 con prezzo, stati {'da confermare': 3, 'dedotto': 45, 'confermato': 3}
+  carpenteria: 2.815 kg x 3.0 euro/kg = 8.445 euro (fiancate 634, testate 224, telai 613, tunnel 53, bicoclea 1.225)
+  lavoro: 175.9 ore (officina 157.9, disegno 18.0) = 7.453 euro
+  TOTALE COSTO: 23.129 euro
+  costo senza le ore di disegno (confrontabile col consuntivo, come la prova a ritroso): 22.229 euro
+
+PREZZO
+  proposto dalla pagina: 32.100 euro (offerte simili: prezzo vecchio x costo nuovo / costo vecchio (mediana di 25))
+  da costo x ricarico: 34.500 euro
+  offerte simili, modo pagina: 32.100 euro
+  offerte simili, modo cieco (solo offerte precedenti): 31.950 euro
+  ATTENZIONE: nel modo pagina tra le offerte simili c'e' l'offerta vera 610_26
+  voci di listino 2026: Protezione antinfortunistica mobile manuale "a cancello" con 1.350; Bandella antionda sv. 625 sporgenza 300 mm. dentro la vasca  1.890
+
+AVVISI
+  - Sezione fuori griglia: disegno nuovo (18 ore). A costo il disegno in piu' vale 990 euro a prezzo; il sovrapprezzo lo decide Alessandro.
+
+FILE: VSS-6000-2800-2000_1200-BIC_610_26_demo.dxf, VSS-6000-2800-2000_1200-BIC_610_26_demo.png

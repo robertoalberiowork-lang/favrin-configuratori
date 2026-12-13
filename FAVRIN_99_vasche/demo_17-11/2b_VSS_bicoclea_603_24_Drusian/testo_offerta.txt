@@ -1,0 +1,16 @@
+TESTO GENERATO DAL CONFIGURATORE, NON ANCORA RILETTO DA ROBERTO
+
+N°01 Convogliatore a coclea per Uva interamente realizzato in AISI304 con le seguenti caratteristiche:
+Lunghezza utile: 8000 mm.
+Larghezza max. base 2850 mm.
+Altezza sponde 2250 / 1400 mm. (lato scarico)
+Scarico su un lato L=8000 mm.
+Volume utile: 18,5 mc
+Carpenteria in lam. Sp. 2,5 e tubo 50x50 e 100x50
+N°02 Coclea ø400 p400 con tubo ø114 priva di supporti intermedi ma con profilo antiusura e giunzione su ultimo tratto di coclea per permettere la rimozione delle coclee dall'interno della vasca
+N°02 Motoriduttore ad assi ortogonali 380 V. da 4,0 kW. Cad. con motori servoventilati 3 ph.
+Sponde ad azionamento idraulico su lato scarico L=8000 mossa da N°02 Cilindri idraulici azionati da centralina 380 V. 2,2 kW. Con divisore di flusso meccanico e valvole di sicurezza "anticaduta"
+Tunnel di scarico lung. 600 mm. completo di portella di chiusura azionata idraulicamente da centralina con comando tramite elettrovalvole 24 V. c.c.
+Bavero superiore con funzione anti onda L=8000 mm. posto su sponda opposta allo scarico
+Dichiarazione di incorporazione per quasi macchina (senza impianto elettrico)
+€ 41.680,00 + IVA

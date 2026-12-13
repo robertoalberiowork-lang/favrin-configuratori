@@ -1,0 +1,138 @@
+{
+ "prezzi": {
+  "voci": 503,
+  "offerte": 254,
+  "secondi_medi": 0.01,
+  "netto_A": {
+   "n": 503,
+   "mediana_errore_pct": 2.4,
+   "mediana_errore_assoluto_pct": 9.1,
+   "entro_10pct": 54,
+   "entro_15pct": 70,
+   "entro_25pct": 85
+  },
+  "lordo_A": {
+   "n": 503,
+   "mediana_errore_pct": 46.3,
+   "mediana_errore_assoluto_pct": 47.3,
+   "entro_10pct": 6,
+   "entro_15pct": 9,
+   "entro_25pct": 16
+  },
+  "netto_B": {
+   "n": 503,
+   "mediana_errore_pct": 5.5,
+   "mediana_errore_assoluto_pct": 11.0,
+   "entro_10pct": 47,
+   "entro_15pct": 61,
+   "entro_25pct": 81
+  },
+  "lordo_B": {
+   "n": 503,
+   "mediana_errore_pct": 50.7,
+   "mediana_errore_assoluto_pct": 51.1,
+   "entro_10pct": 5,
+   "entro_15pct": 8,
+   "entro_25pct": 13
+  },
+  "prezzo_del_canale_A": {
+   "n": 503,
+   "mediana_errore_pct": 1.7,
+   "mediana_errore_assoluto_pct": 9.0,
+   "entro_10pct": 55,
+   "entro_15pct": 71,
+   "entro_25pct": 85
+  },
+  "prezzo_del_canale_B": {
+   "n": 503,
+   "mediana_errore_pct": 4.5,
+   "mediana_errore_assoluto_pct": 10.2,
+   "entro_10pct": 49,
+   "entro_15pct": 62,
+   "entro_25pct": 82
+  },
+  "netto_A_intermediari": {
+   "n": 453,
+   "mediana_errore_pct": 3.0,
+   "mediana_errore_assoluto_pct": 9.1,
+   "entro_10pct": 53,
+   "entro_15pct": 70,
+   "entro_25pct": 85
+  },
+  "lordo_A_altri_canali": {
+   "n": 50,
+   "mediana_errore_pct": 41.5,
+   "mediana_errore_assoluto_pct": 41.5,
+   "entro_10pct": 6,
+   "entro_15pct": 12,
+   "entro_25pct": 22
+  },
+  "netto_A_altri_canali": {
+   "n": 50,
+   "mediana_errore_pct": -0.9,
+   "mediana_errore_assoluto_pct": 9.3,
+   "entro_10pct": 58,
+   "entro_15pct": 66,
+   "entro_25pct": 86
+  },
+  "netto_A_canala_U": {
+   "n": 358,
+   "mediana_errore_pct": 3.2,
+   "mediana_errore_assoluto_pct": 8.8,
+   "entro_10pct": 55,
+   "entro_15pct": 71,
+   "entro_25pct": 86
+  },
+  "netto_A_V_e_bicoclea": {
+   "n": 145,
+   "mediana_errore_pct": 0.9,
+   "mediana_errore_assoluto_pct": 10.0,
+   "entro_10pct": 50,
+   "entro_15pct": 66,
+   "entro_25pct": 83
+  },
+  "netto_A_2024": {
+   "n": 163,
+   "mediana_errore_pct": 0.4,
+   "mediana_errore_assoluto_pct": 8.9,
+   "entro_10pct": 55,
+   "entro_15pct": 68,
+   "entro_25pct": 86
+  },
+  "netto_A_2025": {
+   "n": 208,
+   "mediana_errore_pct": 4.1,
+   "mediana_errore_assoluto_pct": 9.6,
+   "entro_10pct": 52,
+   "entro_15pct": 68,
+   "entro_25pct": 84
+  },
+  "netto_A_2026": {
+   "n": 132,
+   "mediana_errore_pct": 1.8,
+   "mediana_errore_assoluto_pct": 8.8,
+   "entro_10pct": 55,
+   "entro_15pct": 73,
+   "entro_25pct": 86
+  },
+  "regole_automatiche": {
+   "kw": "252 su 463 uguali all'offerta (54%)",
+   "supporti": "249 su 302 uguali all'offerta (82%)",
+   "tronconi": "142 su 155 uguali all'offerta (92%)"
+  },
+  "regole_automatiche_nota": "giro B: regole ricavate dalle offerte 2017-2023, provate sulle 2024-2026"
+ },
+ "distinte": {
+  "stampe": 22,
+  "codici_stampa": 559,
+  "ritrovati": 102,
+  "copertura_pct": 18,
+  "mediana_copertura_pct": 20.0,
+  "principali_stampa": 171,
+  "principali_ritrovati": 71,
+  "principali_pct": 42,
+  "principali_pct_2023_2026": 41,
+  "stampe_2023_2026": 7,
+  "nota": "principali = motore, riduttore, spira, tubo albero, giunzioni, trasmissioni, kit supporto, profilo PE; senso SX/DX della spira non contato"
+ }
+}

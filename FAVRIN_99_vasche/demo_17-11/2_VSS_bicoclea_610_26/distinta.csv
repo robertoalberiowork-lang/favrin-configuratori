@@ -1,0 +1,52 @@
+﻿pos;gruppo;codice;descrizione;um;qta;prezzo;importo;stato;fonte_prezzo
+1;1 Motorizzazione;MMEIE3-3.0KW;ME IE3 3,0 KW (motore elettrico);PZ;2.0;330.78;661.56;da confermare;anagrafica (stampe Onda 2026)
+2;1 Motorizzazione;MR-B123-0020;RID B123SC-I=180.4-PAM112 B5-B3;PZ;2.0;1124.48;2248.96;da confermare;formula regole
+3;1 Motorizzazione;TR-0018-R3;MOT. VS. B123 NO FLANGIA ø114;PZ;2.0;233.17;466.34;dedotto;anagrafica (stampe Onda 2026)
+4;1 Motorizzazione;MR-B123-FC;FLANGIA USCITA FC PER B123;PZ;2.0;114.0;228.0;dedotto;anagrafica (stampe Onda 2026)
+5;1 Motorizzazione;MP-0097;GUARNIZ. MOT. VASCHE 2012;PZ;2.0;6.0;0.0;dedotto;dentro il kit TR-0018-R3
+6;1 Motorizzazione;9000A-R2;FLANGIA ALBERO VASCHE SP. 10.0;PZ;8.0;5.68;45.44;dedotto;anagrafica (stampe Onda 2026)
+7;1 Motorizzazione;M-C-18-250-11;CHIAVETTA 18*250*11.0;PZ;2.0;5.93;0.0;dedotto;dentro il kit TR-0018-R3
+8;1 Motorizzazione;MC-I-0014;"NIPLES 1/4"" - 1/4""";PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+9;2 Coclea principale;TI304-114-040;TUBO INOX 304 D. 114.3*4.0;MT;14.0;30.9;432.6;dedotto;anagrafica (stampe Onda 2026)
+10;2 Coclea principale;C-4040-114-SX-;COCLEA 400*400*114 SX SP.  7 / 4 AISI304;MT;14.0;46.0;644.0;confermato;anagrafica (stampe Onda 2026)
+11;2 Coclea principale;MP-0001-R1;POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30;MT;14.0;4.87;68.18;dedotto;anagrafica (stampe Onda 2026)
+12;2 Coclea principale;GU-0001-R5;GIUNZIONE ALBERO D114 SENZA SUPPORTO;PZ;2.0;145.67;291.34;confermato;anagrafica (stampe Onda 2026)
+13;3 Tunnel e chiusino;VS-0027-R2;KIT CHIUSINO D400 BICOCLEA;PZ;1.0;746.33;746.33;confermato;anagrafica (stampe Onda 2026)
+14;3 Tunnel e chiusino;9001BO;LAM FRONTALE CHIUSINO VS BICOCLEA;PZ;2.0;56.33;0.0;dedotto;dentro il kit VS-0027-R2
+15;3 Tunnel e chiusino;9001BP;LAM FRONTALE CHIUSINO VS BICOCLEA;PZ;1.0;56.33;0.0;dedotto;dentro il kit VS-0027-R2
+16;3 Tunnel e chiusino;9001BQ;PARASPRUZZI CHIUSINO VS BICOCLEA;PZ;2.0;17.19;0.0;dedotto;dentro il kit VS-0027-R2
+17;3 Tunnel e chiusino;9001BR;PORTA CHIUSINO VS BICOCLEA;PZ;1.0;83.42;0.0;dedotto;dentro il kit VS-0027-R2
+18;3 Tunnel e chiusino;9001BS-R1;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+19;3 Tunnel e chiusino;9001BT-R1;STAFFA FISSA CIL IDR CHIUSINO VS BICOCLEA;PZ;2.0;25.42;0.0;dedotto;dentro il kit VS-0027-R2
+20;3 Tunnel e chiusino;9001BU-R1;STAFFA MOBILE CIL IDR CHIUSINO VS BICOCLEA;PZ;2.0;37.82;0.0;dedotto;dentro il kit VS-0027-R2
+21;3 Tunnel e chiusino;9001BV;RINFORZO STRUTTURA CHIUSINO VS BICOCLEA;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+22;3 Tunnel e chiusino;9001BW;PIASTRA BLOCCAGGIO PERNO CHIUSINO VS BIC;PZ;3.0;3.63;0.0;dedotto;dentro il kit VS-0027-R2
+23;3 Tunnel e chiusino;9001CB;RINFORZO NERVATURA PORTA CHIUSINO VS BIC;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+24;3 Tunnel e chiusino;9001CD-R1;RINFORZO STAFFA FISSA CIL IDR CHIUSINO VS B;PZ;2.0;9.25;0.0;dedotto;dentro il kit VS-0027-R2
+25;3 Tunnel e chiusino;MC-I-0005;POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001);PZ;1.0;122.4;122.4;dedotto;anagrafica (stampe Onda 2026)
+26;3 Tunnel e chiusino;9001CE;RINFORZO STAFFA MOBILE CIL IDR CHIUSINO VS;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+27;3 Tunnel e chiusino;VS-0026;CILINDRO IDRAULICO CHIUSINO VASCA UVA D40;PZ;1.0;118.0;118.0;da confermare;anagrafica (stampe Onda 2026)
+28;3 Tunnel e chiusino;TO-PE-0054-R1;PERNO CHIUSINO VS BICOCLEA;PZ;1.0;7.68;0.0;dedotto;dentro il kit VS-0027-R2
+29;3 Tunnel e chiusino;TO-PE-0055-R1;PERNO CHIUSINO VS BICOCLEA;PZ;2.0;10.5;0.0;dedotto;dentro il kit VS-0027-R2
+30;3 Tunnel e chiusino;TO-PE-0056-R1;PERNO CHIUSINO VS BICOCLEA;PZ;1.0;9.13;0.0;dedotto;dentro il kit VS-0027-R2
+31;3 Tunnel e chiusino;TRA-LM-0209-R;CHIUSINO BICOCLEA;PZ;2.0;19.87;0.0;dedotto;dentro il kit VS-0027-R2
+32;3 Tunnel e chiusino;TRA-LM-0210;LAM SUPERIORE CHIUSINO VS BICOCLEA;PZ;1.0;56.2;0.0;dedotto;dentro il kit VS-0027-R2
+33;3 Tunnel e chiusino;TRA-LM-0211;PARASPRUZZI CHIUSINO VS BICOCLEA;PZ;1.0;1.84;0.0;dedotto;dentro il kit VS-0027-R2
+34;3 Tunnel e chiusino;TRA-LM-0212-R;LEVA CHIUSINO VS BICOCLEA;PZ;1.0;7.31;0.0;dedotto;dentro il kit VS-0027-R2
+35;3 Tunnel e chiusino;TRA-PI-0049-R1;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;1.33;0.0;dedotto;dentro il kit VS-0027-R2
+36;3 Tunnel e chiusino;TRA-PI-0050-R1;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;1.4;0.0;dedotto;dentro il kit VS-0027-R2
+37;3 Tunnel e chiusino;TRA-PI-0051-R1;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;8.42;0.0;dedotto;dentro il kit VS-0027-R2
+38;3 Tunnel e chiusino;TRA-PI-0052;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;4.0;3.44;0.0;dedotto;dentro il kit VS-0027-R2
+39;3 Tunnel e chiusino;TRA-PI-0061;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;0.7;0.0;dedotto;dentro il kit VS-0027-R2
+40;3 Tunnel e chiusino;TRA-PI-0062;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;0.73;0.0;dedotto;dentro il kit VS-0027-R2
+41;3 Tunnel e chiusino;TRA-PI-0063;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;4.46;0.0;dedotto;dentro il kit VS-0027-R2
+42;3 Tunnel e chiusino;TRA-PL-0019;GUARNIZIONE CHIUSINO VS BICOCLEA;PZ;1.0;37.81;0.0;dedotto;dentro il kit VS-0027-R2
+43;3 Tunnel e chiusino;VS-0032;CILINDRO IDRAULICO CHIUSINO VASCA UVA BIC;PZ;1.0;100.03;0.0;dedotto;dentro il kit VS-0027-R2
+44;3 Tunnel e chiusino;9001CF;RINFORZO STAFFA FISSA CIL IDR CHIUSINO VS B;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+45;6 Protezione a cancello;VS-0018-R1;KIT CANCELLO MANUALE VS L=6000;PZ;1.0;297.36;297.36;dedotto;anagrafica (stampe Onda 2026)
+46;8 Viteria;V-00049;RONDELLA PIANA M12 INOX;PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+47;8 Viteria;V-00007;DADO MEDIO M14 INOX;PZ;8.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+48;8 Viteria;V-00050;RONDELLA PIANA M14 INOX;PZ;8.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+49;8 Viteria;V-00323;SEGER PER ESTERNI D.20 INOX;PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+50;8 Viteria;V-00078;VITE A2-70 TE M8*15 UNI 5739 (GF);PZ;3.0;0.05;0.0;dedotto;dentro il kit VS-0027-R2
+51;9 Servizi;SERVIZIO;Servizi: laser c/l, viteria e varie;servizio;1.0;860.0;860.0;dedotto;formula regole

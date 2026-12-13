@@ -1,0 +1,39 @@
+A. DISTINTA (stampe Onda, viteria esclusa dal conteggio dei codici)
+  ricavo <=2024: 140 stampe | codici ritrovati 84% | codici in piu' 16% | valore coperto 68% | errore sul totale commerciali: mediano -1.5%, assoluto mediano 13.2%, entro 15% 57% | righe da trovare 2
+  prova 2025-2026: 39 stampe | codici ritrovati 82% | codici in piu' 40% | valore coperto 57% | errore sul totale commerciali: mediano -3.4%, assoluto mediano 13.3%, entro 15% 59% | righe da trovare 0
+
+B. COSTO contro consuntivi dello storico vasche (2022-2026, 90 vasche con costo; 42 con parametri dal testo d'offerta)
+  taratura ore officina su 58 vasche 2022-2024: mediana 0.073 ore/kg; retta 0.090 ore/kg + -18 ore
+  bicoclea (7 vasche 2022-2024, speciali e dubbie escluse: 6973 7025 7026 7179 7472 7517 7570): carpenteria x 1.77, ore officina x 1.36 rispetto al calcolo della monococlea
+     dubbie (testo d'offerta e storico non d'accordo sulle coclee): 7574 Dalitecno (coclee: testo 1, storico 2)
+  (escluse dal confronto 8 vasche speciali: rulli dosatori, quattro coclee indipendenti; 1 dubbie)
+  taratura 2022-2024: 65 vasche | costo: mediano -2.0%, assoluto mediano 11.1%, entro 15% 60% | materiali+servizi mediano -7.8% | ore mediano +0.0%
+     monococlea: 58 vasche, assoluto mediano 11.9%, mediano -2.9%
+     bicoclea: 7 vasche, assoluto mediano 7.4%, mediano -1.9%
+  prova 2025-2026: 16 vasche | costo: mediano +3.2%, assoluto mediano 7.3%, entro 15% 81% | materiali+servizi mediano -3.0% | ore mediano -4.4%
+     monococlea: 15 vasche, assoluto mediano 8.1%, mediano +2.5%
+     bicoclea: 1 vasche, assoluto mediano 6.5%, mediano +6.5%
+  venduto / costo a consuntivo, mediana 1.41 su 90 vasche (il configuratore usa 1,41 dei fogli a mano)
+     monococlea: venduto / costo vero 1.43, venduto / costo del configuratore 1.50 (73 vasche)
+     bicoclea: venduto / costo vero 1.38, venduto / costo del configuratore 1.41 (8 vasche)
+
+C. PREZZO contro offerte VSS 2025-2026 della misura 89 (120 righe; scartate: {})
+  tutte: 120 | da costo x1,41: ass. mediano 11.1% (mediano +6.5%, entro 10% 45%) | offerte simili: ass. mediano 10.2% (mediano +1.7%, entro 10% 48%, 120 con ancore) | stimatore 89: ass. mediano 7.8% (entro 10% 60%)
+  una vasca, senza voci fuori regole: 115 | da costo x1,41: ass. mediano 10.7% (mediano +4.7%, entro 10% 47%) | offerte simili: ass. mediano 10.1% (mediano +1.6%, entro 10% 50%, 115 con ancore) | stimatore 89: ass. mediano 7.8% (entro 10% 59%)
+    canale cliente finale: 1 | da costo x1,41: ass. mediano 14.5% (mediano -14.5%, entro 10% 0%) | offerte simili: ass. mediano 7.6% (mediano -7.6%, entro 10% 100%, 1 con ancore) | stimatore 89: ass. mediano 1.3% (entro 10% 100%)
+    canale intermediario: 100 | da costo x1,41: ass. mediano 10.2% (mediano +4.6%, entro 10% 49%) | offerte simili: ass. mediano 9.3% (mediano +1.4%, entro 10% 52%, 100 con ancore) | stimatore 89: ass. mediano 8.1% (entro 10% 57%)
+    canale non noto: 14 | da costo x1,41: ass. mediano 15.2% (mediano +10.2%, entro 10% 36%) | offerte simili: ass. mediano 12.9% (mediano +12.2%, entro 10% 29%, 14 con ancore) | stimatore 89: ass. mediano 4.8% (entro 10% 71%)
+    monococlea: 96 | da costo x1,41: ass. mediano 11.2% (mediano +2.7%, entro 10% 43%) | offerte simili: ass. mediano 11.0% (mediano +1.9%, entro 10% 44%, 96 con ancore) | stimatore 89: ass. mediano 8.4% (entro 10% 56%)
+    bicoclea: 19 | da costo x1,41: ass. mediano 8.1% (mediano +8.1%, entro 10% 68%) | offerte simili: ass. mediano 3.4% (mediano +0.8%, entro 10% 79%, 19 con ancore) | stimatore 89: ass. mediano 5.7% (entro 10% 74%)
+
+D. PREZZO OFFERTO / COSTO DEL CONFIGURATORE (prezzi dell'anno, costi a regole di oggi)
+  2018: monococlea 1.04 (70) | bicoclea 1.16 (15)
+  2019: monococlea 1.12 (51) | bicoclea 1.12 (17)
+  2020: monococlea 1.11 (77) | bicoclea 1.02 (13)
+  2021: monococlea 1.27 (84) | bicoclea 1.32 (17)
+  2022: monococlea 1.44 (80) | bicoclea 1.31 (28)
+  2023: monococlea 1.42 (92) | bicoclea 1.29 (34)
+  2024: monococlea 1.47 (81) | bicoclea 1.40 (24)
+  2025: monococlea 1.32 (94) | bicoclea 1.30 (15)
+  2026: monococlea 1.40 (75) | bicoclea 1.31 (24)
+  2022-2026: monococlea 1.41 (422), bicoclea 1.31 (125)

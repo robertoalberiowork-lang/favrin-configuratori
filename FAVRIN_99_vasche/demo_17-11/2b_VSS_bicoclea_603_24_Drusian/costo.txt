@@ -1,0 +1,27 @@
+Vasca a due coclee VSS L=8000  VSS-8000-2850-2250/1400-BIC
+Parametri: {"serie": "VSS", "sezione": "libera", "L": 8000, "W": 2850, "H_opp": 2250, "H_sc": 1400, "n_coclee": 2, "n_motori": 2, "kw": 4.0, "regolazione": "fissa", "antiponte": false, "chiusino": "idraulico_centralina", "sponda_idr": true, "protezione": "nessuna", "griglia": false, "quadro": false, "antionda": true, "sp": 2.5}
+Griglia: fuori griglia (None)
+
+COSTO
+  commerciali (distinta Onda): 9.417 euro, 82 righe, 82 con prezzo, stati {'confermato': 38, 'da confermare': 2, 'dedotto': 42}
+  carpenteria: 3.696 kg x 3.0 euro/kg = 11.089 euro (fiancate 915, testate 256, telai 797, tunnel 53, bicoclea 1.608)
+  lavoro: 225.3 ore (officina 207.3, disegno 18.0) = 9.504 euro
+  TOTALE COSTO: 30.010 euro
+  costo senza le ore di disegno (confrontabile col consuntivo, come la prova a ritroso): 29.110 euro
+
+PREZZO
+  proposto dalla pagina: 41.680 euro (offerte simili: prezzo vecchio x costo nuovo / costo vecchio (mediana di 25))
+  da costo x ricarico: 44.830 euro
+  offerte simili, modo pagina: 41.680 euro
+  offerte simili, modo cieco (solo offerte precedenti): 40.800 euro
+  ATTENZIONE: nel modo pagina tra le offerte simili c'e' l'offerta vera 603_24
+  voci di listino 2026: Centralina 380 V ed elettrovalvole per azionamento sponda id 5.800; Sponda idraulica azionata da N°02 Cilindri h. 1000 mm rivest 6.400; Bandella antionda sv. 625 sporgenza 300 mm. dentro la vasca  2.520
+
+AVVISI
+  - Sezione fuori griglia: disegno nuovo (18 ore). A costo il disegno in piu' vale 990 euro a prezzo; il sovrapprezzo lo decide Alessandro.
+
+FILE: VSS-8000-2850-2250_1400-BIC_603_24_demo.dxf, VSS-8000-2850-2250_1400-BIC_603_24_demo.png
+
+CONFRONTO CON LA STAMPA ONDA 603-24\VSS80.pdf
+  codici: stampa 86, configuratore 82, in comune 70; solo in stampa 16, solo nel configuratore 12
+  totale stampa 12.219 euro, commerciali del configuratore 9.417 euro

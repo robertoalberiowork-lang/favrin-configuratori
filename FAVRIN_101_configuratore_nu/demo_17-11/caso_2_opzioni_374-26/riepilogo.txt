@@ -1,0 +1,40 @@
+CONFIGURATORE NU, caso caso_2_opzioni_374-26
+Parametri dall'offerta: _server_favrin\W_Offerte\Offerte_2026\374-26\374-26.doc
+
+Parametri: {"W": 500, "I": 5000, "KW": "auto", "QUADRO": "onoff", "TRAM": "maggiorata", "SCIVOLO": "nessuno", "CAV": "idraulico", "SGANCIO": false, "VARIATORE": true, "FONDO": false, "PROBOSCIDE": true, "TENSIONE": false, "RULL": false, "PRODOTTO": "uva intera", "OFFERTA": "374-26", "CLIENTE": "Tecno.pi"}
+
+LISTINO 2026 (foglio NU)
+  Nastro NU 500x5000                                             7.500,00   listino 2026, foglio NU
+  Tramoggia maggiorata                                           1.170,00   listino 2026, foglio NU
+  Cavalletto munito di N°04 Ruote girevoli con freno e regolab   1.800,00   listino 2026, foglio NU
+  Quadro elettrico ON - OFF con fungo di emergenza e documenta     400,00   listino 2026, foglio NU
+  Proboscide di scarico contenitiva in PVC                         175,00   listino 2026, foglio NU
+  Variatore meccanico di velocità                                  650,00   listino 2026, foglio NU
+  Totale listino                                                11.695,00
+  Netto col 15% scritto in fondo al foglio                       9.940,75
+
+PREZZO PER CANALE (rapporto mediano offerta/listino delle offerte passate)
+  intermediario        x 0.717 =   8.390,00   239 rivenditori, agenti, integratori (canale del volume 46)
+  cliente finale       x 0.832 =   9.730,00   18 pochi casi: da leggere con cautela
+  non indicato         x 0.749 =   8.760,00   52 offerte senza canale nel volume 46
+
+COSTO
+  acquisti (anagrafica Onda): 3.268,59
+  ore stimate: 13.9 x 42.0 = 583,80
+  totale: 3.852,39
+
+TECNICO
+  potenza: 1.5 kW
+  altezza di scarico: 2040 - 3354 mm
+  tavola NU-MAC: NU-MAC-0044
+  vista SolidWorks usata: {'codice': 'NU-MAC-0044', 'revisione': 6, 'W': 500, 'I': 5000, 'esatta': True}
+  moduli fondo: {'3000': 0, '2000': 2, '1500': 0}
+  cilindro: CILINDRO IDRAULICO NU L=6000 (ALES 60 STELO 40 CORSA 690)
+  pompa: POMPA MAN.IDR.PAM-T25 - S.E. 25CC LT.3
+
+COPERTURA DISTINTA: {'righe': 86, 'con_codice': 80, 'con_prezzo': 76, 'da_trovare': 4, 'per_stato': {'confermato': 71, 'da trovare': 4, 'dedotto': 8, 'stima': 2, 'da confermare': 1}}
+
+AVVISI DEL PROGRAMMA
+  - interasse 5000: kit centrale, telaio, kit quadro e tubo passacavi hanno il codice solo per il 4500 (domanda D03)
+  - potenza 1,5 kW dalle schede tecniche 2024 (uguale alle tavole NU-MAC)
+  - tavola SolidWorks della taglia: NU-MAC-0044 (letta)

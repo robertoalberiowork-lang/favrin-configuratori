@@ -1,0 +1,107 @@
+[
+ {
+  "codice": "NU-MAC-0030",
+  "revisione": 4,
+  "W": 300,
+  "I": 3000,
+  "scala": "1:30",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2024\\327-24\\NU-MAC-0030-R4.dwg",
+  "segmenti": 119404,
+  "estensione": [
+   20.39722248903783,
+   10.214780156639463,
+   410.0788435653533,
+   367.4136979915915
+  ]
+ },
+ {
+  "codice": "NU-MAC-0031",
+  "revisione": 5,
+  "W": 300,
+  "I": 3500,
+  "scala": "1:30",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2025\\157-25\\NU-MAC-0031-R5.DWG",
+  "segmenti": 120499,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   359.2649969209529
+  ]
+ },
+ {
+  "codice": "NU-MAC-0033",
+  "revisione": 5,
+  "W": 300,
+  "I": 4500,
+  "scala": "1:35",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2023\\521_23\\NU-MAC-0033-R5.DWG",
+  "segmenti": 95988,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   328.1369143341665
+  ]
+ },
+ {
+  "codice": "NU-MAC-0040",
+  "revisione": 5,
+  "W": 500,
+  "I": 3000,
+  "scala": "1:25",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2024\\160-24\\NU-MAC-0040-R5.dwg",
+  "segmenti": 117362,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   287.2147801566395
+  ]
+ },
+ {
+  "codice": "NU-MAC-0041",
+  "revisione": 7,
+  "W": 500,
+  "I": 3500,
+  "scala": "1:30",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2025\\293-25\\r1\\NU-MAC-0041-R7.DWG",
+  "segmenti": 130423,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   362.9409150882088
+  ]
+ },
+ {
+  "codice": "NU-MAC-0044",
+  "revisione": 6,
+  "W": 500,
+  "I": 5000,
+  "scala": "1:35",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2024\\451-24\\NU-MAC-0044-R6.DWG",
+  "segmenti": 94099,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   311.5649506055934
+  ]
+ },
+ {
+  "codice": "NU-MAC-0048",
+  "revisione": 7,
+  "W": 500,
+  "I": 7000,
+  "scala": "1:50",
+  "file": "_server_favrin\\W_Offerte\\Offerte_2024\\354-24\\NU-MAC-0048-R7.DWG",
+  "segmenti": 124948,
+  "estensione": [
+   25.078843565353246,
+   10.214780156639463,
+   410.0788435653533,
+   319.6890713492099
+  ]
+ }
+]

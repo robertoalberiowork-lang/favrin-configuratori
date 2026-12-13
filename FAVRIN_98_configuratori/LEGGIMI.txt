@@ -1,0 +1,47 @@
+FAVRIN_98 - Configuratori NU e coclee (COC)
+15 novembre 2026
+STATO: costruzione partita il 15/11 col si' di Roberto, a fasi. Coclee (COC) in questa chat, NU nella chat FAVRIN_101.
+Stato delle fasi: parte 3 del volume FAVRIN_98. Coclee: fase 1 chiusa il 15/11, la fase 2 il 17/11 con la VPN.
+I dati della stima: py -3 -I _sorgente\05_stima.py (scrive stima\stima_dati.json e stima\stima_per_anno.csv).
+
+COME SI USA
+1. Doppio clic su CONFIGURA.bat. Si apre il browser su http://127.0.0.1:8798 (solo su questo PC).
+2. Si sceglie la famiglia (NU, COC, e VS se c'e' la cartella FAVRIN_99_vasche), si compilano i campi, si preme "Configura".
+3. Escono: disegno (PNG a video e DXF da aprire in AutoCAD LT), distinta con codici Onda e prezzi d'anagrafica,
+   prezzo di listino 2026, costo d'acquisto e ore, testo d'offerta da copiare nel Word.
+4. I file vanno in uscite\. Ogni configurazione scrive una riga in uscite\registro_demo.csv:
+   secondi = tempo del calcolo, secondi_compilazione = tempo della persona dal primo campo toccato al clic.
+Per chiudere: chiudere la finestra nera.
+
+REGOLE (le cambia l'ufficio tecnico, senza toccare il codice)
+favrin_config\regole\regole_NU.xlsx    fogli Distinta, Potenze, Motori, Schede, Testo, Ore, Canali
+favrin_config\regole\regole_COC.xlsx   fogli Canale, Potenze, Supporti, Motori, Distinta, Listino, Testo, Ore, Canali
+   Potenze: per tipo, canala, diametro e prodotto (offerte 2017-2026). Supporti: primo dopo ... mm, poi uno ogni ... mm.
+Nel foglio Distinta ogni riga ha: gruppo, codice, descrizione, quantita' (formula), condizione, fonte, stato.
+Stati: confermato (da una stampa Onda), dedotto, da confermare, da trovare, stima.
+Le domande aperte per i disegnatori sono in FAVRIN_98_Domande_disegnatori.xlsx.
+Il listino e' letto da LISTINI\Listino_2026\Listino Enologia 2026.xlsx; l'anagrafica da favrin_config\dati\anagrafica.csv.
+
+PACCHETTO (modulo del futuro sistema unico)
+favrin_config\          base.py, regole.py, anagrafica.py, listino.py, foglio.py (DXF e PNG), registro.py,
+                        comuni.py (CSV e fogli di distinta, prezzo d'anagrafica: usati da COC, che non dipende da nu.py)
+favrin_config\nu.py     famiglia NU      parametri() e configura(param, uscite=None)
+favrin_config\coc.py    famiglia COC     stessa interfaccia
+favrin_config\famiglie.txt   famiglie esterne (oggi VS della chat 99)
+Da Python:  from favrin_config import carica;  r = carica("NU").configura({"W": 500, "I": 4500})
+uscite=False non scrive file (per le prove).
+
+PROVE A RITROSO
+py -3 -I prove\prova_nu.py     offerte NU 2024-2026 e stampe Onda dei nastri
+py -3 -I prove\prova_coc.py    offerte coclee 2024-2026 e stampe Onda delle coclee
+py -3 -I prove\test_coc.py     16 test automatici del modulo COC (da lanciare dopo ogni modifica alle regole o al codice)
+Risultati in prove\risultati\ (CSV per voce e riepilogo JSON).
+
+RIGENERARE LE REGOLE DAI DATI (sovrascrive le modifiche fatte a mano: usare --forza solo se serve)
+py -3 -I _sorgente\01_prepara_dati.py
+py -3 -I _sorgente\02_regole_nu.py --forza
+py -3 -I _sorgente\06_potenze_supporti.py      regole di potenza, supporti e tronconi dalle offerte; prova sugli anni non usati
+py -3 -I _sorgente\03_regole_coc.py --forza    (legge _sorgente\potenze_supporti.json scritto dal 06)
+py -3 -I _sorgente\04_domande.py
+
+Richiede Python 3 con openpyxl, ezdxf, numpy, Pillow, matplotlib (gia' sul PC). Niente da installare.

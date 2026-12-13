@@ -1,0 +1,263 @@
+{
+ "per_anno": [
+  {
+   "famiglia": "NU",
+   "anno": "2020",
+   "offerte": 114,
+   "ordinate": 14,
+   "macchine": 168,
+   "con_revisione": 30,
+   "rev_3_o_piu": 3,
+   "disegni": 3,
+   "offerte_con_disegno": 3,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2021",
+   "offerte": 152,
+   "ordinate": 42,
+   "macchine": 209,
+   "con_revisione": 45,
+   "rev_3_o_piu": 3,
+   "disegni": 19,
+   "offerte_con_disegno": 16,
+   "conti_onda": 0
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2022",
+   "offerte": 132,
+   "ordinate": 32,
+   "macchine": 237,
+   "con_revisione": 28,
+   "rev_3_o_piu": 4,
+   "disegni": 15,
+   "offerte_con_disegno": 10,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2023",
+   "offerte": 151,
+   "ordinate": 42,
+   "macchine": 241,
+   "con_revisione": 36,
+   "rev_3_o_piu": 6,
+   "disegni": 8,
+   "offerte_con_disegno": 8,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2024",
+   "offerte": 136,
+   "ordinate": 29,
+   "macchine": 180,
+   "con_revisione": 26,
+   "rev_3_o_piu": 3,
+   "disegni": 16,
+   "offerte_con_disegno": 13,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2025",
+   "offerte": 129,
+   "ordinate": 25,
+   "macchine": 222,
+   "con_revisione": 29,
+   "rev_3_o_piu": 3,
+   "disegni": 18,
+   "offerte_con_disegno": 15,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "NU",
+   "anno": "2026",
+   "offerte": 120,
+   "ordinate": 30,
+   "macchine": 158,
+   "con_revisione": 30,
+   "rev_3_o_piu": 4,
+   "disegni": 5,
+   "offerte_con_disegno": 4,
+   "conti_onda": 4
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2020",
+   "offerte": 120,
+   "ordinate": 15,
+   "macchine": 278,
+   "con_revisione": 33,
+   "rev_3_o_piu": 8,
+   "disegni": 1,
+   "offerte_con_disegno": 1,
+   "conti_onda": 2
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2021",
+   "offerte": 150,
+   "ordinate": 33,
+   "macchine": 274,
+   "con_revisione": 30,
+   "rev_3_o_piu": 2,
+   "disegni": 68,
+   "offerte_con_disegno": 55,
+   "conti_onda": 15
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2022",
+   "offerte": 150,
+   "ordinate": 35,
+   "macchine": 289,
+   "con_revisione": 47,
+   "rev_3_o_piu": 6,
+   "disegni": 86,
+   "offerte_con_disegno": 67,
+   "conti_onda": 13
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2023",
+   "offerte": 114,
+   "ordinate": 19,
+   "macchine": 234,
+   "con_revisione": 28,
+   "rev_3_o_piu": 4,
+   "disegni": 76,
+   "offerte_con_disegno": 67,
+   "conti_onda": 8
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2024",
+   "offerte": 105,
+   "ordinate": 18,
+   "macchine": 358,
+   "con_revisione": 25,
+   "rev_3_o_piu": 2,
+   "disegni": 62,
+   "offerte_con_disegno": 55,
+   "conti_onda": 5
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2025",
+   "offerte": 131,
+   "ordinate": 24,
+   "macchine": 361,
+   "con_revisione": 27,
+   "rev_3_o_piu": 2,
+   "disegni": 71,
+   "offerte_con_disegno": 57,
+   "conti_onda": 9
+  },
+  {
+   "famiglia": "COC",
+   "anno": "2026",
+   "offerte": 108,
+   "ordinate": 14,
+   "macchine": 185,
+   "con_revisione": 23,
+   "rev_3_o_piu": 1,
+   "disegni": 44,
+   "offerte_con_disegno": 34,
+   "conti_onda": 4
+  }
+ ],
+ "ore_sessione_disegno": {
+  "NU": {
+   "sessione": {
+    "n": 23,
+    "mediana": 0.37,
+    "quartile_alto": 1.37,
+    "media": 1.62
+   },
+   "aggiunte": {
+    "n": 21,
+    "mediana": 0.27,
+    "quartile_alto": 1.03,
+    "media": 0.8
+   }
+  },
+  "COC": {
+   "sessione": {
+    "n": 260,
+    "mediana": 2.7,
+    "quartile_alto": 7.19,
+    "media": 4.6
+   },
+   "aggiunte": {
+    "n": 210,
+    "mediana": 1.69,
+    "quartile_alto": 3.75,
+    "media": 2.44
+   }
+  }
+ },
+ "ore_sessione_tutti_i_disegni": {
+  "sessione": {
+   "n": 514,
+   "mediana": 1.58,
+   "quartile_alto": 4.81,
+   "media": 3.68
+  },
+  "aggiunte": {
+   "n": 439,
+   "mediana": 1.07,
+   "quartile_alto": 3.26,
+   "media": 1.96
+  }
+ },
+ "revisioni_disegni_90": {
+  "NU": {
+   "offerte": 62,
+   "con_revisione": 24,
+   "rev_3_o_piu": 7
+  },
+  "COC": {
+   "offerte": 323,
+   "con_revisione": 48,
+   "rev_3_o_piu": 8
+  }
+ },
+ "riuso_disegni_90": {
+  "NU": {
+   "non classificato": 11,
+   "nuovo": 44,
+   "variante": 30,
+   "copia": 7
+  },
+  "COC": {
+   "non classificato": 7,
+   "nuovo": 107,
+   "foglio di modello": 253,
+   "variante": 38,
+   "copia": 4
+  }
+ },
+ "conti_onda": {
+  "NU": {
+   "2020": 2,
+   "2022": 2,
+   "2023": 2,
+   "2024": 2,
+   "2025": 2,
+   "2026": 4,
+   "?": 1
+  },
+  "COC": {
+   "2020": 2,
+   "2021": 15,
+   "2022": 13,
+   "2023": 8,
+   "2024": 5,
+   "2025": 9,
+   "2026": 4
+  }
+ }
+}

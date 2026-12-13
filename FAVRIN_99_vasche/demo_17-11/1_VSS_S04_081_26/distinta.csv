@@ -1,0 +1,97 @@
+﻿pos;gruppo;codice;descrizione;um;qta;prezzo;importo;stato;fonte_prezzo
+1;1 Motorizzazione;MMEIE3-5.5KW;ME IE3 5,5 KW (motore elettrico);PZ;1.0;518.09;518.09;confermato;anagrafica (stampe Onda 2026)
+2;1 Motorizzazione;MR-B123-0055;RID B123UC-I=89.87-PAM132 B5-B3;PZ;1.0;980.44;980.44;da confermare;formula regole
+3;1 Motorizzazione;TR-0018-R3;MOT. VS. B123 NO FLANGIA ø114;PZ;1.0;233.17;233.17;dedotto;anagrafica (stampe Onda 2026)
+4;1 Motorizzazione;MR-B123-FC;FLANGIA USCITA FC PER B123;PZ;1.0;114.0;114.0;dedotto;anagrafica (stampe Onda 2026)
+5;1 Motorizzazione;9000B;RASAMENTO RALLE MOTORIZZAZIONE VASCHE;PZ;1.0;1.0;1.0;dedotto;anagrafica (stampe Onda 2026)
+6;1 Motorizzazione;9000C;RONDELLA DI BLOCCAGGIO MOTORE;PZ;1.0;1.81;1.81;dedotto;anagrafica (stampe Onda 2026)
+7;1 Motorizzazione;MP-0097;GUARNIZ. MOT. VASCHE 2012;PZ;1.0;6.0;0.0;dedotto;dentro il kit TR-0018-R3
+8;1 Motorizzazione;MC-AT-0001;ANELLO TENUTA VITON 65/90/10;PZ;2.0;5.3;10.6;dedotto;anagrafica (stampe Onda 2026)
+9;1 Motorizzazione;9000A-R2;FLANGIA ALBERO VASCHE SP. 10.0;PZ;4.0;5.68;22.72;dedotto;anagrafica (stampe Onda 2026)
+10;1 Motorizzazione;MC-B-0003;RALLA IGUS XTM 6290-020;PZ;2.0;7.04;14.08;dedotto;anagrafica (stampe Onda 2026)
+11;1 Motorizzazione;M-C-18-250-11;CHIAVETTA 18*250*11.0;PZ;1.0;5.93;0.0;dedotto;dentro il kit TR-0018-R3
+12;1 Motorizzazione;TO-FL-0004;FLANGIA VASCHE ø300 SP20.0 B103-123;PZ;1.0;47.5;47.5;dedotto;anagrafica (stampe Onda 2026)
+13;1 Motorizzazione;MC-I-0014;"NIPLES 1/4"" - 1/4""";PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+14;2 Coclea principale;TI304-114-040;TUBO INOX 304 D. 114.3*4.0;MT;8.0;30.9;247.2;dedotto;anagrafica (stampe Onda 2026)
+15;2 Coclea principale;C-4040-114-SX-;COCLEA 400*400*114 SX SP.  7 / 4 AISI304;MT;8.0;46.0;368.0;confermato;anagrafica (stampe Onda 2026)
+16;2 Coclea principale;MP-0001-R1;POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30;MT;8.0;4.87;38.96;dedotto;anagrafica (stampe Onda 2026)
+17;2 Coclea principale;GU-0001-R5;GIUNZIONE ALBERO D114 SENZA SUPPORTO;PZ;1.0;145.67;145.67;confermato;anagrafica (stampe Onda 2026)
+18;3 Tunnel e chiusino;VS-0007-R3;KIT. CHIUSINO D400 MANUALE VS;PZ;1.0;598.0;598.0;confermato;anagrafica (stampe Onda 2026)
+19;3 Tunnel e chiusino;9001AN;LAMIERA PARASPRUZZI VS.;PZ;1.0;15.62;0.0;dedotto;dentro il kit VS-0007-R3
+20;3 Tunnel e chiusino;9001AO-R2;STAFFA CILINDRO CHIUSINO VS.;PZ;2.0;10.27;0.0;dedotto;dentro il kit VS-0007-R3
+21;3 Tunnel e chiusino;9001AP-R3;STAFFA CILINDRO CHIUSINO VS.;PZ;2.0;15.71;0.0;dedotto;dentro il kit VS-0007-R3
+22;3 Tunnel e chiusino;9001AQ;SEMIFLANGIA GUARN CHIUSINO T500;PZ;2.0;8.35;0.0;dedotto;dentro il kit VS-0007-R3
+23;3 Tunnel e chiusino;9001I;STAFFA SUPPORTO POMPA VS.;PZ;1.0;10.6;0.0;dedotto;dentro il kit VS-0007-R3
+24;3 Tunnel e chiusino;K-CA5580;CHIUSINO VASCA - COPERCHIO T/500;PZ;1.0;85.0;0.0;da confermare;dentro il kit VS-0007-R3
+25;3 Tunnel e chiusino;K-GZ-18P;CHIUSINO VASCA - GUARNIZIONE T/500;PZ;1.0;15.4;0.0;dedotto;dentro il kit VS-0007-R3
+26;3 Tunnel e chiusino;K-TLA5M61;CHIUSINO VASCA - FONDO MOD. IDRAULICO T/50;PZ;1.0;34.0;0.0;dedotto;dentro il kit VS-0007-R3
+27;3 Tunnel e chiusino;TO-PE-0001-R1;PERNO ø20  L.140 AISI304 PORTA IDR.;PZ;1.0;4.89;0.0;dedotto;dentro il kit VS-0007-R3
+28;3 Tunnel e chiusino;TO-PE-0002-R1;PERNO ø20  L.155 PORTA IDR.;PZ;1.0;5.47;0.0;dedotto;dentro il kit VS-0007-R3
+29;3 Tunnel e chiusino;MC-I-0005;POMPA MANU 25cc  2 lt SERB  +  LEVA (ME069001);PZ;1.0;122.4;0.0;dedotto;dentro il kit VS-0007-R3
+30;3 Tunnel e chiusino;TRA-LM-0011;TUNNEL VS D400;PZ;1.0;25.16;0.0;dedotto;dentro il kit VS-0007-R3
+31;3 Tunnel e chiusino;TRA-LM-0013;BANDELLA PARASPRUZZI VASCHE D400;PZ;2.0;4.73;0.0;dedotto;dentro il kit VS-0007-R3
+32;3 Tunnel e chiusino;TRA-LM-0012;LAM SUP TUNNEL VS D400;PZ;1.0;26.64;0.0;dedotto;dentro il kit VS-0007-R3
+33;3 Tunnel e chiusino;VS-0026;CILINDRO IDRAULICO CHIUSINO VASCA UVA D40;PZ;1.0;118.0;0.0;da confermare;dentro il kit VS-0007-R3
+34;3 Tunnel e chiusino;MC-I-0063;TUBO 1/4 R2;MT;3.4;0.0;0.0;dedotto;dentro il kit VS-0007-R3
+35;3 Tunnel e chiusino;9001BN;STAFFA CHIUSINO VS;PZ;2.0;1.97;0.0;dedotto;dentro il kit VS-0007-R3
+36;4 Coclea antiponte;VS-0023-R3;KIT ROMPIPONTE MAGGIORATO B103;PZ;1.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+37;4 Coclea antiponte;9000AP-R1;FLANGIA SP.10 Di=65,2 De=87;PZ;2.0;3.92;7.84;confermato;anagrafica (stampe Onda 2026)
+38;4 Coclea antiponte;M-C-14-200-09;CHIAVETTA 14*200*9.0;PZ;1.0;2.64;2.64;dedotto;anagrafica (stampe Onda 2026)
+39;4 Coclea antiponte;9001BE;RINFORZO ROMPIPONTE MAGGIORATO;PZ;1.0;15.4;15.4;confermato;anagrafica (stampe Onda 2026)
+40;4 Coclea antiponte;9001AL;PIASTRA SUPPORTO FOLLE R.PONTE;PZ;1.0;7.7;7.7;confermato;anagrafica (stampe Onda 2026)
+41;4 Coclea antiponte;MMEIE3-2.2KW;ME IE3 2,2 KW (motore elettrico);PZ;1.0;205.39;205.39;confermato;anagrafica (stampe Onda 2026)
+42;4 Coclea antiponte;MR-B103-0010;RID B103SC-I=105.44-PAM112 B5-B3;PZ;1.0;615.7;615.7;dedotto;anagrafica (stampe Onda 2026)
+43;4 Coclea antiponte;TO-AL-0024-R2;ALBERO VS. ø50 L=460;PZ;1.0;82.27;82.27;dedotto;anagrafica (stampe Onda 2026)
+44;4 Coclea antiponte;TO-AL-0030;ALBERO SUPPORTO TERMINALE R.PONTE ø60 L=;PZ;1.0;17.18;17.18;confermato;anagrafica (stampe Onda 2026)
+45;4 Coclea antiponte;TO-BU-0011;BUSSOLA SUPPORTO ROMPI PONTE;PZ;1.0;8.69;8.69;confermato;anagrafica (stampe Onda 2026)
+46;4 Coclea antiponte;TO-BU-0012;BUSSOLA SUPPORTO ROMPIPONTE;PZ;2.0;0.28;0.56;confermato;anagrafica (stampe Onda 2026)
+47;4 Coclea antiponte;TRA-LM-0106;RINFORZO SUPPORTO ROMPI PONTE;PZ;2.0;0.44;0.88;confermato;anagrafica (stampe Onda 2026)
+48;4 Coclea antiponte;TRA-TO-0001;SPINA BLOCCAGGIO BUSSOLA ROMPI PONTE;PZ;1.0;0.14;0.14;confermato;anagrafica (stampe Onda 2026)
+49;4 Coclea antiponte;TRA-TU-0088-R;TUBO SOSTEGNO SUPPORTO ROMPI PONTE;PZ;2.0;0.81;1.62;confermato;anagrafica (stampe Onda 2026)
+50;4 Coclea antiponte;VS-0029;KIT CARPENTERIA SUPPORTO ROMPIPONTE;PZ;2.0;3.98;7.96;confermato;anagrafica (stampe Onda 2026)
+51;4 Coclea antiponte;VS-0030;KIT CARPENTERIA SUPPORTO ROMPIPONTE + TU;PZ;2.0;4.62;9.24;confermato;anagrafica (stampe Onda 2026)
+52;4 Coclea antiponte;TI304-089-040;TUBO INOX 304 D. 88.9*4.0;MT;7.0;24.4;170.8;confermato;anagrafica (stampe Onda 2026)
+53;4 Coclea antiponte;C-3030-090-SX-;COCLEA 300*300*90 SX SP. 5 / 3 AISI304;MT;7.0;87.5;612.5;confermato;anagrafica (stampe Onda 2026)
+54;6 Protezione a cancello;VS-0020-R1;KIT CANCELLO MANUALE VS L=7000;PZ;1.0;318.34;318.34;confermato;anagrafica (stampe Onda 2026)
+55;6 Protezione a cancello;9001AD;SUPPORTO CARRUCOLA LUNGO CANC VS;PZ;3.0;2.2;0.0;dedotto;dentro il kit VS-0020-R1
+56;6 Protezione a cancello;9001AE;FIANCO CANCELLO;PZ;2.0;6.46;0.0;dedotto;dentro il kit VS-0020-R1
+57;6 Protezione a cancello;9001AF;SUPPORTO ARGANELLO CANC VS;PZ;1.0;2.86;0.0;dedotto;dentro il kit VS-0020-R1
+58;6 Protezione a cancello;9001AH;STAFFA MICRO CANC VS;PZ;1.0;2.17;0.0;dedotto;dentro il kit VS-0020-R1
+59;6 Protezione a cancello;9001AI;SUPPORTO CARRUCOLA CORTO CANC VS;PZ;3.0;1.79;0.0;dedotto;dentro il kit VS-0020-R1
+60;6 Protezione a cancello;9001R;STAFFA MIRCO FISSO CANCELLO MANUALE;PZ;1.0;1.96;0.0;dedotto;dentro il kit VS-0020-R1
+61;6 Protezione a cancello;9001T;SQUADRETTA STAFFA ARGANELLO;PZ;1.0;0.6;0.0;dedotto;dentro il kit VS-0020-R1
+62;6 Protezione a cancello;MC-0077;ARGANELLO GOLIATH 4AF4 CE;PZ;1.0;46.37;0.0;dedotto;dentro il kit VS-0020-R1
+63;6 Protezione a cancello;MP-0041;RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21;PZ;5.0;1.56;0.0;dedotto;dentro il kit VS-0020-R1
+64;6 Protezione a cancello;MP-0042;RUOTA PVC CANC VASCA ø59X33;PZ;4.0;2.0;0.0;dedotto;dentro il kit VS-0020-R1
+65;6 Protezione a cancello;TO-PE-0015;PERNO RUOTA CANC. MAN. VS.;PZ;4.0;3.64;0.0;dedotto;dentro il kit VS-0020-R1
+66;6 Protezione a cancello;TRA-LM-0036;GUIDA CANC VS 65X35X1000;PZ;2.0;5.16;0.0;dedotto;dentro il kit VS-0020-R1
+67;6 Protezione a cancello;TRA-LM-0114;FINECORSA GUIDA CANCELLO MANUALE VS;PZ;2.0;0.09;0.0;dedotto;dentro il kit VS-0020-R1
+68;6 Protezione a cancello;TRA-LM-0115;RINFORZO RUOTE CANCELLO VS;PZ;1.0;0.95;0.0;dedotto;dentro il kit VS-0020-R1
+69;6 Protezione a cancello;TRA-LM-0116;RINFORZO RUOTE CANCELLO VS;PZ;1.0;0.55;0.0;dedotto;dentro il kit VS-0020-R1
+70;6 Protezione a cancello;TRA-TU-0005;TUBO RUOTA CANC MAN VS;PZ;6.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+71;6 Protezione a cancello;TRA-TU-0134-R;CANCELLO VS L=7000;PZ;1.0;122.1;0.0;dedotto;dentro il kit VS-0020-R1
+72;6 Protezione a cancello;MC-TR-0080;FUNE INOX. ø 4.0 BIX3;MT;19.0;1.24;0.0;dedotto;dentro il kit VS-0020-R1
+73;7 Quadro elettrico;ME-0001;SENSORE FINE CORSA (ART.FR692-D2);PZ;1.0;18.0;0.0;dedotto;dentro il kit VS-0020-R1
+74;8 Viteria;V-00049;RONDELLA PIANA M12 INOX;PZ;1.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+75;8 Viteria;V-00007;DADO MEDIO M14 INOX;PZ;4.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+76;8 Viteria;V-00050;RONDELLA PIANA M14 INOX;PZ;4.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+77;8 Viteria;V-00122;VITE A2-70 TE M14*70 UNI 5737 (GPF);PZ;4.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+78;8 Viteria;V-00105;VITE A2-70 TE M12*30 UNI 5739 (GF);PZ;1.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+79;8 Viteria;V-00047;RONDELLA PIANA M8 INOX;PZ;4.0;0.01;0.0;dedotto;dentro il kit VS-0007-R3
+80;8 Viteria;V-00082;VITE A2-70 TE M8*35 UNI 5739 (GF);PZ;4.0;0.0;0.0;dedotto;dentro il kit VS-0007-R3
+81;8 Viteria;V-00183;INSERTO ESAG. INOX M8 TESTA RID;PZ;4.0;0.0;0.0;dedotto;dentro il kit VS-0007-R3
+82;8 Viteria;V-00323;SEGER PER ESTERNI D.20 INOX;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0007-R3
+83;8 Viteria;V-00091;VITE A2-70 TE M10*25 UNI 5739 (GF);PZ;4.0;0.0;0.0;dedotto;dentro il kit VS-0007-R3
+84;8 Viteria;V-00005;DADO MEDIO M10 INOX;PZ;7.0;0.04;0.28;dedotto;anagrafica (stampe Onda 2026)
+85;8 Viteria;V-00092;VITE A2-70 TE M10*30 UNI 5739 (GF);PZ;4.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+86;8 Viteria;V-00048;RONDELLA PIANA M10 INOX;PZ;8.0;0.02;0.16;dedotto;anagrafica (stampe Onda 2026)
+87;8 Viteria;V-00117;VITE A2-70 TE M14*30 UNI 5739 (GF);PZ;4.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+88;8 Viteria;V-00001;DADO MEDIO M4 INOX;PZ;4.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+89;8 Viteria;V-00004;DADO MEDIO M8 INOX;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+90;8 Viteria;V-00084;VITE A2-70 TE M8*45 UNI 5739 (GF);PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+91;8 Viteria;V-00094;VITE A2-70 TE M10*40 UNI 5739 (GF);PZ;6.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+92;8 Viteria;V-00191;VITE A2-70 TCEI M4*35 ISO 4762;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+93;8 Viteria;V-00367;VITE A2-70 TSEI M4*25 UNI 5933 (GF);PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+94;8 Viteria;V-00188;MORSETTO PER FUNI INOX A4 5 8216;PZ;4.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+95;8 Viteria;V-00189;ANELLO/MAGLIA GIUNZIONE FUNI INOX 5*49 828;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0020-R1
+96;9 Servizi;SERVIZIO;Servizi: laser c/l, viteria e varie;servizio;1.0;620.0;620.0;dedotto;formula regole

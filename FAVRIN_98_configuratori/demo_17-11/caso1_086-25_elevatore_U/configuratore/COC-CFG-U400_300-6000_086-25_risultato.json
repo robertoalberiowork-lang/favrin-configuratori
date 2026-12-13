@@ -1,0 +1,215 @@
+{
+ "famiglia": "COC",
+ "codice_macchina": "COC-CFG-U400_300-6000",
+ "titolo": "Elevatore a coclea U ø400 p300 L=6000",
+ "parametri": {
+  "TIPO": "elevatore",
+  "SEZIONE": "U400_300",
+  "L": 6000,
+  "INCL": 50,
+  "KW": "auto",
+  "COFANO": true,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "lamiera",
+  "CARICO": "flangiato",
+  "SCARICO": "basso",
+  "SCIVOLO": "manuale",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "vinaccia esausta",
+  "PRODOTTO_ALTRO": "",
+  "OFFERTA": "086-25",
+  "CLIENTE": "Enoveneta"
+ },
+ "costo_acquisto": 3382.48,
+ "ore_stimate": 55.0,
+ "tariffa_oraria": 42.0,
+ "costo_lavoro": 2310.0,
+ "costo_totale": 5692.48,
+ "listino": {
+  "righe": [
+   {
+    "voce": "CA4 - Canalina ad \"U\" coclea ø400 p300 albero ø114 dimensioni 588x594/578h con telaio in tubo 50x50 e piedini di appoggio",
+    "codice_listino": "CA4",
+    "qta": 6.0,
+    "um": "m.",
+    "prezzo": 1020.0,
+    "importo": 6120.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CO1 - Copertura in lamiera sp. 1.5 mm per canalina ad \"U\"",
+    "codice_listino": "CO1",
+    "qta": 6.0,
+    "um": "m.",
+    "prezzo": 105.0,
+    "importo": 630.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "M10 - 7,5 kW. Riduttore vite senza fine  n=90 g./min. Supporto esterno reggi spinta cuscinetto",
+    "codice_listino": "M10",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 6200.0,
+    "importo": 6200.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "G3 - Giunzione coclea ø400 con bronzina di supporto in teflon caricato vetro composta da due pezzi e telaio di supporto",
+    "codice_listino": "G3",
+    "qta": 1,
+    "um": "n°",
+    "prezzo": 1500.0,
+    "importo": 1500.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "T2 - Scarico verso il basso",
+    "codice_listino": "T2",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 1150.0,
+    "importo": 1150.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "TR3 - Ingresso flangiato a 90°",
+    "codice_listino": "TR3",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 820.0,
+    "importo": 820.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CV4 - Cavalletto tubo 80x80 mm: lungh max elevatore 7000 mm",
+    "codice_listino": "CV4",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 2000.0,
+    "importo": 2000.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CO2_COF - Cofano per motorizzazione M7-M12",
+    "codice_listino": "CO2_COF",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 650.0,
+    "importo": 650.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "SC1 - Scivolo scarico L=1500 mm regolabile manualmente",
+    "codice_listino": "SC1",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 2950.0,
+    "importo": 2950.0,
+    "fonte": "listino 2026, foglio COC"
+   }
+  ],
+  "totale_cad": 22020.0,
+  "quantita": 1,
+  "totale": 22020.0,
+  "sconto_foglio_pct": 30.0,
+  "netto_foglio": 15414.0,
+  "note": [
+   "il foglio COC riporta in fondo uno sconto del 30%: il netto e' quello del foglio, non una politica nuova"
+  ],
+  "per_canale": [
+   {
+    "canale": "intermediario",
+    "rapporto": 0.693,
+    "prezzo": 15260.0,
+    "voci": 453,
+    "nota": "rivenditori, agenti, integratori (canale del volume 46)"
+   },
+   {
+    "canale": "cliente finale",
+    "rapporto": 0.832,
+    "prezzo": 18320.0,
+    "voci": 4,
+    "nota": "pochi casi: da leggere con cautela"
+   },
+   {
+    "canale": "non indicato",
+    "rapporto": 0.707,
+    "prezzo": 15570.0,
+    "voci": 46,
+    "nota": "offerte senza canale nel volume 46"
+   }
+  ]
+ },
+ "dxf": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25.dxf",
+ "png": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f1.png",
+ "testo_offerta": "N°01 Elevatore a coclea per vinaccia esausta interamente realizzato in AISI304 con le seguenti caratteristiche:\n- Lunghezza utile: 6000 mm.\n- Altezza max. 590 mm.\n- Largh. Max. 570 mm.\n- Inclinazione di lavoro: 50°\n- Carpenteria in lam. Sp. 2.0 e tubo 50x50\n- Coclea ø400 p300 con albero ø114 con N°01 Supporto intermedio con bussola in teflon\n- Scarico della canalina verso il basso\n- Motorizzazione con motoriduttore a vite senza fine e motore 400 V. 7,5 kW. Con cofano di protezione\n- Ingresso flangiato\n- Trasportatore realizzato in unico troncone\n- Cavalletto di sostegno con staffe per fissaggio a terra\n- Pannelli di copertura della coclea in lamiera imbullonati alla canalina\n- Scivolo di scarico L=1500 mm. regolabile manualmente\n- Dichiarazione di incorporazione per quasi macchina (senza impianto elettrico)",
+ "avvisi": [
+  "potenza 7,5 kW per motore: foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+  "1 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 1 tronconi dalla lunghezza"
+ ],
+ "copertura": {
+  "righe": 23,
+  "con_codice": 16,
+  "con_prezzo": 17,
+  "da_trovare": 6,
+  "per_stato": {
+   "confermato": 11,
+   "dedotto": 5,
+   "stima": 1,
+   "da trovare": 6
+  }
+ },
+ "creato": "2026-11-16 21:53:25",
+ "png_fogli": [
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f1.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f2.png"
+ ],
+ "csv": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_distinta.csv",
+ "kw": 7.5,
+ "supporti": 1,
+ "tronconi": 1,
+ "regola_kw": "foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+ "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+ "classe_prodotto": "vinaccia",
+ "giunzioni_senza_supporto": 0,
+ "voce_motore": "M10",
+ "quantita": 1,
+ "confronto_consuntivi": {
+  "commesse": 308,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3107.3,
+   "p25": 1738.4,
+   "p75": 4924.4,
+   "n": 301
+  },
+  "rapportini": {
+   "mediana": 2619.6,
+   "p25": 1416.6,
+   "p75": 3806.6,
+   "n": 282
+  },
+  "servizi": {
+   "mediana": 1295.6,
+   "p25": 664.8,
+   "p75": 2260.0,
+   "n": 280
+  },
+  "venduto": {
+   "mediana": 11000.0,
+   "p25": 6140.0,
+   "p75": 15500.0,
+   "n": 308
+  },
+  "nota": "commesse ondaiQ con descrizione COC; costo_rap = lavoro registrato a rapportino"
+ }
+}

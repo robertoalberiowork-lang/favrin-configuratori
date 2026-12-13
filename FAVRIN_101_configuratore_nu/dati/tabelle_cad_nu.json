@@ -1,0 +1,5245 @@
+[
+ {
+  "id": "6da2b506c824",
+  "intestazione": [
+   "CODICE",
+   "REV.",
+   "DESCRIZIONE",
+   "L=3000 ALTO/QUANTITA'"
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE",
+    "L=3000 ALTO/QUANTITA'"
+   ],
+   [
+    "FVR9003I",
+    "2",
+    "STAFFA FISSAGGIO POSTOSTERIORE NU CAVALLETTO",
+    "1"
+   ],
+   [
+    "MC-I-0014",
+    "0",
+    "NIPLES 1/4\" - 1/4\"",
+    "2"
+   ],
+   [
+    "MC-I-0048",
+    "0",
+    "REGOLATORE DI FLUSSO UNIDIREZIONALE 1/4\"",
+    "1"
+   ],
+   [
+    "MC-I-0053",
+    "0",
+    "PROLUNGA GAS M/F 1/4 1/4",
+    "1"
+   ],
+   [
+    "MC-I-0104",
+    "0",
+    "CURVA 90°  F 1/4\"  F 1/4\"",
+    "1"
+   ],
+   [
+    "MC-I-0115",
+    "0",
+    "POMPA MAN.IDR.PAM-T25-PAM0142500",
+    "1"
+   ],
+   [
+    "NU-0079",
+    "1",
+    "KIT CARPENTERIA STAFFA PISTONE SU NASTRO",
+    "1"
+   ],
+   [
+    "NU-0095",
+    "2",
+    "KIT CARPENTERIA TRAVERSO CAVALLETTO NU L=3000",
+    "1"
+   ],
+   [
+    "NU-0160",
+    "1",
+    "CILINDRO IDRAULICO NU L=3000",
+    "1"
+   ],
+   [
+    "NU-0219",
+    "1",
+    "KIT CARP. LONGARONE DX CAVALLETTO NU L=3500",
+    "1"
+   ],
+   [
+    "NU-0220",
+    "1",
+    "KIT CARP. LONGARONE SX CAVALLETTO NU L=3500",
+    "1"
+   ],
+   [
+    "RU-150-G",
+    "0",
+    "RUOTA D.150 GIREV 1NPA150AGRD",
+    "4"
+   ],
+   [
+    "TO-PE-0049",
+    "0",
+    "PERNO ø20  L.229 CAVALLETTO NU",
+    "2"
+   ],
+   [
+    "V-00005",
+    "0",
+    "DADO MEDIO M10 INOX",
+    "18"
+   ],
+   [
+    "V-00006",
+    "0",
+    "DADO MEDIO M12 INOX",
+    "8"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "2"
+   ],
+   [
+    "V-00047",
+    "0",
+    "RONDELLA PIANA M8 INOX",
+    "4"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "4"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "8"
+   ],
+   [
+    "V-00083",
+    "0",
+    "VITE A2-70 TE M8*40 UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00089",
+    "0",
+    "VITE A2-70 TE M10*15 UNI 5739",
+    "16"
+   ],
+   [
+    "V-00099",
+    "0",
+    "VITE A2-70 TE M10*80 UNI 5739",
+    "2"
+   ],
+   [
+    "V-00111",
+    "0",
+    "VITE A2-70 TE M12*70 UNI 5737 (GF)",
+    "8"
+   ],
+   [
+    "V-00118",
+    "0",
+    "VITE A2-70 TE M14*35 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00323",
+    "0",
+    "SEGER PER ESTERNI D.20 INOX",
+    "4"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2023\\600_23\\600_23.dwg",
+   "W_Offerte\\Offerte_2026\\449-26\\449-26.dwg",
+   "W_Offerte\\Offerte_2023\\403_23\\403_23.dwg",
+   "W_Offerte\\Offerte_2026\\108-26\\108-26.dwg",
+   "W_Offerte\\Offerte_2024\\294-24\\R2\\294-24-R2.dwg",
+   "W_Offerte\\Offerte_2023\\641_23\\641_23.dwg",
+   "W_Offerte\\Offerte_2022\\670_22\\670_22.dwg",
+   "W_Offerte\\Offerte_2022\\257_22\\257_22_G.dwg",
+   "W_Offerte\\Offerte_2023\\732_23\\732_23.dwg",
+   "W_Offerte\\Offerte_2024\\081_24\\081_24.dwg",
+   "W_Offerte\\Offerte_2022\\633_22\\R5\\633_22_R5.dwg",
+   "W_Offerte\\Offerte_2024\\262-24\\262-24.dwg",
+   "W_Offerte\\Offerte_2021\\466_21\\466_21.dwg",
+   "W_Offerte\\Offerte_2024\\233-24\\R7\\233-24-R7 - Mauro 23-09-2024.dwg",
+   "W_Offerte\\Offerte_2025\\556-25\\556-25.dwg",
+   "W_Offerte\\Offerte_2025\\267-25\\267-25.dwg",
+   "W_Offerte\\Offerte_2025\\572-25\\572-25.dwg",
+   "W_Offerte\\Offerte_2025\\687-25\\687-25.dwg",
+   "W_Offerte\\Offerte_2022\\544_22\\544_22.dwg",
+   "W_Offerte\\Offerte_2026\\339-26\\R1\\339-26-R1.dwg",
+   "W_Offerte\\Offerte_2025\\514-25\\514-25.dwg",
+   "W_Offerte\\Offerte_2022\\620_22\\620_22.dwg",
+   "W_Offerte\\Offerte_2021\\772_21\\772_21.dwg",
+   "V_Luca\\Varie\\Revisione prodotti ortofrutta 05.18\\Prodotti definitivi\\CAL\\551_22.dwg",
+   "W_Offerte\\Offerte_2024\\215-24\\215-24.dwg",
+   "W_Offerte\\Offerte_2026\\573-26\\573-26.dwg",
+   "W_Offerte\\Offerte_2025\\055-25\\055-25.dwg",
+   "W_Offerte\\Offerte_2021\\670_21\\670_21.dwg",
+   "W_Offerte\\Offerte_2023\\085_23\\085_23.dwg",
+   "W_Offerte\\Offerte_2026\\183-26\\R1\\183-26-R1.dwg",
+   "W_Offerte\\Offerte_2024\\380-24\\380-24.dwg",
+   "W_Offerte\\Offerte_2023\\243_23\\243_23.dwg",
+   "W_Offerte\\Offerte_2024\\470_24\\Sezione 470_24.dwg",
+   "W_Offerte\\Offerte_2021\\286_21\\286_21.dwg",
+   "W_Offerte\\Offerte_2024\\299-24\\299-24_cliente.dwg",
+   "W_Offerte\\Offerte_2022\\218_22\\218_22.dwg",
+   "W_Offerte\\Offerte_2022\\530_22\\530_22.dwg",
+   "W_Offerte\\Offerte_2022\\617_22\\617_22.dwg",
+   "W_Offerte\\Offerte_2025\\264-25\\264-25.dwg",
+   "W_Offerte\\Offerte_2022\\054_22\\054_22.dwg",
+   "W_Offerte\\Offerte_2026\\142-26\\aaa.dwg",
+   "W_Offerte\\Offerte_2021\\336_21\\336_21.dwg",
+   "W_Offerte\\Offerte_2025\\554-25\\554-25.dwg",
+   "W_Offerte\\Offerte_2025\\570-25\\570-25.dwg",
+   "W_Offerte\\Offerte_2024\\603-24\\603-24.dwg",
+   "W_Offerte\\Offerte_2024\\593-24\\593-24.dwg",
+   "W_Offerte\\Offerte_2026\\081-26\\081-26.dwg",
+   "W_Offerte\\Offerte_2022\\320_22\\320_22.dwg",
+   "W_Offerte\\Offerte_2022\\343_22\\343_22.dwg",
+   "W_Offerte\\Offerte_2024\\600-24\\600-24.dwg",
+   "W_Offerte\\Offerte_2024\\149-24\\R1\\149-24-R1.dwg",
+   "W_Offerte\\Offerte_2025\\091-25\\091-25.dwg",
+   "W_Offerte\\Offerte_2026\\339-26\\R1\\339-26-R1_recover.dwg",
+   "W_Offerte\\Offerte_2024\\259-24\\TCV+TRAMOGGIA.dwg",
+   "W_Offerte\\Offerte_2025\\580-25\\R1\\580-25-R1.dwg",
+   "W_Offerte\\Offerte_2022\\667_22\\667_22.dwg",
+   "W_Offerte\\Offerte_2025\\052-25\\052-25_Mail.dwg",
+   "W_Offerte\\Offerte_2021\\649_21\\R1\\Bergamo_15_02_22\\Bergamo_R1.dwg",
+   "W_Offerte\\Offerte_2025\\077-25\\077-25.dwg",
+   "W_Offerte\\Offerte_2022\\043_22\\043_22.dwg",
+   "W_Offerte\\Offerte_2022\\188_22\\188_22.dwg",
+   "W_Offerte\\Offerte_2022\\187_22\\R3\\187_22_R3.dwg",
+   "W_Offerte\\Offerte_2021\\293_21\\293_21.dwg",
+   "W_Offerte\\Offerte_2026\\160-26\\160-26_recover.dwg",
+   "W_Offerte\\Offerte_2022\\502_22\\502_22_A.dwg",
+   "W_Offerte\\Offerte_2022\\513_22\\513_22.dwg",
+   "W_Offerte\\Offerte_2024\\334-24\\334-24.dwg",
+   "W_Offerte\\Offerte_2022\\257_22\\257_22_A.dwg",
+   "W_Offerte\\Offerte_2024\\479-24\\479-24.dwg",
+   "W_Offerte\\Offerte_2026\\363-26\\363-26.dwg",
+   "W_Offerte\\Offerte_2024\\538-24\\538-24.dwg",
+   "W_Offerte\\Offerte_2025\\021-25\\021-25_recover.dwg",
+   "W_Offerte\\Offerte_2022\\737_22\\737_22_Qualityw.dwg",
+   "W_Offerte\\Offerte_2023\\644_23\\R1\\644_23-R1.dwg",
+   "W_Offerte\\Offerte_2024\\248-24\\R1\\248-24-R1.dwg",
+   "W_Offerte\\Offerte_2023\\644_23\\644_23.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\555_23.dwg",
+   "W_Offerte\\Offerte_2023\\615_23\\615_23.dwg",
+   "W_Offerte\\Offerte_2022\\008_22\\008_22.dwg",
+   "W_Offerte\\Offerte_2023\\333_23\\333_23.dwg",
+   "W_Offerte\\Offerte_2023\\568_23\\568_23.dwg",
+   "W_Offerte\\Offerte_2023\\541_23\\R2\\541_23-R2.dwg",
+   "W_Offerte\\Offerte_2021\\366_21\\366_21.dwg",
+   "W_Offerte\\Offerte_2024\\078_24\\078_24_sezione.dwg",
+   "W_Offerte\\Offerte_2024\\269-24\\269_24.dwg",
+   "W_Offerte\\Offerte_2022\\187_22\\187_22.dwg",
+   "W_Offerte\\Offerte_2021\\707_21\\707_21.dwg",
+   "W_Offerte\\Offerte_2024\\545-24\\545-24.dwg",
+   "W_Offerte\\Offerte_2023\\171_23\\171_23.dwg",
+   "W_Offerte\\Offerte_2022\\720_22\\R1\\720_22_R1.dwg",
+   "W_Offerte\\Offerte_2023\\660_23\\660_23.dwg",
+   "W_Offerte\\Offerte_2024\\612-24\\612-24.dwg",
+   "W_Offerte\\Offerte_2022\\399_22\\399_22.dwg",
+   "W_Offerte\\Offerte_2023\\560_23\\560_23.dwg",
+   "W_Offerte\\Offerte_2022\\316_22\\316_22.dwg",
+   "W_Offerte\\Offerte_2024\\355-24\\355-24.dwg",
+   "W_Offerte\\Offerte_2023\\057_23\\057_23.dwg",
+   "W_Offerte\\Offerte_2025\\027-25\\027-25.dwg",
+   "W_Offerte\\Offerte_2023\\129_23\\129_23.dwg",
+   "W_Offerte\\Offerte_2025\\327-25\\R1\\327-25-R1.dwg",
+   "W_Offerte\\Offerte_2026\\199-26\\199-26.dwg",
+   "W_Offerte\\Offerte_2026\\264-26\\264-26.dwg",
+   "W_Offerte\\Offerte_2022\\610_22\\R1\\610_22_R1.dwg",
+   "W_Offerte\\Offerte_2021\\619_21\\619_21.dwg",
+   "W_Offerte\\Offerte_2024\\539-24\\539-24.dwg",
+   "W_Offerte\\Offerte_2022\\706_22\\R1\\706_22_R1.dwg",
+   "W_Offerte\\Offerte_2023\\570_23\\R1\\570_23-R1_mosnel.dwg",
+   "W_Offerte\\Offerte_2025\\568-25\\568-25.dwg",
+   "W_Offerte\\Offerte_2024\\294-24\\R3\\294-24-R3.dwg",
+   "W_Offerte\\Offerte_2024\\634-24\\634-24.dwg",
+   "W_Offerte\\Offerte_2025\\628-25\\628-25.dwg",
+   "W_Offerte\\Offerte_2023\\543_23\\543_23.dwg",
+   "W_Offerte\\Offerte_2026\\017-26\\017-26.dwg",
+   "W_Offerte\\Offerte_2026\\476-26\\476-26.dwg",
+   "W_Offerte\\Offerte_2026\\145-26\\145-26.dwg",
+   "W_Offerte\\Offerte_2026\\622-26\\622-26.dwg",
+   "W_Offerte\\Offerte_2025\\683-25\\683-25.dwg",
+   "W_Offerte\\Offerte_2026\\466-26\\R1\\466-26-R1.dwg",
+   "W_Offerte\\Offerte_2026\\244-26\\Model_A.dwg",
+   "W_Offerte\\Offerte_2023\\369_23\\369_23.dwg",
+   "W_Offerte\\Offerte_2022\\626_22\\626_22.dwg",
+   "W_Offerte\\Offerte_2024\\214_24\\214_24.dwg",
+   "W_Offerte\\Offerte_2022\\725_22\\725_22.dwg",
+   "W_Offerte\\Offerte_2025\\039-25\\039-25.dwg",
+   "W_Offerte\\Offerte_2024\\619-24\\619-24.dwg",
+   "W_Offerte\\Offerte_2024\\233-24\\R7\\233-24-R7 - MAIL.dwg",
+   "W_Offerte\\Offerte_2022\\524_22\\524_22.dwg",
+   "W_Offerte\\Offerte_2026\\619-26\\619-26.dwg",
+   "W_Offerte\\Offerte_2026\\646-26\\646-26.dwg",
+   "W_Offerte\\Offerte_2021\\305_21\\305_21.dwg",
+   "W_Offerte\\Offerte_2025\\132-25\\132-25.dwg",
+   "W_Offerte\\Offerte_2022\\675_22\\675_22.dwg",
+   "W_Offerte\\Offerte_2022\\480_22\\480_22.dwg",
+   "W_Offerte\\Offerte_2025\\256-25\\256-25.dwg",
+   "W_Offerte\\Offerte_2023\\068_23\\R1\\068_23_R1.dwg",
+   "W_Offerte\\Offerte_2026\\140-26\\140-26.dwg",
+   "W_Offerte\\Offerte_2026\\052-26\\052-26.dwg",
+   "W_Offerte\\Offerte_2023\\430_23\\430_23.dwg",
+   "W_Offerte\\Offerte_2024\\327-24\\327-24.dwg",
+   "W_Offerte\\Offerte_2021\\595_21\\595_21.dwg",
+   "W_Offerte\\Offerte_2022\\550_22\\550_22.dwg",
+   "W_Offerte\\Offerte_2021\\528_21\\528_21.dwg",
+   "W_Offerte\\Offerte_2025\\282-25\\282-25.dwg",
+   "W_Offerte\\Offerte_2024\\257_24\\257_24.dwg",
+   "W_Offerte\\Offerte_2023\\295_23\\295_23.dwg",
+   "W_Offerte\\Offerte_2026\\128-26\\128-26.dwg",
+   "W_Offerte\\Offerte_2026\\279-26\\279-26.dwg",
+   "W_Offerte\\Offerte_2023\\545_23\\R2\\545_23-R2.dwg",
+   "W_Offerte\\Offerte_2025\\333-25\\333-25.dwg",
+   "W_Offerte\\Offerte_2025\\702-25\\702-25.dwg",
+   "W_Offerte\\Offerte_2022\\725_22\\R1\\725_22_R1.dwg",
+   "W_Offerte\\Offerte_2023\\542_23\\542_23.dwg",
+   "W_Offerte\\Offerte_2025\\307-25\\307-25.dwg",
+   "W_Offerte\\Offerte_2022\\396_22\\396_22.dwg",
+   "W_Offerte\\Offerte_2025\\357-25\\357-25.dwg",
+   "W_Offerte\\Offerte_2025\\052-25\\052-25.dwg",
+   "W_Offerte\\Offerte_2024\\518-24\\518-24.dwg",
+   "W_Offerte\\Offerte_2026\\226-26\\226-26.dwg",
+   "W_Offerte\\Offerte_2023\\420_23\\420_23_SCAVI_NO_SCALA.dwg",
+   "W_Offerte\\Offerte_2025\\381-25\\R1\\381-25-r1.dwg",
+   "W_Offerte\\Offerte_2024\\189_24\\189_24.dwg",
+   "W_Offerte\\Offerte_2024\\155-24\\155_24.dwg",
+   "W_Offerte\\Offerte_2021\\540_21\\540_21.dwg",
+   "W_Offerte\\Offerte_2026\\530-26\\530-26_recover.dwg",
+   "W_Offerte\\Offerte_2023\\378_23\\378_23.dwg",
+   "W_Offerte\\Offerte_2021\\468_21\\468_21.dwg",
+   "W_Offerte\\Offerte_2023\\375_23\\375_23.dwg",
+   "W_Offerte\\Offerte_2024\\233-24\\R4\\233-24-R4.dwg",
+   "W_Offerte\\Offerte_2021\\568_21\\568_21.dwg",
+   "W_Offerte\\Offerte_2022\\465_22\\465_22.dwg",
+   "W_Offerte\\Offerte_2026\\056-26\\056-26.dwg",
+   "W_Offerte\\Offerte_2022\\049_22\\049_22.dwg",
+   "W_Offerte\\Offerte_2025\\701-25\\701-25.dwg",
+   "W_Offerte\\Offerte_2025\\585-25\\589-25.dwg",
+   "W_Offerte\\Offerte_2023\\324_23\\324_23.dwg",
+   "W_Offerte\\Offerte_2023\\341_23\\341_23.dwg",
+   "W_Offerte\\Offerte_2022\\124_22\\R1\\124_22_R1.dwg",
+   "W_Offerte\\Offerte_2021\\692_21\\692_21.dwg",
+   "W_Offerte\\Offerte_2025\\049-25\\049-25.dwg",
+   "W_Offerte\\Offerte_2026\\145-26\\145-26_mail.dwg",
+   "W_Offerte\\Offerte_2025\\124-25\\124-25.dwg",
+   "W_Offerte\\Offerte_2023\\541_23\\541_23.dwg",
+   "W_Offerte\\Offerte_2022\\215_22\\Layout_ORD_215_22_R1.dwg",
+   "W_Offerte\\Offerte_2026\\420-26\\420-26.dwg",
+   "W_Offerte\\Offerte_2023\\236_23\\236-23.dwg",
+   "W_Offerte\\Offerte_2022\\744_22\\744_22.dwg",
+   "W_Offerte\\Offerte_2022\\173_22\\173_22_R1.dwg",
+   "W_Offerte\\Offerte_2024\\497-24\\R1\\497-24-R1.dwg",
+   "W_Offerte\\Offerte_2025\\056-25\\056-25.dwg",
+   "W_Offerte\\Offerte_2024\\463-24\\463-24.dwg",
+   "W_Offerte\\Offerte_2022\\563_22\\563_22.dwg",
+   "W_Offerte\\Offerte_2022\\552_22\\552_22.dwg",
+   "W_Offerte\\Offerte_2026\\060-26\\060-26.dwg",
+   "W_Offerte\\Offerte_2022\\279_22\\279_22.dwg",
+   "W_Offerte\\Offerte_2024\\170_24\\170-24.dwg",
+   "W_Offerte\\Offerte_2022\\350_22\\R4\\350_22_R4.dwg",
+   "W_Offerte\\Offerte_2021\\572_21\\572_21.dwg",
+   "W_Offerte\\Offerte_2021\\668_21\\668_21.dwg",
+   "W_Offerte\\Offerte_2022\\093_22\\093_22.dwg",
+   "W_Offerte\\Offerte_2023\\689_23\\689_23.dwg",
+   "W_Offerte\\Offerte_2023\\046_23\\046_23.dwg",
+   "W_Offerte\\Offerte_2022\\262_22\\262_22_A.dwg",
+   "W_Offerte\\Offerte_2022\\606_22\\606_22.dwg",
+   "W_Offerte\\Offerte_2023\\187_23\\187_23.dwg",
+   "W_Offerte\\Offerte_2023\\585_23\\585_23.dwg",
+   "W_Offerte\\Offerte_2022\\512_22\\R5\\512_22_passi_telai_vasche.dwg",
+   "W_Offerte\\Offerte_2025\\190-25\\190-25.dwg",
+   "W_Offerte\\Offerte_2024\\322-24\\322-24.dwg",
+   "W_Offerte\\Offerte_2026\\122-26\\122-26.dwg",
+   "W_Offerte\\Offerte_2021\\377_21\\377_21.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\R2\\Mauro\\555-23-R2.dwg",
+   "W_Offerte\\Offerte_2024\\302-24\\302-24.dwg",
+   "W_Offerte\\Offerte_2024\\497-24\\497-24.dwg",
+   "W_Offerte\\Offerte_2022\\617_22\\R1\\617_22_R1.dwg",
+   "W_Offerte\\Offerte_2025\\275-25\\275-25.dwg",
+   "W_Offerte\\Offerte_2024\\531-24\\Mauro\\531_24_Mauro.dwg",
+   "W_Offerte\\Offerte_2026\\369-26\\R1\\369-26-R1.dwg",
+   "W_Offerte\\Offerte_2024\\529-24\\529-24.dwg",
+   "W_Offerte\\Offerte_2021\\680_21\\680_21.dwg",
+   "W_Offerte\\Offerte_2022\\561_22\\DWG\\561_22.dwg",
+   "W_Offerte\\Offerte_2025\\600-25\\600-25.dwg",
+   "W_Offerte\\Offerte_2026\\430-26\\430-26.dwg",
+   "W_Offerte\\Offerte_2025\\502-25\\502-25.dwg",
+   "W_Offerte\\Offerte_2025\\517-25\\517-25.dwg",
+   "W_Offerte\\Offerte_2025\\585-25\\585-25.dwg",
+   "W_Offerte\\Offerte_2023\\650_23\\650_23.dwg",
+   "W_Offerte\\Offerte_2023\\449_23\\449_23.dwg",
+   "W_Offerte\\Offerte_2025\\052-25\\Mauro\\052-25_Mauro.dwg",
+   "W_Offerte\\Offerte_2023\\698_23\\11-01-24\\698-23-R3.dwg",
+   "W_Offerte\\Offerte_2023\\517_23\\517_23.dwg",
+   "W_Offerte\\Offerte_2023\\084_23\\084_23.dwg",
+   "W_Offerte\\Offerte_2025\\337-25\\337-25.dwg",
+   "W_Offerte\\Offerte_2024\\456-24\\456-24.dwg",
+   "W_Offerte\\Offerte_2025\\153-25\\153-25.dwg",
+   "W_Offerte\\Offerte_2021\\526_21\\526_21.dwg",
+   "W_Offerte\\Offerte_2024\\319-24\\319-24.dwg",
+   "W_Offerte\\Offerte_2025\\111-25\\111-25.dwg",
+   "W_Offerte\\Offerte_2023\\644_23\\R2\\644_23-R2.dwg",
+   "W_Offerte\\Offerte_2024\\259-24\\R1\\TCV+TRAMOGGIA-R1.dwg",
+   "W_Offerte\\Offerte_2021\\389_21\\R1\\389_21_R1.dwg",
+   "W_Offerte\\Offerte_2022\\711_22\\711_22.dwg",
+   "W_Offerte\\Offerte_2022\\639_22\\639_22.dwg",
+   "W_Offerte\\Offerte_2021\\364_21\\364_21.dwg",
+   "W_Offerte\\Offerte_2024\\531-24\\Mauro\\531_24_MAIL_recover.dwg",
+   "W_Offerte\\Offerte_2024\\195-24\\195_24.dwg",
+   "W_Offerte\\Offerte_2023\\420_23\\420_23_SCAVI.dwg",
+   "W_Offerte\\Offerte_2022\\512_22\\512_22.dwg",
+   "W_Offerte\\Offerte_2022\\691_22\\691_22.dwg",
+   "W_Offerte\\Offerte_2026\\362-26\\362-26.dwg",
+   "W_Offerte\\Offerte_2026\\369-26\\R1\\369-26-R1-mail.dwg",
+   "W_Offerte\\Offerte_2023\\644_23\\R3\\644_23-R3.dwg",
+   "W_Offerte\\Offerte_2025\\680-25\\680-25.dwg",
+   "W_Offerte\\Offerte_2021\\287_21\\287_21.dwg",
+   "W_Offerte\\Offerte_2024\\519-24\\R1\\519-24-R1.dwg",
+   "W_Offerte\\Offerte_2025\\709-25\\R1\\709-25-R1.dwg",
+   "W_Offerte\\Offerte_2022\\030_22\\R3\\030_22_R3.dwg",
+   "W_Offerte\\Offerte_2023\\666_23\\666_23-Ale.dwg",
+   "W_Offerte\\Offerte_2026\\354-26\\354-26.dwg",
+   "W_Offerte\\Offerte_2025\\606-25\\606-25.dwg",
+   "W_Offerte\\Offerte_2022\\100_22\\100_22.dwg",
+   "W_Offerte\\Offerte_2023\\016_23\\016_23.dwg",
+   "W_Offerte\\Offerte_2024\\642-24\\642-24.dwg",
+   "W_Offerte\\Offerte_2024\\074_24\\MAURO\\074_24_MAURO.dwg",
+   "W_Offerte\\Offerte_2024\\233-24\\R7\\233-24-R7.dwg",
+   "W_Offerte\\Offerte_2021\\649_21\\R1\\Bergamo_15_02_22\\Bergamo.dwg",
+   "W_Offerte\\Offerte_2024\\536-24\\536-24.dwg",
+   "W_Offerte\\Offerte_2022\\306_22\\306_22.dwg",
+   "W_Offerte\\Offerte_2025\\190-25\\R3\\190-25-R3.dwg",
+   "W_Offerte\\Offerte_2026\\347-26\\347-26.dwg",
+   "W_Offerte\\Offerte_2025\\199-25\\199-25.dwg",
+   "W_Offerte\\Offerte_2026\\449-26\\424-23.dwg",
+   "W_Offerte\\Offerte_2025\\522-25\\522-25.dwg",
+   "W_Offerte\\Offerte_2023\\396_23\\396_23.dwg",
+   "W_Offerte\\Offerte_2023\\161_23\\161_23.dwg",
+   "W_Offerte\\Offerte_2023\\298_23\\298_23.dwg",
+   "W_Offerte\\Offerte_2021\\753_21\\753_21_Ale.dwg",
+   "W_Offerte\\Offerte_2023\\350_23\\350_23.dwg",
+   "W_Offerte\\Offerte_2022\\289_22\\289_22.dwg",
+   "W_Offerte\\Offerte_2024\\299-24\\299-24.dwg",
+   "W_Offerte\\Offerte_2024\\078_24\\078_24.dwg",
+   "W_Offerte\\Offerte_2025\\031-25\\031-25.dwg",
+   "W_Offerte\\Offerte_2025\\037-25\\037-25.dwg",
+   "W_Offerte\\Offerte_2026\\027-26\\027-26.dwg",
+   "W_Offerte\\Offerte_2023\\631_23\\631_23.dwg",
+   "W_Offerte\\Offerte_2023\\633_23\\plan conquêt.dwg",
+   "W_Offerte\\Offerte_2022\\257_22\\257_22_B.dwg",
+   "W_Offerte\\Offerte_2025\\317-25\\317-25.dwg",
+   "W_Offerte\\Offerte_2025\\312-25\\312-25.dwg",
+   "W_Offerte\\Offerte_2022\\139_22\\139_22.dwg",
+   "W_Offerte\\Offerte_2022\\718_22\\718_22.dwg",
+   "W_Offerte\\Offerte_2023\\297_23\\297_23.dwg",
+   "W_Offerte\\Offerte_2026\\110-26\\110-26.dwg",
+   "W_Offerte\\Offerte_2024\\544-24\\R1\\544-24-R1.dwg",
+   "W_Offerte\\Offerte_2023\\394_23\\394_23.dwg",
+   "W_Offerte\\Offerte_2025\\609-25\\609-25.dwg",
+   "W_Offerte\\Offerte_2021\\306_21\\306_21.dwg",
+   "W_Offerte\\Offerte_2022\\304_22\\R4\\Misure_scavi_304_22_R3_dettaglio.dwg",
+   "W_Offerte\\Offerte_2024\\537-24\\537-24.dwg",
+   "W_Offerte\\Offerte_2024\\074_24\\074_24.dwg",
+   "W_Offerte\\Offerte_2024\\074_24\\MAURO\\074_24_mail.dwg",
+   "W_Offerte\\Offerte_2021\\409_21\\409_21.dwg",
+   "W_Offerte\\Offerte_2023\\636_23\\636_23.dwg",
+   "W_Offerte\\Offerte_2024\\172-24\\172-24.dwg",
+   "W_Offerte\\Offerte_2026\\610-26\\610-26.dwg",
+   "W_Offerte\\Offerte_2023\\002_23\\002_23.dwg",
+   "W_Offerte\\Offerte_2022\\472_22\\472_22.dwg",
+   "W_Offerte\\Offerte_2023\\431_23\\431_23.dwg",
+   "W_Offerte\\Offerte_2023\\298_23\\R3\\298_23-R3.dwg",
+   "W_Offerte\\Offerte_2024\\226-24\\226-24.dwg",
+   "W_Offerte\\Offerte_2023\\206_23\\206_23.dwg",
+   "W_Offerte\\Offerte_2021\\301_21\\301_21.dwg",
+   "W_Offerte\\Offerte_2022\\180_22\\180_22.dwg",
+   "W_Offerte\\Offerte_2024\\233-24\\R7\\233-24-R7 - Ale.dwg",
+   "W_Offerte\\Offerte_2026\\297-26\\297-26.dwg",
+   "W_Offerte\\Offerte_2024\\219-24\\219_24.dwg",
+   "W_Offerte\\Offerte_2024\\102-24\\102-24.dwg",
+   "W_Offerte\\Offerte_2024\\253-24\\R1\\253_24_R1.dwg",
+   "W_Offerte\\Offerte_2023\\189_23\\189_23.dwg",
+   "W_Offerte\\Offerte_2023\\322_23\\322_23.dwg",
+   "W_Offerte\\Offerte_2023\\068_23\\068_23.dwg",
+   "W_Offerte\\Offerte_2022\\596_22\\596_22.dwg",
+   "W_Offerte\\Offerte_2025\\086-25\\086-25.dwg",
+   "W_Offerte\\Offerte_2022\\682_22\\682_22.dwg",
+   "W_Offerte\\Offerte_2021\\738_21\\738_21.dwg",
+   "W_Offerte\\Offerte_2023\\714-23\\714_23.dwg",
+   "W_Offerte\\Offerte_2023\\698_23\\698_23.dwg",
+   "W_Offerte\\Offerte_2023\\419_23\\419_23.dwg",
+   "W_Offerte\\Offerte_2021\\489_21\\489_21.dwg",
+   "W_Offerte\\Offerte_2025\\623-25\\623-25.dwg",
+   "W_Offerte\\Offerte_2024\\184_24\\184_24.dwg",
+   "W_Offerte\\Offerte_2026\\641-26\\641-26.dwg",
+   "W_Offerte\\Offerte_2025\\321-25\\321-25.dwg",
+   "W_Offerte\\Offerte_2026\\078-26\\R1\\078-26-R1.dwg",
+   "W_Offerte\\Offerte_2026\\372-26\\R4\\372-26-R4.dwg",
+   "W_Offerte\\Offerte_2026\\078-26\\078-26.dwg",
+   "W_Offerte\\Offerte_2023\\666_23\\666_23.dwg",
+   "W_Offerte\\Offerte_2025\\482-25\\482-25.dwg",
+   "W_Offerte\\Offerte_2026\\530-26\\530-26.dwg",
+   "W_Offerte\\Offerte_2021\\534_21\\534_21.dwg",
+   "W_Offerte\\Offerte_2024\\547_24\\547-24.dwg",
+   "W_Offerte\\Offerte_2021\\706_21\\706_21.dwg",
+   "W_Offerte\\Offerte_2024\\043_24\\043_24-DWG OFFERTA.dwg",
+   "W_Offerte\\Offerte_2023\\712-23\\712_23.dwg",
+   "W_Offerte\\Offerte_2025\\446-25\\446-25.dwg",
+   "W_Offerte\\Offerte_2025\\653-25\\653-25.dwg",
+   "W_Offerte\\Offerte_2025\\049-25\\NV+NU.dwg",
+   "W_Offerte\\Offerte_2022\\304_22\\R4\\Misure_scavi_304_22_R4 dettaglio.dwg",
+   "W_Offerte\\Offerte_2023\\453_23\\453_23.dwg",
+   "W_Offerte\\Offerte_2023\\055_23\\055_23.dwg",
+   "W_Offerte\\Offerte_2021\\389_21\\R1\\389_21_R1_part.dwg",
+   "W_Offerte\\Offerte_2025\\597-25\\597-25.dwg",
+   "W_Offerte\\Offerte_2022\\173_22\\173_22.dwg",
+   "W_Offerte\\Offerte_2025\\001-25\\001-25.dwg",
+   "W_Offerte\\Offerte_2023\\187_23\\187_23_Buca.dwg",
+   "W_Offerte\\Offerte_2026\\364-26\\364-26.dwg",
+   "W_Offerte\\Offerte_2024\\038_24\\038_24.dwg",
+   "W_Offerte\\Offerte_2026\\177-26\\177-26-mail.dwg",
+   "W_Offerte\\Offerte_2024\\294-24\\R1\\294-24-R1.dwg",
+   "W_Offerte\\Offerte_2025\\470-25\\470-25.dwg",
+   "W_Offerte\\Offerte_2022\\676_22\\676_22.dwg",
+   "W_Offerte\\Offerte_2024\\615-24\\615-24_buca.dwg",
+   "W_Offerte\\Offerte_2026\\476-26\\R1\\476-26-R1.dwg",
+   "W_Offerte\\Offerte_2021\\726_21\\726_21.dwg",
+   "W_Offerte\\Offerte_2022\\551_22\\551_22.dwg",
+   "W_Offerte\\Offerte_2024\\615-24\\615-24.dwg",
+   "W_Offerte\\Offerte_2025\\301-25\\301-25.dwg",
+   "W_Offerte\\Offerte_2022\\354_22\\354_22.dwg",
+   "W_Offerte\\Offerte_2022\\552_22\\552_22 - bozza Mauro.dwg",
+   "W_Offerte\\Offerte_2023\\518_23\\518_23.dwg",
+   "W_Offerte\\Offerte_2023\\345_23\\345_23.dwg",
+   "W_Offerte\\Offerte_2025\\381-25\\381-25.dwg",
+   "W_Offerte\\Offerte_2023\\420_23\\420_23.dwg",
+   "W_Offerte\\Offerte_2022\\081_22\\081_22.dwg",
+   "W_Offerte\\Offerte_2026\\113-26\\113-26.dwg",
+   "W_Offerte\\Offerte_2021\\619_21\\619_21_Enolpav.dwg",
+   "W_Offerte\\Offerte_2024\\004_24\\004_24.dwg",
+   "W_Offerte\\Offerte_2026\\444-26\\444-26.dwg",
+   "W_Offerte\\Offerte_2023\\009_23\\009_23.dwg",
+   "W_Offerte\\Offerte_2023\\410_23\\410_23.dwg",
+   "W_Offerte\\Offerte_2021\\297_21\\297_21.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\R1\\555-23-R1.dwg",
+   "W_Offerte\\Offerte_2025\\594-25\\R3\\594-25-r3.dwg",
+   "W_Offerte\\Offerte_2024\\531-24\\531_24_MAIL.dwg",
+   "W_Offerte\\Offerte_2024\\344-24\\344_24.dwg",
+   "W_Offerte\\Offerte_2025\\634-25\\R1\\634-25-R1.dwg",
+   "W_Offerte\\Offerte_2022\\151_22\\151_22.dwg",
+   "W_Offerte\\Offerte_2025\\446-25\\446-25-LASER.dwg",
+   "W_Offerte\\Offerte_2025\\069-25\\069_25.dwg",
+   "W_Offerte\\Offerte_2025\\110-25\\110-25.dwg",
+   "W_Offerte\\Offerte_2022\\564_22\\564_22.dwg",
+   "W_Offerte\\Offerte_2024\\266-24\\266-24.dwg",
+   "W_Offerte\\Offerte_2021\\537_21\\537_21.dwg",
+   "W_Offerte\\Offerte_2024\\420_24\\420_24.dwg",
+   "W_Offerte\\Offerte_2023\\687_23\\687_23.dwg",
+   "W_Offerte\\Offerte_2021\\389_21\\389_21.dwg",
+   "W_Offerte\\Offerte_2021\\759_21\\759_21.dwg",
+   "W_Offerte\\Offerte_2024\\531-24\\Mauro\\531_24_MAIL.dwg",
+   "W_Offerte\\Offerte_2022\\013_22\\013_22.dwg",
+   "W_Offerte\\Offerte_2022\\257_22\\257_22_C.dwg",
+   "W_Offerte\\Offerte_2023\\541_23\\R3\\541_23-R3.dwg",
+   "W_Offerte\\Offerte_2022\\385_22\\385_22.dwg",
+   "W_Offerte\\Offerte_2024\\549-24\\549-24.dwg",
+   "W_Offerte\\Offerte_2025\\546-25\\546-25.dwg",
+   "W_Offerte\\Offerte_2026\\226-26\\R4\\226-26-R4.dwg",
+   "W_Offerte\\Offerte_2024\\358-24\\358-24.dwg",
+   "W_Offerte\\Offerte_2024\\619-24\\MAURO\\619-24-R1.dwg",
+   "W_Offerte\\Offerte_2023\\704_23\\704_23.dwg",
+   "W_Offerte\\Offerte_2025\\080-25\\080-25.dwg",
+   "W_Offerte\\Offerte_2026\\472-26\\472-26.dwg",
+   "W_Offerte\\Offerte_2023\\291_23\\291_23.dwg",
+   "W_Offerte\\Offerte_2024\\232-24\\232-24.dwg",
+   "W_Offerte\\Offerte_2026\\154-26\\154-26.dwg",
+   "W_Offerte\\Offerte_2021\\546_21\\546_21.dwg",
+   "W_Offerte\\Offerte_2023\\325_23\\325_23.dwg",
+   "W_Offerte\\Offerte_2022\\483_22\\483_22.dwg",
+   "W_Offerte\\Offerte_2024\\532-24\\532-24.dwg",
+   "W_Offerte\\Offerte_2021\\520_21\\520_21.dwg",
+   "W_Offerte\\Offerte_2025\\358-25\\358-25.dwg",
+   "W_Offerte\\Offerte_2026\\160-26\\160-26.dwg",
+   "W_Offerte\\Offerte_2026\\422-26\\423-26\\423-26.dwg",
+   "W_Offerte\\Offerte_2022\\535_22\\535_22.dwg",
+   "W_Offerte\\Offerte_2021\\649_21\\649_21.dwg",
+   "W_Offerte\\Offerte_2026\\129-26\\129-26.dwg",
+   "W_Offerte\\Offerte_2022\\713_22\\713_22.dwg",
+   "W_Offerte\\Offerte_2023\\664_23\\R1\\664_23-R1.dwg",
+   "W_Offerte\\Offerte_2021\\636_21\\636_21.dwg",
+   "W_Offerte\\Offerte_2024\\472-24\\472-24.dwg",
+   "W_Offerte\\Offerte_2022\\253_22\\253_22.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\R2\\555-23-R2-mail.dwg",
+   "W_Offerte\\Offerte_2025\\465-25\\465-25.dwg",
+   "W_Offerte\\Offerte_2025\\121-25\\Mauro\\121_25.dwg",
+   "W_Offerte\\Offerte_2024\\544-24\\544-24.dwg",
+   "W_Offerte\\Offerte_2023\\141_23\\141_23.dwg",
+   "W_Offerte\\Offerte_2023\\207_23\\207_23.dwg",
+   "W_Offerte\\Offerte_2025\\068-25\\068-25.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\R3\\555-23-R3.dwg",
+   "W_Offerte\\Offerte_2021\\310_21\\310_21.dwg",
+   "W_Offerte\\Offerte_2023\\194_23\\194_23.dwg",
+   "W_Offerte\\Offerte_2023\\555_23\\R3\\555-23-R3 mail.dwg",
+   "W_Offerte\\Offerte_2026\\369-26\\369-26.dwg",
+   "W_Offerte\\Offerte_2024\\030_24\\030-24.dwg",
+   "W_Offerte\\Offerte_2023\\354_23\\354_23.dwg",
+   "W_Offerte\\Offerte_2024\\432-24\\432-24.dwg",
+   "W_Offerte\\Offerte_2025\\052-25\\r1\\052-25-R1.dwg",
+   "W_Offerte\\Offerte_2024\\166-24\\R1\\166-24-R1.dwg",
+   "W_Offerte\\Offerte_2024\\533-24\\533-24.dwg",
+   "W_Offerte\\Offerte_2026\\097-26\\097-26.dwg",
+   "W_Offerte\\Offerte_2025\\031-25\\R1\\031-25-R1.dwg",
+   "W_Offerte\\Offerte_2024\\620-24\\620-24.dwg",
+   "W_Offerte\\Offerte_2024\\634-24\\634-24_recover.dwg",
+   "W_Offerte\\Offerte_2026\\619-26\\R1\\619-26-R1.dwg",
+   "W_Offerte\\Offerte_2026\\177-26\\177-26.dwg",
+   "W_Offerte\\Offerte_2026\\016-26\\016-26.dwg",
+   "W_Offerte\\Offerte_2023\\367_23\\367_23.dwg",
+   "W_Offerte\\Offerte_2024\\253-24\\R1\\253_24_R1-bis.dwg",
+   "W_Offerte\\Offerte_2023\\517_23\\R2\\517_23-R2.dwg",
+   "W_Offerte\\Offerte_2025\\275-25\\275-25_OPERATORE.dwg",
+   "W_Offerte\\Offerte_2024\\166-24\\166-24.dwg",
+   "W_Offerte\\Offerte_2023\\028_23\\028_23.dwg",
+   "W_Offerte\\Offerte_2024\\294-24\\294-24.dwg",
+   "W_Offerte\\Offerte_2024\\362-24\\362-24.dwg",
+   "W_Offerte\\Offerte_2025\\660-25\\660-25.dwg",
+   "W_Offerte\\Offerte_2025\\420-25\\420-25.dwg",
+   "W_Offerte\\Offerte_2025\\457-25\\457-25.dwg",
+   "W_Offerte\\Offerte_2022\\163_22\\163_22.dwg",
+   "W_Offerte\\Offerte_2024\\359-24\\359-24.dwg",
+   "W_Offerte\\Offerte_2023\\569_23\\569_23.dwg",
+   "W_Offerte\\Offerte_2026\\006-26\\006-26.dwg",
+   "W_Offerte\\Offerte_2024\\327-24\\327-24-R1.dwg",
+   "W_Offerte\\Offerte_2022\\501_22\\501_22.dwg",
+   "W_Offerte\\Offerte_2022\\258_22\\258_22.dwg",
+   "W_Offerte\\Offerte_2022\\735_22\\735_22.dwg",
+   "W_Offerte\\Offerte_2024\\531-24\\531-24.dwg",
+   "W_Offerte\\Offerte_2026\\017-26\\017-26_recover.dwg",
+   "V_Luca\\Metodo Planto S.r.l\\Favrin Srl\\Materiale foto, video e info macchine\\CAL\\551_22.dwg",
+   "W_Offerte\\Offerte_2021\\704_21\\704_21.dwg",
+   "W_Offerte\\Offerte_2022\\737_22\\737_22.dwg",
+   "W_Offerte\\Offerte_2025\\127-25\\127-25.dwg",
+   "W_Offerte\\Offerte_2023\\266_23\\266_23.dwg",
+   "W_Offerte\\Offerte_2021\\533_21\\533_21.dwg",
+   "W_Offerte\\Offerte_2023\\420_23\\R1\\420_23_R1.dwg",
+   "W_Offerte\\Offerte_2022\\728_22\\728_22.dwg",
+   "W_Offerte\\Offerte_2022\\115_22\\115_22.dwg",
+   "W_Offerte\\Offerte_2022\\594_22\\594_22.dwg",
+   "W_Offerte\\Offerte_2026\\243-26\\243-26.dwg",
+   "W_Offerte\\Offerte_2023\\679-23\\679_23.dwg",
+   "W_Offerte\\Offerte_2024\\336-24\\336-24.dwg",
+   "W_Offerte\\Offerte_2026\\291-26\\R1\\291-26-R1.dwg",
+   "W_Offerte\\Offerte_2025\\333-25\\R1\\333-25-R1.dwg",
+   "W_Offerte\\Offerte_2022\\0001_22\\001_22.dwg",
+   "W_Offerte\\Offerte_2021\\726_21\\R2\\726_21_R2.dwg",
+   "W_Offerte\\Offerte_2024\\611-24\\611-24.dwg",
+   "W_Offerte\\Offerte_2024\\251-24\\251-24.dwg",
+   "W_Offerte\\Offerte_2022\\455_22\\455_22.dwg",
+   "W_Offerte\\Offerte_2025\\021-25\\021-25.dwg"
+  ],
+  "offerte": [
+   "001-22",
+   "001-25",
+   "002-23",
+   "004-24",
+   "006-26",
+   "008-22",
+   "009-23",
+   "013-22",
+   "016-23",
+   "016-26",
+   "017-26",
+   "021-25",
+   "027-25",
+   "027-26",
+   "028-23",
+   "030-22",
+   "030-24",
+   "031-25",
+   "037-25",
+   "038-24",
+   "039-25",
+   "043-22",
+   "043-24",
+   "046-23",
+   "049-22",
+   "049-25",
+   "052-25",
+   "052-26",
+   "054-22",
+   "055-23",
+   "055-25",
+   "056-25",
+   "056-26",
+   "057-23",
+   "060-26",
+   "068-23",
+   "068-25",
+   "069-25",
+   "074-24",
+   "077-25",
+   "078-24",
+   "078-26",
+   "080-25",
+   "081-22",
+   "081-24",
+   "081-26",
+   "084-23",
+   "085-23",
+   "086-25",
+   "091-25",
+   "093-22",
+   "097-26",
+   "100-22",
+   "102-24",
+   "108-26",
+   "110-25",
+   "110-26",
+   "111-25",
+   "113-26",
+   "115-22",
+   "121-25",
+   "122-26",
+   "124-22",
+   "124-25",
+   "127-25",
+   "128-26",
+   "129-23",
+   "129-26",
+   "132-25",
+   "139-22",
+   "140-26",
+   "141-23",
+   "142-26",
+   "145-26",
+   "149-24",
+   "151-22",
+   "153-25",
+   "154-26",
+   "155-24",
+   "160-26",
+   "161-23",
+   "163-22",
+   "166-24",
+   "170-24",
+   "171-23",
+   "172-24",
+   "173-22",
+   "177-26",
+   "180-22",
+   "183-26",
+   "184-24",
+   "187-22",
+   "187-23",
+   "188-22",
+   "189-23",
+   "189-24",
+   "190-25",
+   "194-23",
+   "195-24",
+   "199-25",
+   "199-26",
+   "206-23",
+   "207-23",
+   "214-24",
+   "215-22",
+   "215-24",
+   "218-22",
+   "219-24",
+   "226-24",
+   "226-26",
+   "232-24",
+   "233-24",
+   "236-23",
+   "243-23",
+   "243-26",
+   "244-26",
+   "248-24",
+   "251-24",
+   "253-22",
+   "253-24",
+   "256-25",
+   "257-22",
+   "257-24",
+   "258-22",
+   "259-24",
+   "262-22",
+   "262-24",
+   "264-25",
+   "264-26",
+   "266-23",
+   "266-24",
+   "267-25",
+   "269-24",
+   "275-25",
+   "279-22",
+   "279-26",
+   "282-25",
+   "286-21",
+   "287-21",
+   "289-22",
+   "291-23",
+   "291-26",
+   "293-21",
+   "294-24",
+   "295-23",
+   "297-21",
+   "297-23",
+   "297-26",
+   "298-23",
+   "299-24",
+   "301-21",
+   "301-25",
+   "302-24",
+   "304-22",
+   "305-21",
+   "306-21",
+   "306-22",
+   "307-25",
+   "310-21",
+   "312-25",
+   "316-22",
+   "317-25",
+   "319-24",
+   "320-22",
+   "321-25",
+   "322-23",
+   "322-24",
+   "324-23",
+   "325-23",
+   "327-24",
+   "327-25",
+   "333-23",
+   "333-25",
+   "334-24",
+   "336-21",
+   "336-24",
+   "337-25",
+   "339-26",
+   "341-23",
+   "343-22",
+   "344-24",
+   "345-23",
+   "347-26",
+   "350-22",
+   "350-23",
+   "354-22",
+   "354-23",
+   "354-26",
+   "355-24",
+   "357-25",
+   "358-24",
+   "358-25",
+   "359-24",
+   "362-24",
+   "362-26",
+   "363-26",
+   "364-21",
+   "364-26",
+   "366-21",
+   "367-23",
+   "369-23",
+   "369-26",
+   "372-26",
+   "375-23",
+   "377-21",
+   "378-23",
+   "380-24",
+   "381-25",
+   "385-22",
+   "389-21",
+   "394-23",
+   "396-22",
+   "396-23",
+   "399-22",
+   "403-23",
+   "409-21",
+   "410-23",
+   "419-23",
+   "420-23",
+   "420-24",
+   "420-25",
+   "420-26",
+   "423-26",
+   "424-23",
+   "430-23",
+   "430-26",
+   "431-23",
+   "432-24",
+   "444-26",
+   "446-25",
+   "449-23",
+   "449-26",
+   "453-23",
+   "455-22",
+   "456-24",
+   "457-25",
+   "463-24",
+   "465-22",
+   "465-25",
+   "466-21",
+   "466-26",
+   "468-21",
+   "470-24",
+   "470-25",
+   "472-22",
+   "472-24",
+   "472-26",
+   "476-26",
+   "479-24",
+   "480-22",
+   "482-25",
+   "483-22",
+   "489-21",
+   "497-24",
+   "501-22",
+   "502-22",
+   "502-25",
+   "512-22",
+   "513-22",
+   "514-25",
+   "517-23",
+   "517-25",
+   "518-23",
+   "518-24",
+   "519-24",
+   "520-21",
+   "522-25",
+   "524-22",
+   "526-21",
+   "528-21",
+   "529-24",
+   "530-22",
+   "530-26",
+   "531-24",
+   "532-24",
+   "533-21",
+   "533-24",
+   "534-21",
+   "535-22",
+   "536-24",
+   "537-21",
+   "537-24",
+   "538-24",
+   "539-24",
+   "540-21",
+   "541-23",
+   "542-23",
+   "543-23",
+   "544-22",
+   "544-24",
+   "545-23",
+   "545-24",
+   "546-21",
+   "546-25",
+   "547-24",
+   "549-24",
+   "550-22",
+   "551-22",
+   "552-22",
+   "554-25",
+   "555-23",
+   "556-25",
+   "560-23",
+   "561-22",
+   "563-22",
+   "564-22",
+   "568-21",
+   "568-23",
+   "568-25",
+   "569-23",
+   "570-23",
+   "570-25",
+   "572-21",
+   "572-25",
+   "573-26",
+   "580-25",
+   "585-23",
+   "585-25",
+   "589-25",
+   "593-24",
+   "594-22",
+   "594-25",
+   "595-21",
+   "596-22",
+   "597-25",
+   "600-23",
+   "600-24",
+   "600-25",
+   "603-24",
+   "606-22",
+   "606-25",
+   "609-25",
+   "610-22",
+   "610-26",
+   "611-24",
+   "612-24",
+   "615-23",
+   "615-24",
+   "617-22",
+   "619-21",
+   "619-24",
+   "619-26",
+   "620-22",
+   "620-24",
+   "622-26",
+   "623-25",
+   "626-22",
+   "628-25",
+   "631-23",
+   "633-22",
+   "633-23",
+   "634-24",
+   "634-25",
+   "636-21",
+   "636-23",
+   "639-22",
+   "641-23",
+   "641-26",
+   "642-24",
+   "644-23",
+   "646-26",
+   "649-21",
+   "650-23",
+   "653-25",
+   "660-23",
+   "660-25",
+   "664-23",
+   "666-23",
+   "667-22",
+   "668-21",
+   "670-21",
+   "670-22",
+   "675-22",
+   "676-22",
+   "679-23",
+   "680-21",
+   "680-25",
+   "682-22",
+   "683-25",
+   "687-23",
+   "687-25",
+   "689-23",
+   "691-22",
+   "692-21",
+   "698-23",
+   "701-25",
+   "702-25",
+   "704-21",
+   "704-23",
+   "706-21",
+   "706-22",
+   "707-21",
+   "709-25",
+   "711-22",
+   "712-23",
+   "713-22",
+   "714-23",
+   "718-22",
+   "720-22",
+   "725-22",
+   "726-21",
+   "728-22",
+   "732-23",
+   "735-22",
+   "737-22",
+   "738-21",
+   "744-22",
+   "753-21",
+   "759-21",
+   "772-21"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2021\\287_21\\287_21.dwg",
+   "W_Offerte\\Offerte_2025\\446-25\\446-25.dwg"
+  ],
+  "n_file": 495
+ },
+ {
+  "id": "213c7bc7ad30",
+  "intestazione": [
+   "CODICE",
+   "REV.",
+   "DESCRIZIONE",
+   "n°"
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE",
+    "n°"
+   ],
+   [
+    "ASM-0002",
+    "4",
+    "GRUPPO BUSSOLA TR-0036",
+    "1"
+   ],
+   [
+    "ASM-0007",
+    "2",
+    "GRUPPO ALBERO PER TR-0042",
+    "1"
+   ],
+   [
+    "MC-AT-0045",
+    "0",
+    "ANELLO TENUTA VITON 90/120/12",
+    "4"
+   ],
+   [
+    "MC-C-0039",
+    "0",
+    "CUSCINETTO RULLI CONICI 33113",
+    "2"
+   ],
+   [
+    "MC-TR-0101",
+    "0",
+    "GHIERA KM13 M65x2.0",
+    "2"
+   ],
+   [
+    "MC-TR-0102",
+    "0",
+    "ROSETTA DI SICUREZZA MB13 D.65",
+    "1"
+   ],
+   [
+    "TO-AL-0002",
+    "0",
+    "ALBERO COLLEGAMENTO RIDUTTORE D114",
+    "1"
+   ],
+   [
+    "TO-BU-0015",
+    "1",
+    "BUSSOLA PER TR-0036",
+    "1"
+   ],
+   [
+    "TO-FL-0007",
+    "1",
+    "FLANGIA SP.15.0 MOT. VS. TUBO D114",
+    "1"
+   ],
+   [
+    "V-00233",
+    "0",
+    "DADO MEDIO M12 FERRO NERO",
+    "28"
+   ],
+   [
+    "V-00340",
+    "0",
+    "INGRASSATORE M8",
+    "2"
+   ],
+   [
+    "V-00371",
+    "0",
+    "ANELLO SEGER INTERNI D.120 DIN472",
+    "1"
+   ],
+   [
+    "V-00534",
+    "0",
+    "VITE FE NERO M12*50",
+    "10"
+   ],
+   [
+    "V-00535",
+    "0",
+    "RONDELLA M12 FE NERO",
+    "28"
+   ],
+   [
+    "V-00536",
+    "0",
+    "VITE TE FE NERO M12*40",
+    "10"
+   ],
+   [
+    "V-00537",
+    "0",
+    "VITE TE FE NERO M12*45",
+    "8"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2026\\136-26\\136-26.dwg",
+   "W_Offerte\\Offerte_2026\\117-26\\117-26.dwg",
+   "W_Offerte\\Offerte_2026\\490-26\\490-26.dwg",
+   "W_Offerte\\Offerte_2026\\587-26\\587-26.dwg",
+   "W_Offerte\\Offerte_2026\\482-26\\482-26.dwg",
+   "W_Offerte\\Offerte_2026\\509-26\\509-26.dwg",
+   "W_Offerte\\Offerte_2026\\392-26\\392-26.dwg",
+   "W_Offerte\\Offerte_2021\\097_21\\097_21.dwg"
+  ],
+  "offerte": [
+   "097-21",
+   "117-26",
+   "136-26",
+   "392-26",
+   "482-26",
+   "490-26",
+   "509-26",
+   "587-26"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2026\\136-26\\136-26.dwg",
+   "W_Offerte\\Offerte_2021\\097_21\\097_21.dwg"
+  ],
+  "n_file": 8
+ },
+ {
+  "id": "0b22325d73f7",
+  "intestazione": [
+   "CODICE",
+   "REV.",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR2030F",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2224C",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2224F",
+    "0",
+    "4"
+   ],
+   [
+    "FVR2224F",
+    "0",
+    "6"
+   ],
+   [
+    "FVR2224F",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2224F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067B",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067B",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067C",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3067E",
+    "0",
+    "4"
+   ],
+   [
+    "FVR3067F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067G",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067G",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067H",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067H",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3067I",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3067I",
+    "0",
+    "3"
+   ],
+   [
+    "FVR3067J",
+    "0",
+    "1"
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "1"
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "1"
+   ],
+   [
+    "FVR9000AG",
+    "1",
+    "TAPPO TUBO D.90",
+    "1"
+   ],
+   [
+    "FVR9000AP",
+    "1",
+    "FLANGIA SP.10 Di=65,2 De=87",
+    "2"
+   ],
+   [
+    "FVR9000AP",
+    "1",
+    "FLANGIA SP.10 Di=65,2 De=87",
+    "1"
+   ],
+   [
+    "FVR9000AQ",
+    "0",
+    "FLANGIA PER UCF208 - UCF210 Sp.10,00mm",
+    "1"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "RASAMENTO RALLE MOTORIZZAZIONE VASCHE SP.2.0",
+    "1"
+   ],
+   [
+    "FVR9000J",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "FVR9000K",
+    "1",
+    "TAPPO GIUNZIONE  ALBERO D90",
+    "1"
+   ],
+   [
+    "FVR9000M",
+    "0",
+    "BLOCCO BR DE40 DI9 Sp.4.0",
+    "1"
+   ],
+   [
+    "FVR9002HY",
+    "2",
+    "STAFFA PER GU-0006",
+    "4"
+   ],
+   [
+    "FVR9002W",
+    "1",
+    "STAFFA INF SUPPORTO COC VINACCIA",
+    "2"
+   ],
+   [
+    "FVR9002X",
+    "0",
+    "STAFFA SUP SUPPORTO COC",
+    "2"
+   ],
+   [
+    "FVR9003A",
+    "0",
+    "PIASTRA SUPPORTO RUOTA FVR258F",
+    "4"
+   ],
+   [
+    "M-C-12-140-08",
+    "0",
+    "CHIAVETTA 12*140*8.0",
+    "1"
+   ],
+   [
+    "MC-AT-0063",
+    "0",
+    "ANELLO TENUTA 50/70/10 AS NBR",
+    "1"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "MC-S-0054",
+    "0",
+    "SUPPORTO UCF 210 NACHI",
+    "1"
+   ],
+   [
+    "MMEIE2-3.0KW-0001",
+    "0",
+    "MEIE2-3.0KW-PAM100 B5-4P*SIME",
+    "1"
+   ],
+   [
+    "MP-0033",
+    "0",
+    "TAPPO TUBO REGOLABILE 50*50 FILETTO AISI M16",
+    "2"
+   ],
+   [
+    "MP-0036",
+    "0",
+    "PIEDINO ROBO D.80 M16",
+    "2"
+   ],
+   [
+    "MR-FM-NMRV110-112-B5",
+    "0",
+    "FLANGIA ALBERO MOTORE+BUSSOL. PAM112 B5 -NMRV110",
+    "1"
+   ],
+   [
+    "MR-NMRV110-BR",
+    "0",
+    "BRACCIO REAZIONE NMRV110",
+    "1"
+   ],
+   [
+    "MR-NMRV_P110-0007",
+    "0",
+    "RID NMRV_P110-I=50-D=42-B3",
+    "1"
+   ],
+   [
+    "R-MAC50",
+    "0",
+    "ATTACCO MACON 50 INOX304",
+    "1"
+   ],
+   [
+    "R-TMAC50",
+    "0",
+    "TAPPO MACON 50 IN PLASTICA CON GUARNIZIONE",
+    "1"
+   ],
+   [
+    "RU-150-F",
+    "0",
+    "RUOTA D.150 FISSA (1NPA150AFIO",
+    "2"
+   ],
+   [
+    "RU-150-G",
+    "0",
+    "RUOTA D.150 GIREV 1NPA150AGRD",
+    "2"
+   ],
+   [
+    "TO-AL-0005",
+    "2",
+    "ALBERO GIUNZ. COCLEA D.90 CON SUPP.",
+    "1"
+   ],
+   [
+    "TO-AL-0012",
+    "4",
+    "ALBERO RID D42 CON SUPPORTO",
+    "1"
+   ],
+   [
+    "TO-BU-0002",
+    "2",
+    "BUSSOLA GIUNZ. COCLEA D.90 NO SUPP.",
+    "1"
+   ],
+   [
+    "TO-BU-0029",
+    "1",
+    "BUSSOLA PER GIUNZIONE TEFLON CAR.VETRO",
+    "1"
+   ],
+   [
+    "TO-PE-0004",
+    "1",
+    "PERNO BR PER TR-0005",
+    "1"
+   ],
+   [
+    "TRA-PI-0043",
+    "1",
+    "STAFFA GU TEFLON CARICATO VETRO",
+    "1"
+   ],
+   [
+    "TRA-PI-0056",
+    "0",
+    "STAFFA GU TEFLON CARICATO VETRO PER INGRASSATORE",
+    "1"
+   ],
+   [
+    "TRA-PL-0012",
+    "0",
+    "POLIETILENE COCLEA D300 P300 SX",
+    "1"
+   ],
+   [
+    "V-00004",
+    "0",
+    "DADO MEDIO M8 INOX",
+    "4"
+   ],
+   [
+    "V-00005",
+    "0",
+    "DADO MEDIO M10 INOX",
+    "4"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "2"
+   ],
+   [
+    "V-00008",
+    "0",
+    "DADO MEDIO M16 INOX",
+    "4"
+   ],
+   [
+    "V-00047",
+    "0",
+    "RONDELLA PIANA M8 INOX",
+    "5"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "9"
+   ],
+   [
+    "V-00051",
+    "0",
+    "RONDELLA PIANA M16 INOX",
+    "8"
+   ],
+   [
+    "V-00078",
+    "0",
+    "VITE A2-70 TE M8*15 UNI 5739",
+    "1"
+   ],
+   [
+    "V-00080",
+    "0",
+    "VITE A2-70 TE M8*25 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00090",
+    "0",
+    "VITE A2-70 TE M10*20 UNI 5739 (GF)",
+    "1"
+   ],
+   [
+    "V-00091",
+    "0",
+    "VITE A2-70 TE M10*25 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00126",
+    "0",
+    "VITE A2-70 TE M14*110 UNI 5737 (GPF)",
+    "2"
+   ],
+   [
+    "V-00133",
+    "0",
+    "VITE A2-70 TE M16*60 UNI 5737 (GPF)",
+    "4"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2021\\146_21\\COC - Rif. 146_21_R1.dwg",
+   "V_Luca\\Varie\\COC_34_2017.DWG"
+  ],
+  "offerte": [
+   "146-21"
+  ],
+  "visibile_in": [
+   "V_Luca\\Varie\\COC_34_2017.DWG"
+  ],
+  "n_file": 2
+ },
+ {
+  "id": "24bd4e77f7b0",
+  "intestazione": [
+   "CODICE",
+   "REVISIONE",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REVISIONE",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "2"
+   ],
+   [
+    "FVR9000AQ",
+    "0",
+    "FLANGIA PER UCF208 - UCF210 Sp.10,00mm",
+    "1"
+   ],
+   [
+    "MC-AT-0006",
+    "0",
+    "ANELLO TENUTA VITON 50/70/10",
+    "1"
+   ],
+   [
+    "MC-S-0054",
+    "0",
+    "SUPPORTO UCF 210 NACHI",
+    "1"
+   ],
+   [
+    "TO-AL-0065",
+    "2",
+    "ALBERO SUPP. LATO SCARICO TUBO D114",
+    "1"
+   ],
+   [
+    "V-00008",
+    "0",
+    "DADO MEDIO M16 INOX",
+    "4"
+   ],
+   [
+    "V-00051",
+    "0",
+    "RONDELLA PIANA M16 INOX",
+    "8"
+   ],
+   [
+    "V-00133",
+    "0",
+    "VITE A2-70 TE M16*60 UNI 5737 (GPF)",
+    "4"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2025\\374-25\\374-25.dwg",
+   "W_Offerte\\Offerte_2025\\374-25\\374-25-R1.dwg"
+  ],
+  "offerte": [
+   "374-25"
+  ],
+  "visibile_in": [],
+  "n_file": 2
+ },
+ {
+  "id": "c6447db2a260",
+  "intestazione": [
+   "CODICE",
+   "REV.",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR9000BJ",
+    "0",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "3"
+   ],
+   [
+    "FVR9000M",
+    "0",
+    "BLOCCO BR DE40 DI9 Sp.4.0",
+    "1"
+   ],
+   [
+    "FVR9002DU",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "M-C-14-200-09",
+    "0",
+    "CHIAVETTA 14*200*9.0",
+    "1"
+   ],
+   [
+    "MC-AT-0064",
+    "0",
+    "ANELLO TENUTA 70/90/10  AS NBR",
+    "1"
+   ],
+   [
+    "MC-AT-0065",
+    "0",
+    "ANELLO TENUTA 55/80/10  AS NBR",
+    "1"
+   ],
+   [
+    "MC-C-0068",
+    "0",
+    "CUSCINETTO FAG 51111",
+    "1"
+   ],
+   [
+    "MC-S-0054",
+    "0",
+    "SUPPORTO UCF 210 NACHI",
+    "1"
+   ],
+   [
+    "TO-AL-0054",
+    "2",
+    "ALBERO PER TR-0030",
+    "1"
+   ],
+   [
+    "TO-FL-0013",
+    "1",
+    "FLANGIA DE.220 DI.57 SP.50 PER NACHI UCF 210",
+    "1"
+   ],
+   [
+    "TO-PE-0024",
+    "1",
+    "PERNO BR PER TR-0030",
+    "1"
+   ],
+   [
+    "V-00008",
+    "0",
+    "DADO MEDIO M16 INOX",
+    "4"
+   ],
+   [
+    "V-00047",
+    "0",
+    "RONDELLA PIANA M8 INOX",
+    "1"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "1"
+   ],
+   [
+    "V-00051",
+    "0",
+    "RONDELLA PIANA M16 INOX",
+    "8"
+   ],
+   [
+    "V-00078",
+    "0",
+    "VITE A2-70 TE M8*15 UNI 5739",
+    "1"
+   ],
+   [
+    "V-00090",
+    "0",
+    "VITE A2-70 TE M10*20 UNI 5739 (GF)",
+    "1"
+   ],
+   [
+    "V-00137",
+    "0",
+    "VITE A2-70 TE M16*100 UNI 5737 (GPF)",
+    "4"
+   ],
+   [
+    "V-00340",
+    "0",
+    "INGRASSATORE M8",
+    "1"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2024\\231-24\\231-24.dwg"
+  ],
+  "offerte": [
+   "231-24"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "43bd77efdf1a",
+  "intestazione": [
+   "CODICE",
+   "REVISIONE",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REVISIONE",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR9003A",
+    "0",
+    "PIASTRA SUPPORTO RUOTA FVR258F",
+    "2"
+   ],
+   [
+    "FVR9004BI",
+    "0",
+    "DISCO CENTRAGGIO RIDUTTORE NV",
+    "1"
+   ],
+   [
+    "FVR9004A",
+    "1",
+    "PIGNONE Z=9 NVC",
+    "2"
+   ],
+   [
+    "FVR9004AA",
+    "0",
+    "SUPPORTO PALETTA POSTERIORE NV 500",
+    "1"
+   ],
+   [
+    "FVR9004AB",
+    "0",
+    "FISSAGGIO PALETTA GOMMA POSTERIORE NV 500",
+    "1"
+   ],
+   [
+    "TRA-LM-0088",
+    "1",
+    "LAM PROTEZIONE NV 500 TRATTO INCLINATO L=745",
+    "1"
+   ],
+   [
+    "TO-AL-0038",
+    "4",
+    "ALBERO TIRO NV 500",
+    "1"
+   ],
+   [
+    "FVR9004AE",
+    "1",
+    "PARAFANGO NV",
+    "2"
+   ],
+   [
+    "FVR9004AF",
+    "0",
+    "SUPPORTO RUOTA POSTERIORE NV",
+    "2"
+   ],
+   [
+    "FVR9004AG",
+    "0",
+    "SOSTEGNO PARAFANGO NV",
+    "1"
+   ],
+   [
+    "FVR9004AG",
+    "0",
+    "SOSTEGNO PARAFANGO NV",
+    "1"
+   ],
+   [
+    "FVR9004AD",
+    "1",
+    "ORECCHIA TUBO 50x50 MONTANTE CAVALLETTO NV",
+    "2"
+   ],
+   [
+    "FVR9004AC",
+    "1",
+    "ORECCHIA TUBO 50x50 MONTANTE CAVALLETTO NV",
+    "2"
+   ],
+   [
+    "TRA-LM-0165",
+    "1",
+    "BANDELLA LATERALE TRATTO PIANO NV L=1500",
+    "2"
+   ],
+   [
+    "TRA-PR-0001",
+    "0",
+    "SUPPORTO SOTEGNO PROTEZIONI NV",
+    "12"
+   ],
+   [
+    "FVR9004BG",
+    "0",
+    "GANCIO BLOCCAGGIO PROTEZIONI NV",
+    "12"
+   ],
+   [
+    "FVR9004F",
+    "0",
+    "ANELLO PER TUBO RINVIO NV",
+    "2"
+   ],
+   [
+    "FVR9004I",
+    "0",
+    "RINFORZO FIANCO NV",
+    "2"
+   ],
+   [
+    "FVR9004L",
+    "2",
+    "FIANCO DX CURVA NV",
+    "1"
+   ],
+   [
+    "FVR9004M",
+    "0",
+    "BANDELLA FIANCO CURVA NV",
+    "1"
+   ],
+   [
+    "FVR9004M",
+    "0",
+    "BANDELLA FIANCO CURVA NV",
+    "1"
+   ],
+   [
+    "TRA-LM-0065",
+    "1",
+    "LAMIERA SUPERIORE CURVA NV 500",
+    "1"
+   ],
+   [
+    "FVR9004O",
+    "0",
+    "FIANCO RINFORZO",
+    "2"
+   ],
+   [
+    "FVR9004P",
+    "0",
+    "TAPPO FIANCO TRATTO INCLINATO NV",
+    "1"
+   ],
+   [
+    "FVR9004P",
+    "0",
+    "TAPPO FIANCO TRATTO INCLINATO NV",
+    "1"
+   ],
+   [
+    "FVR9004Q",
+    "0",
+    "PIASTRA SUPPORTO ALBERO TIRO NV",
+    "2"
+   ],
+   [
+    "FVR9004R",
+    "1",
+    "STAFFA TIRANTE NV",
+    "2"
+   ],
+   [
+    "FVR9004S",
+    "0",
+    "STAFFA RIDUTTORE NV",
+    "1"
+   ],
+   [
+    "FVR9004T",
+    "0",
+    "STAFFA SUPPORTO ALBERO NV",
+    "1"
+   ],
+   [
+    "FVR9004U",
+    "0",
+    "SQUADRETTA RINFORZO TIRANTE NV",
+    "4"
+   ],
+   [
+    "FVR9004W",
+    "0",
+    "LAMIERA FRONTALE NV 500",
+    "1"
+   ],
+   [
+    "FVR9004X",
+    "0",
+    "LAM POSTERIORE NV 500",
+    "1"
+   ],
+   [
+    "FVR9004Y",
+    "0",
+    "PORTA POSTERIORE NV 500",
+    "1"
+   ],
+   [
+    "FVR9004Z",
+    "0",
+    "COMPENSATORE POSTERIORE NV 500",
+    "1"
+   ],
+   [
+    "M-C-10-140-08",
+    "0",
+    "CHIAVETTA 10*140*8.0",
+    "1"
+   ],
+   [
+    "MC-S-0059",
+    "0",
+    "SUPPORTO UCFL 207 AISI304",
+    "1"
+   ],
+   [
+    "ME-KB4A",
+    "0",
+    "QUADRO ELETTRICO KLINGER BORN 4 AMPERE",
+    "1"
+   ],
+   [
+    "MMEIE2-1.5KW-0008",
+    "0",
+    "ME IE2-1,5 KW-PAM90 B5-4P*SIME",
+    "1"
+   ],
+   [
+    "MP-0025",
+    "0",
+    "TAPPO RETTANGOLARE 100*50 SP. 2-3",
+    "2"
+   ],
+   [
+    "MP-0203",
+    "0",
+    "PALETTA 2TELE SP.4.0 GOMMA NERA 517X212 NV 500",
+    "1"
+   ],
+   [
+    "MR-FM-NMRV090-090-B5",
+    "0",
+    "FLANGIA ALBERO MOTORE+BUSSOL. PAM090 B5 -NMRV090",
+    "1"
+   ],
+   [
+    "MR-NMRV090-FC",
+    "0",
+    "FLANGIA USCITA FC PER NMRV090",
+    "1"
+   ],
+   [
+    "MR-NMRV_P090-0005",
+    "0",
+    "RID NMRV_P090-I=25-D=35-B3",
+    "1"
+   ],
+   [
+    "RU-150-F",
+    "0",
+    "RUOTA D.150 FISSA (1NPA150AFIO",
+    "2"
+   ],
+   [
+    "RU-150-G",
+    "0",
+    "RUOTA D.150 GIREV 1NPA150AGRD",
+    "2"
+   ],
+   [
+    "TFV9004A",
+    "1",
+    "MONTANTE CAVALLETTO NV TRATTO INCLINATO 4000",
+    "2"
+   ],
+   [
+    "TFV9004B",
+    "1",
+    "TIRANTE CAVALLETTO NV TRATTO INCLINATO 4000",
+    "2"
+   ],
+   [
+    "FVR9003AL",
+    "2",
+    "STAFFA QUADRO ELETTRICO NU",
+    "1"
+   ],
+   [
+    "TRA-BF-0013",
+    "0",
+    "PRIGIONIERO M6 L=15",
+    "3"
+   ],
+   [
+    "TRA-BF-0014",
+    "0",
+    "BARRA FILETTATA M12 L=180",
+    "2"
+   ],
+   [
+    "TRA-LM-0203",
+    "0",
+    "LAM PROTEZIONE NV 500 L=1293",
+    "1"
+   ],
+   [
+    "TRA-LM-0054",
+    "0",
+    "GUIDA CATENA NV",
+    "2"
+   ],
+   [
+    "TRA-LM-0062",
+    "0",
+    "TRAVERSO NV 500",
+    "8"
+   ],
+   [
+    "TRA-LM-0064",
+    "2",
+    "PALETTA CATENA NV 500",
+    "2"
+   ],
+   [
+    "TRA-LM-0066",
+    "1",
+    "LAMIERA INFERIORE CURVA NV 500",
+    "1"
+   ],
+   [
+    "FVR9004N",
+    "2",
+    "FIANCO SX CURVA NV",
+    "1"
+   ],
+   [
+    "FVR9004AK",
+    "1",
+    "DIMA ORECCHIA MONTANTE NV",
+    "1"
+   ],
+   [
+    "TRA-LM-0167",
+    "0",
+    "LAM FONDO NV 500 L=1500",
+    "1"
+   ],
+   [
+    "FVR9004AJ",
+    "1",
+    "DIMA ORECCHIA TIRANTE NV",
+    "1"
+   ],
+   [
+    "TRA-TU-0206",
+    "0",
+    "RINFORZO NV 500",
+    "2"
+   ],
+   [
+    "TRA-LM-0085",
+    "1",
+    "BANDELLA LATERALE TRATTO INCLINATO NV L=3000",
+    "1"
+   ],
+   [
+    "TRA-LM-0086",
+    "0",
+    "LAM FONDO NV 500 TRATTO INCLINATO L=3000",
+    "1"
+   ],
+   [
+    "TRA-LM-0087",
+    "0",
+    "LAM PROTEZIONE NV 500 TRATTO INCLINATO L=3000",
+    "1"
+   ],
+   [
+    "TRA-LM-0085",
+    "1",
+    "BANDELLA LATERALE TRATTO INCLINATO NV L=3000",
+    "1"
+   ],
+   [
+    "TRA-PI-0016",
+    "0",
+    "GUIDA CATENA NV",
+    "2"
+   ],
+   [
+    "TRA-PI-0017",
+    "0",
+    "GUIDA CATENA",
+    "2"
+   ],
+   [
+    "TRA-TU-0046",
+    "0",
+    "TUBO RINVIO NV 500",
+    "1"
+   ],
+   [
+    "TRA-TU-0078",
+    "0",
+    "TRAVERSO CAVALLETTO NV 500",
+    "1"
+   ],
+   [
+    "TRA-TU-0079",
+    "0",
+    "TRAVERSO CAVALLETTO NV 500",
+    "1"
+   ],
+   [
+    "TRA-TU-0080",
+    "0",
+    "TUBO PASSACAVI NV L=4000",
+    "1"
+   ],
+   [
+    "V-00003",
+    "0",
+    "DADO MEDIO M6 INOX",
+    "9"
+   ],
+   [
+    "V-00004",
+    "0",
+    "DADO MEDIO M8 INOX",
+    "6"
+   ],
+   [
+    "V-00005",
+    "0",
+    "DADO MEDIO M10 INOX",
+    "20"
+   ],
+   [
+    "V-00006",
+    "0",
+    "DADO MEDIO M12 INOX",
+    "8"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "2"
+   ],
+   [
+    "V-00014",
+    "0",
+    "DADO MEDIO M10 INOX AUTOBLOCCANTE",
+    "6"
+   ],
+   [
+    "V-00046",
+    "0",
+    "RONDELLA PIANA M6 INOX",
+    "9"
+   ],
+   [
+    "V-00047",
+    "0",
+    "RONDELLA PIANA M8 INOX",
+    "4"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "24"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "8"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "2"
+   ],
+   [
+    "V-00065",
+    "0",
+    "VITE A2-70 TE M6*10  UNI 5739 (GF)",
+    "3"
+   ],
+   [
+    "V-00066",
+    "0",
+    "VITE A2-70 TE M6*15 UNI 5739",
+    "3"
+   ],
+   [
+    "V-00078",
+    "0",
+    "VITE A2-70 TE M8*15 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00080",
+    "0",
+    "VITE A2-70 TE M8*25 UNI 5739",
+    "18"
+   ],
+   [
+    "V-00090",
+    "0",
+    "VITE A2-70 TE M10*20 UNI 5739 (GF)",
+    "8"
+   ],
+   [
+    "V-00093",
+    "0",
+    "VITE A2-70 TE M10*35 UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00094",
+    "0",
+    "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "8"
+   ],
+   [
+    "V-00097",
+    "0",
+    "VITE A2-70 TE M10*60 UNI 5739 (GPF)",
+    "2"
+   ],
+   [
+    "V-00098",
+    "0",
+    "VITE A2-70 TE M10*70 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00119",
+    "0",
+    "VITE A2-70 TE M14*40 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00183",
+    "0",
+    "INSERTO ESAG. INOX M8 TESTA RI",
+    "18"
+   ],
+   [
+    "V-00184",
+    "0",
+    "RONDELLA M8 INOX FASCIA LARGA",
+    "12"
+   ],
+   [
+    "V-00354",
+    "0",
+    "VITE A2-70 TE M8*15 FLANGIATA",
+    "14"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2021\\003_21\\NVC_15_40_500.dwg"
+  ],
+  "offerte": [
+   "003-21"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "8214e6fda152",
+  "intestazione": [
+   "Passerella esistente"
+  ],
+  "righe": [
+   [
+    "Passerella esistente"
+   ],
+   [
+    "Nuova passerella"
+   ],
+   [
+    "Passerella esistente"
+   ],
+   [
+    "Nuova passerella"
+   ],
+   [
+    "Scala a chiocciola da spostare"
+   ],
+   [
+    "Ancoraggio alla colonna"
+   ],
+   [
+    "Passerella esistente"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2021\\236_21\\R2\\Mori nastro carico willmes 05_5_2021.dwg"
+  ],
+  "offerte": [
+   "236-21"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2021\\236_21\\R2\\Mori nastro carico willmes 05_5_2021.dwg"
+  ],
+  "n_file": 1
+ },
+ {
+  "id": "6a3e7d711f88",
+  "intestazione": [
+   "N°P"
+  ],
+  "righe": [
+   [
+    "N°P"
+   ],
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE"
+   ],
+   [
+    "z."
+   ],
+   [
+    "FVR2610J",
+    "0",
+    "6"
+   ],
+   [
+    "FVR2615A",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615B",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615C",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615D",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615E",
+    "1",
+    "1"
+   ],
+   [
+    "FVR2615F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615G",
+    "0",
+    "4"
+   ],
+   [
+    "FVR2615H",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615I",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615J",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615K",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615L",
+    "0",
+    "4"
+   ],
+   [
+    "FVR2615M",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615N",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615O",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615P",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615Q",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615R",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615S",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615T",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615U",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615V",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615W",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2615X",
+    "0",
+    "8"
+   ],
+   [
+    "FVR2615Y",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2615Z",
+    "0",
+    "1"
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "6"
+   ],
+   [
+    "FVR9000AB",
+    "1",
+    "TAPPO TUBO D.114",
+    "1"
+   ],
+   [
+    "FVR9000AG",
+    "1",
+    "TAPPO TUBO D.90",
+    "1"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "RASAMENTO RALLE MOTORIZZAZIONE VASCHE SP.2.0",
+    "1"
+   ],
+   [
+    "FVR9001AN",
+    "0",
+    "LAMIERA PARASPRUZZI VS.",
+    "1"
+   ],
+   [
+    "FVR9001AO",
+    "1",
+    "STAFFA CILINDRO CHIUSINO VS.",
+    "2"
+   ],
+   [
+    "FVR9001AP",
+    "1",
+    "STAFFA CILINDRO CHIUSINO VS.",
+    "2"
+   ],
+   [
+    "FVR9001AQ",
+    "0",
+    "SEMIFLANGIA GUARN CHIUSINO T500",
+    "2"
+   ],
+   [
+    "FVR9001BN",
+    "0",
+    "STAFFA CHIUSINO VS",
+    "2"
+   ],
+   [
+    "FVR9001I",
+    "0",
+    "STAFFA SUPPORTO POMPA VS.",
+    "1"
+   ],
+   [
+    "FVR9002AE",
+    "1",
+    "TAPPO TUBO 100x50",
+    "2"
+   ],
+   [
+    "FVR9002AQ",
+    "1",
+    "TAPPO TUBO 50x50",
+    "2"
+   ],
+   [
+    "FVR9002EQ",
+    "2",
+    "ORECCHIA COC TELAIO TUBO 50x50",
+    "2"
+   ],
+   [
+    "FVR9002HW",
+    "0",
+    "STAFFA CAVALLETTI 50x50",
+    "4"
+   ],
+   [
+    "FVR9002Q",
+    "0",
+    "STAFFA FISS CAV A TERRA",
+    "2"
+   ],
+   [
+    "K-CA5580",
+    "0",
+    "CHIUSINO VASCA - COPERCHIO T/500",
+    "1"
+   ],
+   [
+    "K-GZ-18P",
+    "0",
+    "CHIUSINO VASCA - GUARNIZIONE T/500",
+    "1"
+   ],
+   [
+    "K-TLA5M61",
+    "0",
+    "CHIUSINO VASCA - FONDO MOD. IDRAULICO T/500",
+    "1"
+   ],
+   [
+    "M-C-14-200-09",
+    "0",
+    "CHIAVETTA 14*200*9.0",
+    "1"
+   ],
+   [
+    "MC-AT-0001",
+    "0",
+    "ANELLO TENUTA VITON 65/90/10",
+    "2"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "MC-I-0005",
+    "0",
+    "POMPA MANU 25cc  2 lt SERB  +",
+    "1"
+   ],
+   [
+    "MC-I-0014",
+    "0",
+    "NIPLES 1/4\" - 1/4\"",
+    "2"
+   ],
+   [
+    "MC-I-0034",
+    "1",
+    "CILINDRO IDR  ALESAGGIO 60  STELO 30  CORSA 150",
+    "1"
+   ],
+   [
+    "MME-4.0KW-0002",
+    "0",
+    "ME 4.0KW-PAM112 B5-4P",
+    "1"
+   ],
+   [
+    "MP-0097",
+    "0",
+    "GUARNIZ. MOT. VASCHE 2012",
+    "1"
+   ],
+   [
+    "MR-B103-0002",
+    "0",
+    "RID B103SC-I=53.02-PAM112 B5-B3",
+    "1"
+   ],
+   [
+    "MR-B103-FB",
+    "0",
+    "FLANGIA USCITA FB PER B103",
+    "1"
+   ],
+   [
+    "MV-SF050-0001",
+    "0",
+    "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5",
+    "1"
+   ],
+   [
+    "R-C90°-70-020",
+    "0",
+    "CURVA 90° SP. 2,0 D 70 INOX304",
+    "2"
+   ],
+   [
+    "R-MAC70",
+    "0",
+    "ATTACCO MACON 70 INOX304",
+    "1"
+   ],
+   [
+    "R-T2-1/2",
+    "0",
+    "TRONCHETTO 2\" 1/2\" INOX 304",
+    "2"
+   ],
+   [
+    "R-V-S-2-1/2-AISI304",
+    "0",
+    "VALVOLA SFERA 2 1/2\"  AISI304",
+    "1"
+   ],
+   [
+    "TO-AL-0003",
+    "0",
+    "ALBERO GIUNZ. COCLEA D114 NO SUPP.",
+    "1"
+   ],
+   [
+    "TO-AL-0082",
+    "0",
+    "ALBERO VS. ø50 L=460 * SCARICO DI TESTA",
+    "1"
+   ],
+   [
+    "TO-BU-0001",
+    "3",
+    "BUSSOLA GIUNZ COCLEA ø114",
+    "1"
+   ],
+   [
+    "BUSSOLA ARRESTO RIDUTTORE SCARICO DI TESTA"
+   ],
+   [
+    "TO-BU-0028",
+    "0",
+    "1"
+   ],
+   [
+    "D.50"
+   ],
+   [
+    "TO-FL-0004",
+    "0",
+    "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "1"
+   ],
+   [
+    "TO-PE-0001",
+    "1",
+    "PERNO ø20  L.140 AISI304 PORTA IDR.",
+    "1"
+   ],
+   [
+    "TO-PE-0002",
+    "1",
+    "PERNO ø20  L.155 PORTA IDR.",
+    "1"
+   ],
+   [
+    "TRA-LM-0005",
+    "0",
+    "PIASTRA SP.3 PER FVR9002K",
+    "4"
+   ],
+   [
+    "TRA-LM-0012",
+    "0",
+    "LAM SUP TUNNEL VS D400",
+    "1"
+   ],
+   [
+    "TRA-LM-0013",
+    "0",
+    "BANDELLA PARASPRUZZI VASCHE D400",
+    "2"
+   ],
+   [
+    "TRA-PL-0005",
+    "0",
+    "POLIETILENE COCLEA D400 P400 SX",
+    "2"
+   ],
+   [
+    "TRA-TU-0091",
+    "1",
+    "TUBO POSTERIORE CIL. IDR. CHIUSINO VASCA",
+    "1"
+   ],
+   [
+    "TRA-TU-0092",
+    "1",
+    "TUBO ANTERIORE CIL. IDR. CHIUSINO VASCA",
+    "1"
+   ],
+   [
+    "TRA-TU-0118",
+    "0",
+    "TUBO PER VITE M12 L=50",
+    "6"
+   ],
+   [
+    "V-00005",
+    "0",
+    "DADO MEDIO M10 INOX",
+    "5"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "4"
+   ],
+   [
+    "V-00015",
+    "0",
+    "DADO MEDIO M12 INOX AUTOBLOCCANTE",
+    "4"
+   ],
+   [
+    "V-00018",
+    "0",
+    "DADO MEDIO M18 INOX AUTOBLOCCANTE",
+    "2"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "4"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "4"
+   ],
+   [
+    "V-00091",
+    "0",
+    "VITE A2-70 TE M10*25 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00101",
+    "0",
+    "VITE A2-70 TE M10*100 UNI 5739",
+    "1"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00122",
+    "0",
+    "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "4"
+   ],
+   [
+    "V-00208",
+    "0",
+    "VITE A2-70 TE M18*140 UNI 5737",
+    "2"
+   ],
+   [
+    "V-00323",
+    "0",
+    "SEGER PER ESTERNI D.20 INOX",
+    "4"
+   ],
+   [
+    "VS_06_2017_TELAI"
+   ],
+   [
+    "0",
+    "1"
+   ],
+   [
+    "O"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2026\\589-26\\VS_06_2017.DWG"
+  ],
+  "offerte": [
+   "589-26"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2026\\589-26\\VS_06_2017.DWG"
+  ],
+  "n_file": 1
+ },
+ {
+  "id": "fd43cdae5f15",
+  "intestazione": [
+   "POS",
+   "CODICE",
+   "DESCRIZIONE",
+   "MATERIALE",
+   "QTA'"
+  ],
+  "righe": [
+   [
+    "POS",
+    "CODICE",
+    "DESCRIZIONE",
+    "MATERIALE",
+    "QTA'"
+   ],
+   [
+    "1",
+    "N_PLGROXH500KW2_TS_F65",
+    "Pompa Albero Nudo - TS - Flangia DN 65",
+    "Ghisa - C 45 - NBR",
+    "1"
+   ],
+   [
+    "2",
+    "3635-L050-C23",
+    "Base  132Ma B3    H839   520 x 563 x 600",
+    "1"
+   ],
+   [
+    "3",
+    "8013-P132MaB3",
+    "Motore Elettrico Piedini 132Ma  B3  L 402",
+    "Commercio",
+    "1"
+   ],
+   [
+    "4",
+    "2750-L050-K01",
+    "KIT Trasm Pulegge Cinghie 315/90 3XPB 1500  d28 d38",
+    "Ghisa + Acciaio + Gomma",
+    "1"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2022\\304_22\\Progetto Bassano Agricola 2022 (19-05-2022)\\Pompa Bellin (2 versioni)\\N_PLGROXH500KW2_TS_F65_Dp315dp90_3XPB1500H358_132MaB3_B.DWG"
+  ],
+  "offerte": [
+   "358-13"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2022\\304_22\\Progetto Bassano Agricola 2022 (19-05-2022)\\Pompa Bellin (2 versioni)\\N_PLGROXH500KW2_TS_F65_Dp315dp90_3XPB1500H358_132MaB3_B.DWG"
+  ],
+  "n_file": 1
+ },
+ {
+  "id": "df721614caf9",
+  "intestazione": [
+   "CODICE",
+   "DESCRIZIONE"
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "DESCRIZIONE"
+   ],
+   [
+    "REV.",
+    "N°Pz."
+   ],
+   [
+    "POMPA MAN.IDR.PAM-T25-PAM0142500 (CONTARINI) * 3L",
+    "1"
+   ],
+   [
+    "FVR2659A",
+    "3",
+    "DISCO TAMBURO TIRO NU D.219",
+    "1"
+   ],
+   [
+    "FVR2659K",
+    "1",
+    "1"
+   ],
+   [
+    "FVR2659L",
+    "3",
+    "DISCO TAMBURO TIRO NU",
+    "1"
+   ],
+   [
+    "FVR2659W",
+    "0",
+    "DISCO TAMBURO TIRO NU",
+    "1"
+   ],
+   [
+    "FVR2659Z",
+    "0",
+    "DISCO TAMBURO TIRO NU D.219",
+    "1"
+   ],
+   [
+    "FVR3352C",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3735F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4023D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR4023E",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4023F",
+    "0",
+    "FRONTALE NU500",
+    "1"
+   ],
+   [
+    "FVR4023K",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4356A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4356B",
+    "0",
+    "STAFFA TIRANTE SUPPORTO RID * SGANCIO RAPIDO",
+    "4"
+   ],
+   [
+    "FVR4356C",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4356D",
+    "1",
+    "LAM POS TRAMOGGIA STANDARD 500",
+    "1"
+   ],
+   [
+    "FVR4356E",
+    "1",
+    "LAM LATERALE TRAMOGGIA NU",
+    "2"
+   ],
+   [
+    "FVR4356F",
+    "1",
+    "LAM ANGOLO TRAMOGGIA NU",
+    "2"
+   ],
+   [
+    "FVR4356G",
+    "2",
+    "1"
+   ],
+   [
+    "FVR4356H",
+    "1",
+    "2"
+   ],
+   [
+    "FVR4356I",
+    "2",
+    "1"
+   ],
+   [
+    "FVR4356M",
+    "1",
+    "2"
+   ],
+   [
+    "FVR4356N",
+    "0",
+    "2"
+   ],
+   [
+    "FVR4356O",
+    "1",
+    "1"
+   ],
+   [
+    "FVR4356P",
+    "1",
+    "1"
+   ],
+   [
+    "FVR4356Q",
+    "1",
+    "1"
+   ],
+   [
+    "FVR4356R",
+    "0",
+    "1"
+   ],
+   [
+    "FVR4356S",
+    "0",
+    "2"
+   ],
+   [
+    "FVR9003A",
+    "0",
+    "PIASTRA SUPPORTO RUOTA FVR258F",
+    "4"
+   ],
+   [
+    "FVR9003AA",
+    "1",
+    "DISCHETTO BR NU",
+    "1"
+   ],
+   [
+    "FVR9003AP",
+    "0",
+    "LAM POSTERIORE SUPPORTO TAPPETO 500",
+    "1"
+   ],
+   [
+    "FVR9003AQ",
+    "0",
+    "RASCHIATORE NU500",
+    "1"
+   ],
+   [
+    "FVR9003AT",
+    "0",
+    "LAM ANTERIORE SUPPORTO TAPPETO 500",
+    "1"
+   ],
+   [
+    "FVR9003AV",
+    "0",
+    "LAM BLOCCAGGIO PALETTA TRAMOGGIA NU500",
+    "1"
+   ],
+   [
+    "FVR9003BW",
+    "0",
+    "LEVA SGANCIO RAPIDO TAMBURO NU",
+    "2"
+   ],
+   [
+    "FVR9003BX",
+    "0",
+    "SPESSORE LEVA SGANCIO RAPIDO NU",
+    "2"
+   ],
+   [
+    "FVR9003BY",
+    "1",
+    "BRACCETTO SGANCIO RAPIDO NU",
+    "4"
+   ],
+   [
+    "FVR9003BZ",
+    "0",
+    "SPESSORE LEVA SGANCIO RAPIDO NU",
+    "4"
+   ],
+   [
+    "FVR9003CQ",
+    "1",
+    "STAFFA CIL. IRD. NU",
+    "1"
+   ],
+   [
+    "FVR9003CR",
+    "0",
+    "STAFFA FISSAGGIO PISTONE SU NASTRO",
+    "2"
+   ],
+   [
+    "FVR9003CU",
+    "0",
+    "STAFFA FISSAGGIO RASCHIATORE NU",
+    "1"
+   ],
+   [
+    "FVR9003DD",
+    "0",
+    "STAFFA TIRANTE ANTERIORE NU",
+    "2"
+   ],
+   [
+    "FVR9003DJ",
+    "1",
+    "STAFFA FISSAGGIO TRAVERSO CAVALLETTO GRANDE NU",
+    "2"
+   ],
+   [
+    "FVR9003DK",
+    "0",
+    "STAFFA INFERIORE CIL.IDR. CAV. GRANDE NU",
+    "2"
+   ],
+   [
+    "FVR9003ET",
+    "0",
+    "PIASTRA FISSAGGIO LONGARONE CAVALLETTO NU 120",
+    "2"
+   ],
+   [
+    "FVR9003EU",
+    "0",
+    "STAFFA POMPA NU",
+    "1"
+   ],
+   [
+    "FVR9003EW",
+    "0",
+    "COPERCHIO FINESTRA LAVAGGIO NU",
+    "2"
+   ],
+   [
+    "FVR9003I",
+    "2",
+    "STAFFA FISSAGGIO POSTOSTERIORE NU CAVALLETTO",
+    "1"
+   ],
+   [
+    "FVR9005AM",
+    "0",
+    "TAPPO TUBO 50x30",
+    "18"
+   ],
+   [
+    "M-C-10-140-08",
+    "0",
+    "CHIAVETTA 10*140*8.0",
+    "1"
+   ],
+   [
+    "MC-1123",
+    "0",
+    "PISTONCINO A MOLLA  GN 617-6-AK-NI",
+    "1"
+   ],
+   [
+    "MC-I-0014",
+    "0",
+    "NIPLES 1/4\" - 1/4\"",
+    "2"
+   ],
+   [
+    "MC-I-0048",
+    "0",
+    "REGOLATORE DI FLUSSO UNIDIREZIONALE 1/4\"",
+    "1"
+   ],
+   [
+    "MC-I-0053",
+    "0",
+    "PROLUNGA GAS M/F 1/4 1/4",
+    "1"
+   ],
+   [
+    "MC-I-0104",
+    "0",
+    "CURVA 90°  F 1/4\"  F 1/4\"",
+    "1"
+   ],
+   [
+    "MC-S-0028",
+    "0",
+    "SUPPORTO CHIUSO UCF 208 C STAGNO CON PARAOLIO",
+    "1"
+   ],
+   [
+    "MC-S-0057",
+    "0",
+    "SUPPORTO CHIUSO UCFL 207 C",
+    "2"
+   ],
+   [
+    "MC-S-0064",
+    "0",
+    "SUPPORTO APERTO UCF 208 C STAG",
+    "1"
+   ],
+   [
+    "MC-T-0968",
+    "0",
+    "TAPPETO PVC BLU 500X16750",
+    "1"
+   ],
+   [
+    "ME-INV-0022",
+    "0",
+    "INVERTER 4.0KW (MOTOVARIO) 400V",
+    "1"
+   ],
+   [
+    "MMEIE3-3.0KW-0002",
+    "0",
+    "MEIE3-3.0KW-PAM100 B5-4P",
+    "1"
+   ],
+   [
+    "MP-0121",
+    "0",
+    "PALETTA GOMMA TRAMOGGIA NU500",
+    "1"
+   ],
+   [
+    "MP-0810",
+    "0",
+    "GUARNIZIONE IN GOMMA ALIMENTARE PER LAVAGGIO NU",
+    "2"
+   ],
+   [
+    "MR-FM-NMRV090-100-B5",
+    "0",
+    "FLANGIA ALBERO MOTORE+BUSSOL. PAM100 B5 -NMRV090",
+    "1"
+   ],
+   [
+    "MR-NMRV_P090-0021",
+    "0",
+    "RID NMRV_P090-I=30-D=35-B3",
+    "1"
+   ],
+   [
+    "MR-NMRV090-BR",
+    "0",
+    "BRACCIO REAZIONE NMRV090",
+    "1"
+   ],
+   [
+    "PAM0142500",
+    "0",
+    "POMPA MAN.IDR.PAM-T25-PAM0142500 (CONTARINI) * 3L",
+    "1"
+   ],
+   [
+    "PAM0290000",
+    "0",
+    "POMPA MAN.IDR.PAM-T25-PAM0142500 (CONTARINI) * 3L",
+    "1"
+   ],
+   [
+    "R-DN50F-SS",
+    "0",
+    "RACCORDO DIN 50 FEMMINA A SALDARE SOTTILE INOX304",
+    "1"
+   ],
+   [
+    "R-DN80F-SS",
+    "0",
+    "RACCORDO DN 80 FEMMINA A SALDARE SOTTILE INOX304",
+    "2"
+   ],
+   [
+    "R-DN80M-SS",
+    "0",
+    "RACCORDO DN 80 MASCHIO A SALDARE SOTTILE INOX304",
+    "1"
+   ],
+   [
+    "R-GCDIN80",
+    "0",
+    "GIRELLA CIECA DN 80 INOX304",
+    "1"
+   ],
+   [
+    "R-GDIN80",
+    "0",
+    "GIRELLA DIN 80 INOX304",
+    "1"
+   ],
+   [
+    "R-GR-DN80",
+    "0",
+    "GUARNIZIONE RACCORDO DN80",
+    "2"
+   ],
+   [
+    "R-RID-CON-ECC-85-52",
+    "0",
+    "RID. CONICA ECCENTRICA AISI304 85-52 SP. 2.0 (*)",
+    "1"
+   ],
+   [
+    "RU-160-G",
+    "0",
+    "RUOTA D.160 GIR. CARICHI PESANTI",
+    "4"
+   ],
+   [
+    "TO-BU-0032",
+    "0",
+    "BUSSOLA CAVALLETTO NU",
+    "2"
+   ],
+   [
+    "TO-PE-0018",
+    "1",
+    "PERNO BR NU",
+    "1"
+   ],
+   [
+    "TO-PE-0049",
+    "0",
+    "PERNO ø20  L.229 CAVALLETTO NU",
+    "2"
+   ],
+   [
+    "TRA-BF-0012",
+    "0",
+    "BARRA FILETTATA M12 L=200",
+    "2"
+   ],
+   [
+    "TRA-PL-0007",
+    "1",
+    "RASCHIATORE NU500",
+    "1"
+   ],
+   [
+    "TRA-TO-0008",
+    "0",
+    "PROTEZIONE SCARICO MOSTO NU",
+    "2"
+   ],
+   [
+    "TRA-TU-0155",
+    "0",
+    "TUBO FISSAGGIO CIL.IDR. NU",
+    "2"
+   ],
+   [
+    "TRA-TU-0221",
+    "0",
+    "TUBO SCARICO MOSTO NU",
+    "2"
+   ],
+   [
+    "V-00003",
+    "0",
+    "DADO MEDIO M6 INOX",
+    "7"
+   ],
+   [
+    "V-00013",
+    "0",
+    "DADO MEDIO M8 INOX AUTOBLOCCANTE",
+    "6"
+   ],
+   [
+    "V-00015",
+    "0",
+    "DADO MEDIO M12 INOX AUTOBLOCCANTE",
+    "2"
+   ],
+   [
+    "V-00046",
+    "0",
+    "RONDELLA PIANA M6 INOX",
+    "7"
+   ],
+   [
+    "V-00065",
+    "0",
+    "VITE A2-70 TE M6*10  UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00066",
+    "0",
+    "VITE A2-70 TE M6*15 UNI 5739",
+    "3"
+   ],
+   [
+    "V-00067",
+    "0",
+    "VITE A2-70 TE M6*20 UNI 5739",
+    "4"
+   ],
+   [
+    "V-00082",
+    "0",
+    "VITE A2-70 TE M8*35 UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00083",
+    "0",
+    "VITE A2-70 TE M8*40 UNI 5739 (GF)",
+    "4"
+   ],
+   [
+    "V-00084",
+    "0",
+    "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00089",
+    "0",
+    "VITE A2-70 TE M10*15 UNI 5739",
+    "16"
+   ],
+   [
+    "V-00099",
+    "0",
+    "VITE A2-70 TE M10*80 UNI 5739",
+    "2"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00112",
+    "0",
+    "VITE A2-70 TE M12*80 UNI 5737 (GF)",
+    "8"
+   ],
+   [
+    "V-00118",
+    "0",
+    "VITE A2-70 TE M14*35 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00228",
+    "0",
+    "INSERTO ESAG. INOX M6 TESTA RID",
+    "4"
+   ],
+   [
+    "V-00334",
+    "0",
+    "DADO MEDIO M8 INOX FLANGIATO",
+    "6"
+   ],
+   [
+    "V-00354",
+    "0",
+    "VITE A2-70 TE M8*15 FLANGIATA",
+    "6"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2025\\535-25\\OFF_535_25-NU.DWG"
+  ],
+  "offerte": [
+   "535-25"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "f3c002ffd516",
+  "intestazione": [
+   "CODICE",
+   "DESCRIZIONE"
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "DESCRIZIONE"
+   ],
+   [
+    "REV.",
+    "N°Pz."
+   ],
+   [
+    "FVR2842D",
+    "0",
+    "4"
+   ],
+   [
+    "FVR2842G",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3081E",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3081F",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3202V",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3222A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3222B",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3222C",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3222D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3222E",
+    "0",
+    "6"
+   ],
+   [
+    "FVR3222F",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3222G",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3222H",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3222J",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3222K",
+    "0",
+    "2"
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "6"
+   ],
+   [
+    "FVR9000AB",
+    "1",
+    "TAPPO TUBO D.114",
+    "1"
+   ],
+   [
+    "FVR9000AG",
+    "1",
+    "TAPPO TUBO D.90",
+    "1"
+   ],
+   [
+    "FVR9000AQ",
+    "0",
+    "FLANGIA PER UCF208 - UCF210 Sp.10,00mm",
+    "1"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "RASAMENTO RALLE MOTORIZZAZIONE VASCHE SP.2.0",
+    "1"
+   ],
+   [
+    "FVR9000M",
+    "0",
+    "BLOCCO BR DE40 DI9 Sp.4.0",
+    "1"
+   ],
+   [
+    "FVR9001R",
+    "0",
+    "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "2"
+   ],
+   [
+    "FVR9002DU",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "FVR9002HP",
+    "0",
+    "PIASTRA GIUNZIONE TEFLON PER COCLEE",
+    "4"
+   ],
+   [
+    "M-C-14-200-09",
+    "0",
+    "CHIAVETTA 14*200*9.0",
+    "1"
+   ],
+   [
+    "MC-0740",
+    "0",
+    "TAPPO TUBO REGOLABILE 50x50 IN AISI304  PI 17510",
+    "6"
+   ],
+   [
+    "MC-0766",
+    "0",
+    "PIEDINO BASE STAMPATA M16 (Cod.15700)",
+    "6"
+   ],
+   [
+    "MC-AT-0063",
+    "0",
+    "ANELLO TENUTA 50/70/10 AS NBR",
+    "1"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "MC-S-0054",
+    "0",
+    "SUPPORTO UCF 210 NACHI",
+    "1"
+   ],
+   [
+    "ME-0001",
+    "0",
+    "SENSORE FINE CORSA (ART.FR692-D2)",
+    "2"
+   ],
+   [
+    "MMEIE2-4.0KW-0005",
+    "0",
+    "MEIE2-4.0KW-PAM112 B5-4P*SIME",
+    "1"
+   ],
+   [
+    "MR-B103-0002",
+    "0",
+    "RID B103SC-I=53.02-PAM112 B5-B3",
+    "1"
+   ],
+   [
+    "MR-B103-BR",
+    "0",
+    "BRACCIO REAZIONE B103",
+    "1"
+   ],
+   [
+    "TO-AL-0035",
+    "2",
+    "ALBERO RID. D50 CON SUPPORTO E RALLA",
+    "1"
+   ],
+   [
+    "TO-AL-0060",
+    "3",
+    "ALBERO GIUNZ COCLEA ø114 TEFLON CARIC.VETRO",
+    "1"
+   ],
+   [
+    "TO-BU-0001",
+    "3",
+    "BUSSOLA GIUNZ COCLEA ø114",
+    "1"
+   ],
+   [
+    "TO-BU-0017",
+    "3",
+    "BUSSOLA PER GIUNZIONE TEFLON CAR.VETRO",
+    "1"
+   ],
+   [
+    "TO-PE-0004",
+    "1",
+    "PERNO BR PER TR-0005",
+    "1"
+   ],
+   [
+    "TRA-LM-0023",
+    "0",
+    "CULLA  COC \"V\" D400 L2500",
+    "1"
+   ],
+   [
+    "TRA-LM-0024",
+    "0",
+    "CULLA  COC \"V\" D400 L3000",
+    "1"
+   ],
+   [
+    "TRA-PI-0038",
+    "0",
+    "STAFFA GU TEFLON CARICATO VETRO",
+    "1"
+   ],
+   [
+    "STAFFA GU TEFLON CARICATO VETRO PER"
+   ],
+   [
+    "TRA-PI-0057",
+    "0",
+    "1"
+   ],
+   [
+    "INGRASSATORE"
+   ],
+   [
+    "TRA-PL-0005",
+    "1",
+    "POLIETILENE COCLEA D400 P400 SX",
+    "3"
+   ],
+   [
+    "1^FVR00004771",
+    "SENSORE FINE CORSA (ART.FR692-D2)",
+    "2"
+   ],
+   [
+    "2^FVR00004771",
+    "SENSORE FINE CORSA (ART.FR692-D2)",
+    "2"
+   ],
+   [
+    "COC_23_2018-T2",
+    "0",
+    "2"
+   ],
+   [
+    "COC_23_2018-T1",
+    "0",
+    "2"
+   ],
+   [
+    "COC_23_2018-"
+   ],
+   [
+    "0",
+    "2"
+   ],
+   [
+    "PORTA_01"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2025\\535-25\\OFF_535_25-COC_01.DWG"
+  ],
+  "offerte": [
+   "535-25"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "a29dc4026132",
+  "intestazione": [
+   "N°P"
+  ],
+  "righe": [
+   [
+    "N°P"
+   ],
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE"
+   ],
+   [
+    "z."
+   ],
+   [
+    "FVR2610A",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610B",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610C",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610D",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610E",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610G",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610H",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610I",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610J",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610K",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610L",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610M",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610N",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610O",
+    "0",
+    "4"
+   ],
+   [
+    "FVR2610P",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610Q",
+    "0",
+    "1"
+   ],
+   [
+    "FVR2610S",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610T",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610U",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610V",
+    "0",
+    "2"
+   ],
+   [
+    "FVR2610W",
+    "0",
+    "2"
+   ],
+   [
+    "FVR9000A",
+    "1",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "4"
+   ],
+   [
+    "FVR9000AB",
+    "0",
+    "TAPPO TUBO D.114",
+    "1"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "RASAMENTO RALLE MOTORIZZAZIONE VASCHE SP.2.0",
+    "1"
+   ],
+   [
+    "FVR9000C",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "FVR9001AN",
+    "0",
+    "LAMIERA PARASPRUZZI VS.",
+    "1"
+   ],
+   [
+    "K-960BART-304",
+    "0",
+    "CHIUSINO CIRCOLARE D.300 MOD 960B AISI304",
+    "2"
+   ],
+   [
+    "K-T450-completo",
+    "0",
+    "CHIUSINO MODELLO T450 AISI304 MANUALE-COMPLETO",
+    "1"
+   ],
+   [
+    "M-C-14-200-09",
+    "0",
+    "CHIAVETTA 14*200*9.0",
+    "1"
+   ],
+   [
+    "MC-AT-0001",
+    "0",
+    "ANELLO TENUTA VITON 65/90/10",
+    "2"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "ME-Q.COCLEA",
+    "0",
+    "QUADRO ELETTRICO COCLEA",
+    "1"
+   ],
+   [
+    "MME-4.0KW-0002",
+    "0",
+    "ME 4.0KW-PAM112 B5-4P",
+    "1"
+   ],
+   [
+    "MP-0097",
+    "0",
+    "GUARNIZ. MOT. VASCHE 2012",
+    "1"
+   ],
+   [
+    "MR-B103-0002",
+    "0",
+    "RID B103SC-I=53.02-PAM112 B5-B3",
+    "1"
+   ],
+   [
+    "MR-B103-FB",
+    "0",
+    "FLANGIA USCITA FB PER B103",
+    "1"
+   ],
+   [
+    "MV-SF050-0001",
+    "0",
+    "VAR SF50-E=PAM112 B5-U=PAM112 B5-B5",
+    "1"
+   ],
+   [
+    "R-C90°DIN50S",
+    "0",
+    "CURVA 90° DN50 A SALDARE INOX 304",
+    "1"
+   ],
+   [
+    "R-MAC50",
+    "0",
+    "ATTACCO MACON 50 INOX304",
+    "1"
+   ],
+   [
+    "TO-AL-0024",
+    "2",
+    "ALBERO VS. ø50 L=460",
+    "1"
+   ],
+   [
+    "TO-FL-0004",
+    "0",
+    "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "1"
+   ],
+   [
+    "TRA-LM-0013",
+    "0",
+    "BANDELLA PARASPRUZZI VASCHE D400",
+    "2"
+   ],
+   [
+    "TRA-PL-0005",
+    "0",
+    "POLIETILENE COCLEA D400 P400 SX",
+    "1"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "4"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "1"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "4"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "1"
+   ],
+   [
+    "V-00122",
+    "0",
+    "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "4"
+   ],
+   [
+    "FVR9001AX",
+    "0",
+    "PIASTRA SUPPORTO QUADRO ELETTRICO VASCHE",
+    "1"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2023\\044_23\\VS_17_2015.dwg"
+  ],
+  "offerte": [
+   "044-23"
+  ],
+  "visibile_in": [
+   "W_Offerte\\Offerte_2023\\044_23\\VS_17_2015.dwg"
+  ],
+  "n_file": 1
+ },
+ {
+  "id": "990ff6f13774",
+  "intestazione": [
+   "CODICE",
+   "REVISIONE",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REVISIONE",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR9000A",
+    "0",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "3"
+   ],
+   [
+    "FVR9000A",
+    "0",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "2"
+   ],
+   [
+    "FVR9000C",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "FVR9001G",
+    "1",
+    "RINFORZO TESTA VS ø400",
+    "1"
+   ],
+   [
+    "M-C-14-200-09",
+    "0",
+    "CHIAVETTA 14*200*9.0",
+    "1"
+   ],
+   [
+    "MC-AT-0001",
+    "0",
+    "ANELLO TENUTA VITON 65/90/10",
+    "2"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "MP-0097",
+    "0",
+    "GUARNIZ. MOT. VASCHE 2012",
+    "1"
+   ],
+   [
+    "TO-AL-0024",
+    "0",
+    "ALBERO VS. ø50 L=460",
+    "1"
+   ],
+   [
+    "TO-FL-0004",
+    "0",
+    "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "1"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "4"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "1"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "4"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "1"
+   ],
+   [
+    "V-00122",
+    "0",
+    "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "4"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2025\\307-25\\C_5099_VS_11_R2.dwg"
+  ],
+  "offerte": [
+   "307-25"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "cb1fa7fb7079",
+  "intestazione": [
+   "CODICE",
+   "REV.",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REV.",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR3629D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3149K",
+    "0",
+    "8"
+   ],
+   [
+    "FVR3629B",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3460D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3629A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3460J",
+    "1",
+    "1"
+   ],
+   [
+    "FVR3615A",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3615B",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3615C",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3615D",
+    "0",
+    "2"
+   ],
+   [
+    "FVR3615E",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3615F",
+    "0",
+    "1"
+   ],
+   [
+    "FVR3615G",
+    "0",
+    "1"
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "12"
+   ],
+   [
+    "FVR9000AB",
+    "1",
+    "TAPPO TUBO D.114",
+    "2"
+   ],
+   [
+    "FVR9000AG",
+    "1",
+    "TAPPO TUBO D.90",
+    "2"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "RASAMENTO RALLE MOTORIZZAZIONE VASCHE SP.2.0",
+    "2"
+   ],
+   [
+    "FVR9000C",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "2"
+   ],
+   [
+    "FVR9001AD",
+    "0",
+    "SUPPORTO CARRUCOLA LUNGO CANC VS",
+    "3"
+   ],
+   [
+    "FVR9001AE",
+    "0",
+    "FIANCO CANCELLO",
+    "2"
+   ],
+   [
+    "FVR9001AF",
+    "0",
+    "SUPPORTO ARGANELLO CANC VS",
+    "1"
+   ],
+   [
+    "FVR9001AH",
+    "0",
+    "STAFFA MICRO CANC VS",
+    "1"
+   ],
+   [
+    "FVR9001AI",
+    "0",
+    "SUPPORTO CARRUCOLA CORTO CANC VS",
+    "3"
+   ],
+   [
+    "FVR9001BO",
+    "0",
+    "LAM FRONTALE CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BP",
+    "0",
+    "LAM FRONTALE CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "FVR9001BQ",
+    "0",
+    "PARASPRUZZI CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BR",
+    "0",
+    "PORTA CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "FVR9001BS",
+    "1",
+    "NERVATURA PORTA CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BT",
+    "1",
+    "STAFFA FISSA CIL IDR CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BU",
+    "1",
+    "STAFFA MOBILE CIL IDR CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BV",
+    "0",
+    "RINFORZO STRUTTURA CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001BW",
+    "0",
+    "PIASTRA BLOCCAGGIO PERNO CHIUSINO VS BICOCLEA",
+    "3"
+   ],
+   [
+    "FVR9001CB",
+    "0",
+    "RINFORZO NERVATURA PORTA CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "FVR9001CD",
+    "1",
+    "RINFORZO STAFFA FISSA CIL IDR CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "RINFORZO STAFFA MOBILE CIL IDR CHIUSINO VS"
+   ],
+   [
+    "FVR9001CE",
+    "0",
+    "2"
+   ],
+   [
+    "BICOCLEA"
+   ],
+   [
+    "FVR9001R",
+    "0",
+    "STAFFA MIRCO FISSO CANCELLO MANUALE",
+    "1"
+   ],
+   [
+    "FVR9001T",
+    "0",
+    "SQUADRETTA STAFFA ARGANELLO",
+    "1"
+   ],
+   [
+    "K-959BART-304",
+    "0",
+    "CHIUSINO CIRCOLARE D.220 MOD 959B AISI304",
+    "2"
+   ],
+   [
+    "MC-0077",
+    "0",
+    "ARGANELLO GOLIATH 4AF4 CE",
+    "1"
+   ],
+   [
+    "MC-AT-0001",
+    "0",
+    "ANELLO TENUTA VITON 65/90/10",
+    "4"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "4"
+   ],
+   [
+    "MC-I-0014",
+    "0",
+    "NIPLES 1/4\" - 1/4\"",
+    "2"
+   ],
+   [
+    "MC-I-0034",
+    "1",
+    "CILINDRO IDR  ALESAGGIO 60  STELO 30  CORSA 150",
+    "1"
+   ],
+   [
+    "MME-2.2KW-0013",
+    "0",
+    "ME 2,2KW-PAM112 B5-6P * SERVOVENTILATO",
+    "2"
+   ],
+   [
+    "MP-0041",
+    "0",
+    "RUOTA/CARRUCOLA CANC. VS. øe=70 SP. 21",
+    "6"
+   ],
+   [
+    "MP-0042",
+    "0",
+    "RUOTA PVC CANC VASCA D59X33",
+    "4"
+   ],
+   [
+    "MP-0097",
+    "0",
+    "GUARNIZ. MOT. VASCHE 2012",
+    "2"
+   ],
+   [
+    "MR-B123-0020",
+    "0",
+    "RID B123SC-I=180.4-PAM112 B5-B3",
+    "2"
+   ],
+   [
+    "MR-B123-FC",
+    "0",
+    "FLANGIA USCITA FC PER B123",
+    "2"
+   ],
+   [
+    "R-G60",
+    "0",
+    "SEMIRACC. A SALD. GAROLLA 60 INOX304",
+    "1"
+   ],
+   [
+    "TO-AL-0003",
+    "0",
+    "ALBERO GIUNZ. COCLEA D114 NO SUPP.",
+    "2"
+   ],
+   [
+    "TO-AL-0023",
+    "2",
+    "ALBERO VS 6.5HP.  D60",
+    "2"
+   ],
+   [
+    "TO-BU-0001",
+    "3",
+    "BUSSOLA GIUNZ COCLEA ø114",
+    "2"
+   ],
+   [
+    "TO-BU-0040",
+    "0",
+    "TUBO POSTERIORE CIL. IDR. CHIUSINO VASCA BICOCLEA",
+    "1"
+   ],
+   [
+    "TO-BU-0041",
+    "0",
+    "TUBO ANTERIORE CIL. IDR. CHIUSINO VASCA BICOCLEA",
+    "1"
+   ],
+   [
+    "TO-FL-0004",
+    "0",
+    "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "2"
+   ],
+   [
+    "TO-PE-0015",
+    "0",
+    "PERNO RUOTA CANC. MAN. VS.",
+    "4"
+   ],
+   [
+    "TO-PE-0054",
+    "1",
+    "PERNO CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TO-PE-0055",
+    "1",
+    "PERNO CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TO-PE-0056",
+    "1",
+    "PERNO CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TRA-CH-0001",
+    "0",
+    "CHIAVETTA 18*240*11.0",
+    "2"
+   ],
+   [
+    "TRA-LM-0036",
+    "0",
+    "GUIDA CANC VS 65X35X1000",
+    "2"
+   ],
+   [
+    "TRA-LM-0114",
+    "0",
+    "FINECORSA GUIDA CANCELLO MANUALE VS",
+    "2"
+   ],
+   [
+    "TRA-LM-0115",
+    "0",
+    "RINFORZO RUOTE CANCELLO VS",
+    "1"
+   ],
+   [
+    "TRA-LM-0116",
+    "0",
+    "RINFORZO RUOTE CANCELLO VS",
+    "1"
+   ],
+   [
+    "TRA-LM-0209",
+    "1",
+    "FONDO CHIUSINO BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-LM-0210",
+    "0",
+    "LAM SUPERIORE CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TRA-LM-0211",
+    "0",
+    "PARASPRUZZI CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TRA-LM-0212",
+    "1",
+    "RINFORZO LEVA CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TRA-PI-0049",
+    "1",
+    "PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PI-0050",
+    "1",
+    "PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PI-0051",
+    "1",
+    "NERVATURA PORTA CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PI-0052",
+    "0",
+    "NERVATURA PORTA CHIUSINO VS BICOCLEA",
+    "4"
+   ],
+   [
+    "TRA-PI-0061",
+    "0",
+    "PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PI-0062",
+    "0",
+    "PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PI-0063",
+    "0",
+    "NERVATURA PORTA CHIUSINO VS BICOCLEA",
+    "2"
+   ],
+   [
+    "TRA-PL-0005",
+    "1",
+    "POLIETILENE COCLEA D400 P400 SX",
+    "2"
+   ],
+   [
+    "TRA-PL-0013",
+    "0",
+    "POLIETILENE COCLEA D400 P400 DX",
+    "2"
+   ],
+   [
+    "TRA-PL-0019",
+    "0",
+    "GUARNIZIONE CHIUSINO VS BICOCLEA",
+    "1"
+   ],
+   [
+    "TRA-TU-0005",
+    "0",
+    "TUBO RUOTA CANC MAN VS",
+    "6"
+   ],
+   [
+    "TRA-TU-0134",
+    "0",
+    "CANELLO VS L=7000",
+    "1"
+   ],
+   [
+    "V-00001",
+    "0",
+    "DADO MEDIO M4 INOX",
+    "4"
+   ],
+   [
+    "V-00004",
+    "0",
+    "DADO MEDIO M8 INOX",
+    "2"
+   ],
+   [
+    "V-00005",
+    "0",
+    "DADO MEDIO M10 INOX",
+    "6"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "8"
+   ],
+   [
+    "V-00018",
+    "0",
+    "DADO MEDIO M18 INOX AUTOBLOCCANTE",
+    "4"
+   ],
+   [
+    "V-00048",
+    "0",
+    "RONDELLA PIANA M10 INOX",
+    "6"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "2"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "8"
+   ],
+   [
+    "V-00078",
+    "0",
+    "VITE A2-70 TE M8*15 UNI 5739",
+    "3"
+   ],
+   [
+    "V-00084",
+    "0",
+    "VITE A2-70 TE M8*45 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00094",
+    "0",
+    "VITE A2-70 TE M10*40 UNI 5739 (GF)",
+    "6"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "2"
+   ],
+   [
+    "V-00122",
+    "0",
+    "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "8"
+   ],
+   [
+    "V-00191",
+    "0",
+    "VITE A2-70 TCEI M4*35 ISO 4762",
+    "2"
+   ],
+   [
+    "V-00208",
+    "0",
+    "VITE A2-70 TE M18*140 UNI 5737",
+    "4"
+   ],
+   [
+    "V-00323",
+    "0",
+    "SEGER PER ESTERNI D.20 INOX",
+    "2"
+   ],
+   [
+    "V-00367",
+    "0",
+    "VITE A2-70 TSEI M4*25 UNI 5933 (GF)",
+    "2"
+   ],
+   [
+    "VS_07_2020-C_Dx01",
+    "0",
+    "1"
+   ],
+   [
+    "VS_07_2020-L01",
+    "0",
+    "2"
+   ],
+   [
+    "VS_07_2020-L02",
+    "0",
+    "4"
+   ],
+   [
+    "VS_07_2020-L03",
+    "0",
+    "2"
+   ],
+   [
+    "VS_07_2020-L04",
+    "0",
+    "1"
+   ],
+   [
+    "VS_07_2020-LA",
+    "0",
+    "2"
+   ],
+   [
+    "VS_07_2020-TELAIO",
+    "0",
+    "1"
+   ],
+   [
+    "VS_07_2020-TELAIO_02",
+    "0",
+    "2"
+   ],
+   [
+    "VS_24_2019-COC_Sx",
+    "0",
+    "1"
+   ],
+   [
+    "VS_24_2019-L03",
+    "0",
+    "4"
+   ],
+   [
+    "VS_24_2019-L10",
+    "0",
+    "2"
+   ],
+   [
+    "TFV493A",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493B",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493C",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493D",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493E",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493F",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493G",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493H",
+    "0",
+    "1"
+   ],
+   [
+    "TFV493I",
+    "0",
+    "1"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2021\\346_21\\346_21.dwg"
+  ],
+  "offerte": [
+   "346-21"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ },
+ {
+  "id": "2eb1f6514947",
+  "intestazione": [
+   "CODICE",
+   "REVISIONE",
+   "DESCRIZIONE",
+   "N°Pz."
+  ],
+  "righe": [
+   [
+    "CODICE",
+    "REVISIONE",
+    "DESCRIZIONE",
+    "N°Pz."
+   ],
+   [
+    "FVR9000A",
+    "2",
+    "FLANGIA ALBERO VASCHE SP. 10.0",
+    "4"
+   ],
+   [
+    "RASAMENTO RALLE MOTORIZZAZIONE"
+   ],
+   [
+    "FVR9000B",
+    "0",
+    "1"
+   ],
+   [
+    "VASCHE SP.2.0"
+   ],
+   [
+    "FVR9000C",
+    "0",
+    "RONDELLA DI BLOCCAGGIO MOTORE",
+    "1"
+   ],
+   [
+    "MC-AT-0001",
+    "0",
+    "ANELLO TENUTA VITON 65/90/10",
+    "2"
+   ],
+   [
+    "MC-B-0003",
+    "0",
+    "RALLA IGUS XTM 6290-020",
+    "2"
+   ],
+   [
+    "MP-0097",
+    "0",
+    "GUARNIZ. MOT. VASCHE 2012",
+    "1"
+   ],
+   [
+    "TO-AL-0023",
+    "2",
+    "ALBERO VS 6.5HP.  D60",
+    "1"
+   ],
+   [
+    "TO-FL-0004",
+    "0",
+    "FLANGIA VASCHE ø300 SP20.0 B103-123",
+    "1"
+   ],
+   [
+    "TRA-CH-0001",
+    "0",
+    "CHIAVETTA 18*240*11.0",
+    "1"
+   ],
+   [
+    "V-00007",
+    "0",
+    "DADO MEDIO M14 INOX",
+    "4"
+   ],
+   [
+    "V-00049",
+    "0",
+    "RONDELLA PIANA M12 INOX",
+    "1"
+   ],
+   [
+    "V-00050",
+    "0",
+    "RONDELLA PIANA M14 INOX",
+    "4"
+   ],
+   [
+    "V-00105",
+    "0",
+    "VITE A2-70 TE M12*30 UNI 5739 (GF)",
+    "1"
+   ],
+   [
+    "V-00122",
+    "0",
+    "VITE A2-70 TE M14*70 UNI 5737 (GPF)",
+    "4"
+   ]
+  ],
+  "file": [
+   "W_Offerte\\Offerte_2021\\321_21\\R1\\321_21_r1.dwg"
+  ],
+  "offerte": [
+   "321-21"
+  ],
+  "visibile_in": [],
+  "n_file": 1
+ }
+]

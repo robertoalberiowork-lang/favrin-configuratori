@@ -1,0 +1,166 @@
+{
+ "A_tavole": {
+  "tavole": 18,
+  "di_cui_da_disegni_d_offerta": 10,
+  "kw_98": "16 su 18",
+  "quadro_98": "6 su 15",
+  "corsa_98": "12 su 16",
+  "pompa_98": "12 su 18",
+  "riduttore_98": "11 su 16",
+  "kw_101": "16 su 18",
+  "quadro_101": "15 su 15",
+  "corsa_101": "15 su 16",
+  "pompa_101": "17 su 18",
+  "riduttore_101": "16 su 16",
+  "nota": "98: dati indipendenti. 101: le tavole sono la fonte delle regole, autocontrollo."
+ },
+ "B_testi_offerte": {
+  "voci_uva": 609,
+  "con_potenza": 584,
+  "potenza_uguale": "430 su 584 (74%)",
+  "offerta_piu_potente": 69,
+  "offerta_meno_potente": 85,
+  "potenza_uguale_per_anno": {
+   "2017": "3 su 6",
+   "2018": "24 su 32",
+   "2019": "18 su 29",
+   "2020": "36 su 46",
+   "2021": "57 su 74",
+   "2022": "43 su 50",
+   "2023": "66 su 84",
+   "2024": "62 su 84",
+   "2025": "64 su 86",
+   "2026": "57 su 93"
+  },
+  "potenza_uguale_per_larghezza": {
+   "300": "85 su 111",
+   "500": "333 su 444",
+   "700": "12 su 29"
+  },
+  "differenze_piu_frequenti": {
+   "500x7500: config 3, offerta 2.2": 21,
+   "500x3500: config 1.1, offerta 1.5": 20,
+   "500x3000: config 1.1, offerta 1.5": 13,
+   "500x5500: config 2.2, offerta 1.5": 12,
+   "500x6000: config 2.2, offerta 1.5": 11,
+   "300x3500: config 1.1, offerta 1.5": 11,
+   "500x5000: config 1.5, offerta 2.2": 5,
+   "500x7000: config 2.2, offerta 1.5": 5,
+   "700x7000: config 3, offerta 2.2": 4,
+   "500x4000: config 1.5, offerta 1.1": 3,
+   "700x4500: config 1.5, offerta 2.2": 3,
+   "700x5500: config 2.2, offerta 1.5": 3
+  },
+  "con_altezza_di_scarico": 76,
+  "altezza_min_entro_5pct": "64 su 76",
+  "altezza_max_entro_5pct": "66 su 76",
+  "altezza_errore_mediano_pct": {
+   "min": 0.3,
+   "max": 1.3
+  }
+ },
+ "C_prezzi": {
+  "voci": 315,
+  "stesse_offerte_come_98": {
+   "n": 315,
+   "mediana_errore_pct": 0.0,
+   "mediana_errore_assoluto_pct": 6.2,
+   "entro_10pct": 65,
+   "entro_25pct": 90
+  },
+  "senza_il_cliente": {
+   "n": 315,
+   "mediana_errore_pct": 0.0,
+   "mediana_errore_assoluto_pct": 6.5,
+   "entro_10pct": 64,
+   "entro_25pct": 90
+  },
+  "2026_con_rapporto_2024_2025": {
+   "n": 104,
+   "mediana_errore_pct": 3.5,
+   "mediana_errore_assoluto_pct": 6.7,
+   "entro_10pct": 72,
+   "entro_25pct": 89
+  },
+  "senza_il_cliente_cliente finale": {
+   "n": 18,
+   "mediana_errore_pct": -0.1,
+   "mediana_errore_assoluto_pct": 7.4,
+   "entro_10pct": 56,
+   "entro_25pct": 94
+  },
+  "rapporto_mediano_cliente finale": 0.832,
+  "senza_il_cliente_intermediario": {
+   "n": 239,
+   "mediana_errore_pct": 0.0,
+   "mediana_errore_assoluto_pct": 5.7,
+   "entro_10pct": 67,
+   "entro_25pct": 90
+  },
+  "rapporto_mediano_intermediario": 0.702,
+  "senza_il_cliente_non indicato": {
+   "n": 58,
+   "mediana_errore_pct": 0.4,
+   "mediana_errore_assoluto_pct": 8.8,
+   "entro_10pct": 57,
+   "entro_25pct": 86
+  },
+  "rapporto_mediano_non indicato": 0.741
+ },
+ "D_costi": {
+  "commesse_collegate": 101,
+  "NU300": {
+   "commesse": 15,
+   "acquisti_su_materiali_mediana": 0.47,
+   "acquisti_su_materiali_piu_servizi": 0.45,
+   "entro_20pct_dei_materiali": "0 su 15",
+   "righe_da_trovare_mediana": 13
+  },
+  "NU500": {
+   "commesse": 82,
+   "acquisti_su_materiali_mediana": 0.89,
+   "acquisti_su_materiali_piu_servizi": 0.77,
+   "entro_20pct_dei_materiali": "53 su 82",
+   "righe_da_trovare_mediana": 5.0
+  },
+  "NU700": {
+   "commesse": 4,
+   "acquisti_su_materiali_mediana": 0.75,
+   "acquisti_su_materiali_piu_servizi": 0.66,
+   "entro_20pct_dei_materiali": "2 su 4",
+   "righe_da_trovare_mediana": 14.0
+  },
+  "NU500_senza_righe_da_trovare": {
+   "commesse": 6,
+   "errore_acquisti_vs_materiali": {
+    "n": 6,
+    "mediana_errore_pct": 2.5,
+    "mediana_errore_assoluto_pct": 8.9,
+    "entro_10pct": 67,
+    "entro_25pct": 100
+   }
+  },
+  "ore_lavoro_contro_rapportini": {
+   "n": 101,
+   "mediana_errore_pct": -21.7,
+   "mediana_errore_assoluto_pct": 43.4,
+   "entro_10pct": 9,
+   "entro_25pct": 25
+  }
+ },
+ "E_distinte_non_indipendente": {
+  "stampe": 5,
+  "codici_stampa": 184,
+  "ritrovati": 157,
+  "copertura_pct": 85,
+  "copertura_7556_pct": 92,
+  "copertura_senza_7556_pct": 77,
+  "per_stampa": {
+   "024_20": "13/19",
+   "325_23": "92/100",
+   "403_24": "12/14",
+   "593_24": "34/36",
+   "734_23": "6/15"
+  }
+ }
+}

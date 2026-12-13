@@ -1,0 +1,83 @@
+﻿pos;gruppo;codice;descrizione;um;qta;prezzo;importo;stato;fonte_prezzo
+1;1 Motorizzazione;MMEIE3-4.0KW;ME IE3 4,0 KW (motore elettrico);PZ;2.0;338.46;676.92;confermato;anagrafica (stampe Onda 2026)
+2;1 Motorizzazione;MR-STM-EXB5;RID STM EXB503/F/210.99/PAM112B5;PZ;2.0;1030.73;2061.46;da confermare;formula regole
+3;1 Motorizzazione;TR-0036-R8;TRASMISSIONE EXB 300...700 F * VASCHE;PZ;2.0;875.79;1751.58;da confermare;anagrafica (stampe Onda 2026)
+4;1 Motorizzazione;9000A-R2;FLANGIA ALBERO VASCHE SP. 10.0;PZ;8.0;5.68;45.44;dedotto;anagrafica (stampe Onda 2026)
+5;1 Motorizzazione;MC-I-0014;"NIPLES 1/4"" - 1/4""";PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+6;2 Coclea principale;TI304-114-040;TUBO INOX 304 D. 114.3*4.0;MT;18.0;30.9;556.2;dedotto;anagrafica (stampe Onda 2026)
+7;2 Coclea principale;C-4040-114-SX-;COCLEA 400*400*114 SX SP.  7 / 4 AISI304;MT;18.0;46.0;828.0;confermato;anagrafica (stampe Onda 2026)
+8;2 Coclea principale;MP-0001-R1;POLIETIL. COCLEE FRESATO 30*17  DENSITà PE30;MT;18.0;4.87;87.66;dedotto;anagrafica (stampe Onda 2026)
+9;2 Coclea principale;GU-0001-R5;GIUNZIONE ALBERO D114 SENZA SUPPORTO;PZ;2.0;145.67;291.34;confermato;anagrafica (stampe Onda 2026)
+10;3 Tunnel e chiusino;VS-0027-R2;KIT CHIUSINO D400 BICOCLEA;PZ;1.0;746.33;746.33;confermato;anagrafica (stampe Onda 2026)
+11;3 Tunnel e chiusino;9001BO;LAM FRONTALE CHIUSINO VS BICOCLEA;PZ;2.0;56.33;0.0;dedotto;dentro il kit VS-0027-R2
+12;3 Tunnel e chiusino;9001BP;LAM FRONTALE CHIUSINO VS BICOCLEA;PZ;1.0;56.33;0.0;dedotto;dentro il kit VS-0027-R2
+13;3 Tunnel e chiusino;9001BQ;PARASPRUZZI CHIUSINO VS BICOCLEA;PZ;2.0;17.19;0.0;dedotto;dentro il kit VS-0027-R2
+14;3 Tunnel e chiusino;9001BR;PORTA CHIUSINO VS BICOCLEA;PZ;1.0;83.42;0.0;dedotto;dentro il kit VS-0027-R2
+15;3 Tunnel e chiusino;9001BS-R1;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+16;3 Tunnel e chiusino;9001BT-R1;STAFFA FISSA CIL IDR CHIUSINO VS BICOCLEA;PZ;2.0;25.42;0.0;dedotto;dentro il kit VS-0027-R2
+17;3 Tunnel e chiusino;9001BU-R1;STAFFA MOBILE CIL IDR CHIUSINO VS BICOCLEA;PZ;2.0;37.82;0.0;dedotto;dentro il kit VS-0027-R2
+18;3 Tunnel e chiusino;9001BV;RINFORZO STRUTTURA CHIUSINO VS BICOCLEA;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+19;3 Tunnel e chiusino;9001BW;PIASTRA BLOCCAGGIO PERNO CHIUSINO VS BIC;PZ;3.0;3.63;0.0;dedotto;dentro il kit VS-0027-R2
+20;3 Tunnel e chiusino;9001CB;RINFORZO NERVATURA PORTA CHIUSINO VS BIC;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+21;3 Tunnel e chiusino;9001CD-R1;RINFORZO STAFFA FISSA CIL IDR CHIUSINO VS B;PZ;2.0;9.25;0.0;dedotto;dentro il kit VS-0027-R2
+22;3 Tunnel e chiusino;9001CE;RINFORZO STAFFA MOBILE CIL IDR CHIUSINO VS;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+23;3 Tunnel e chiusino;TO-PE-0054-R1;PERNO CHIUSINO VS BICOCLEA;PZ;1.0;7.68;0.0;dedotto;dentro il kit VS-0027-R2
+24;3 Tunnel e chiusino;TO-PE-0055-R1;PERNO CHIUSINO VS BICOCLEA;PZ;2.0;10.5;0.0;dedotto;dentro il kit VS-0027-R2
+25;3 Tunnel e chiusino;TO-PE-0056-R1;PERNO CHIUSINO VS BICOCLEA;PZ;1.0;9.13;0.0;dedotto;dentro il kit VS-0027-R2
+26;3 Tunnel e chiusino;TRA-LM-0209-R;CHIUSINO BICOCLEA;PZ;2.0;19.87;0.0;dedotto;dentro il kit VS-0027-R2
+27;3 Tunnel e chiusino;TRA-LM-0210;LAM SUPERIORE CHIUSINO VS BICOCLEA;PZ;1.0;56.2;0.0;dedotto;dentro il kit VS-0027-R2
+28;3 Tunnel e chiusino;TRA-LM-0211;PARASPRUZZI CHIUSINO VS BICOCLEA;PZ;1.0;1.84;0.0;dedotto;dentro il kit VS-0027-R2
+29;3 Tunnel e chiusino;TRA-LM-0212-R;LEVA CHIUSINO VS BICOCLEA;PZ;1.0;7.31;0.0;dedotto;dentro il kit VS-0027-R2
+30;3 Tunnel e chiusino;TRA-PI-0049-R1;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;1.33;0.0;dedotto;dentro il kit VS-0027-R2
+31;3 Tunnel e chiusino;TRA-PI-0050-R1;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;1.4;0.0;dedotto;dentro il kit VS-0027-R2
+32;3 Tunnel e chiusino;TRA-PI-0051-R1;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;8.42;0.0;dedotto;dentro il kit VS-0027-R2
+33;3 Tunnel e chiusino;TRA-PI-0052;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;4.0;3.44;0.0;dedotto;dentro il kit VS-0027-R2
+34;3 Tunnel e chiusino;TRA-PI-0061;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;0.7;0.0;dedotto;dentro il kit VS-0027-R2
+35;3 Tunnel e chiusino;TRA-PI-0062;PIATTO SOSTEGNO GUARNIZIONE CHIUSINO VS B;PZ;2.0;0.73;0.0;dedotto;dentro il kit VS-0027-R2
+36;3 Tunnel e chiusino;TRA-PI-0063;NERVATURA PORTA CHIUSINO VS BICOCLEA;PZ;2.0;4.46;0.0;dedotto;dentro il kit VS-0027-R2
+37;3 Tunnel e chiusino;TRA-PL-0019;GUARNIZIONE CHIUSINO VS BICOCLEA;PZ;1.0;37.81;0.0;dedotto;dentro il kit VS-0027-R2
+38;3 Tunnel e chiusino;VS-0032;CILINDRO IDRAULICO CHIUSINO VASCA UVA BIC;PZ;1.0;100.03;0.0;dedotto;dentro il kit VS-0027-R2
+39;3 Tunnel e chiusino;9001CF;RINFORZO STAFFA FISSA CIL IDR CHIUSINO VS B;PZ;2.0;0.0;0.0;dedotto;dentro il kit VS-0027-R2
+40;5 Sponda idraulica e centralina;VS-0001-R9;KIT SPONDA IDRAULICA VASCHE L=5000;PZ;1.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+41;5 Sponda idraulica e centralina;TRA-PI-0003;SPESSORE MENSOLA CIL. IDRAULICO;PZ;2.0;0.49;0.98;confermato;anagrafica (stampe Onda 2026)
+42;5 Sponda idraulica e centralina;TRA-LM-0002;GUIDA LATERALE SPONDA  IDR.;PZ;2.0;25.65;51.3;confermato;anagrafica (stampe Onda 2026)
+43;5 Sponda idraulica e centralina;TRA-PL-0003;PATTINO GUIDA LATERALE SPONDA IDR.;PZ;4.0;4.68;18.72;confermato;anagrafica (stampe Onda 2026)
+44;5 Sponda idraulica e centralina;MC-I-0013;"NIPLES 3/8"" - 1/4""";PZ;7.0;0.24;1.68;confermato;anagrafica (stampe Onda 2026)
+45;5 Sponda idraulica e centralina;MC-I-0022;"TEE 1/4""M - 1/4""M - 1/4""M IDR";PZ;1.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+46;5 Sponda idraulica e centralina;9001C;COPERTURA LATERALE COPPO SPONDA;PZ;2.0;3.22;6.44;confermato;anagrafica (stampe Onda 2026)
+47;5 Sponda idraulica e centralina;MC-I-0020;"CURVA 90°  M 1/4""  F 1/4""";PZ;6.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+48;5 Sponda idraulica e centralina;9001B;STAFFA FISSAGGIO NYLON SP. IDR.;PZ;4.0;3.5;14.0;confermato;anagrafica (stampe Onda 2026)
+49;5 Sponda idraulica e centralina;TRA-LM-0001;BANDELLA LATERALE SPONDA IDR.;PZ;2.0;1.45;2.9;confermato;anagrafica (stampe Onda 2026)
+50;5 Sponda idraulica e centralina;MC-I-0044;DIVISORE FLUSSO 2 STADI 1.6 COL.EM;PZ;1.0;309.1;309.1;confermato;anagrafica (stampe Onda 2026)
+51;5 Sponda idraulica e centralina;TRA-TU-0001;TUBO MENSOLA SPONDA IDR.;PZ;2.0;1.0;2.0;confermato;anagrafica (stampe Onda 2026)
+52;5 Sponda idraulica e centralina;TRA-PI-0002;SPESSORE MENSOLA CIL. IDRAULICO;PZ;2.0;0.88;1.76;confermato;anagrafica (stampe Onda 2026)
+53;5 Sponda idraulica e centralina;MC-I-0001;CENTR OLEOD.TP3A-50-DP-H-ML1-MS3B-0PF+2+M;PZ;1.0;890.0;890.0;confermato;anagrafica (stampe Onda 2026)
+54;5 Sponda idraulica e centralina;TRA-TU-0002;PROLUNGA CILINDRO IDR.;PZ;2.0;0.45;0.9;confermato;anagrafica (stampe Onda 2026)
+55;5 Sponda idraulica e centralina;9001A;MENSOLA PISTONE SPONDA MOBILE;PZ;4.0;2.11;8.44;confermato;anagrafica (stampe Onda 2026)
+56;5 Sponda idraulica e centralina;TRA-LM-0003-R;PER TUBI SPONDA IDR. L=3000;PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+57;5 Sponda idraulica e centralina;TRA-PI-0001-R1;CENTRATORE CIL. IDRAULICO;PZ;2.0;4.88;9.76;confermato;anagrafica (stampe Onda 2026)
+58;5 Sponda idraulica e centralina;TRA-PL-0004;PARAURTI PER SPONDA IDR.;PZ;6.0;1.8;10.8;confermato;anagrafica (stampe Onda 2026)
+59;5 Sponda idraulica e centralina;9001AB;LAM PULITORE SPONDA IDRAULICA PARTE FISSA;PZ;2.0;12.96;25.92;dedotto;anagrafica (stampe Onda 2026)
+60;5 Sponda idraulica e centralina;9001AC;LAM PULITORE SPONDA IDRAULICA PARTE MOB;PZ;2.0;9.21;18.42;dedotto;anagrafica (stampe Onda 2026)
+61;5 Sponda idraulica e centralina;MC-I-0148;CILINDRO IDR.  ALESAGGIO 40  STELO 25  CORSA;PZ;2.0;0.0;0.0;confermato;anagrafica (stampe Onda 2025)
+62;5 Sponda idraulica e centralina;9001Y-R2;STAFFA REGOLATORE PRESSIONE CENTRALINA I;PZ;1.0;1.48;1.48;confermato;anagrafica (stampe Onda 2026)
+63;5 Sponda idraulica e centralina;MC-I-0049;"VALVOLA DI MASSIMA INCROCIATA 3/8""";PZ;1.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+64;5 Sponda idraulica e centralina;9001BG;PIASTRA SOSTEGNO CENTR IDR PER VS L=5000;PZ;1.0;43.84;43.84;confermato;anagrafica (stampe Onda 2026)
+65;5 Sponda idraulica e centralina;9000BO;STAFFA SUPPORTO PROSSIMITY;PZ;1.0;5.29;5.29;confermato;anagrafica (stampe Onda 2026)
+66;5 Sponda idraulica e centralina;9000BP;STAFFA CENTRALINA IDRAULICA;PZ;2.0;6.66;13.32;confermato;anagrafica (stampe Onda 2026)
+67;5 Sponda idraulica e centralina;TRA-PI-0059;COPERCHIO PROSSIMITY;PZ;1.0;0.67;0.67;confermato;anagrafica (stampe Onda 2026)
+68;5 Sponda idraulica e centralina;TRA-PI-0060;SENSORE PROSSIMITY;PZ;1.0;0.46;0.46;confermato;anagrafica (stampe Onda 2026)
+69;5 Sponda idraulica e centralina;TO-BU-0043;BUSSOLA CENTRAGGIO CILINDRO IDR. SPONDA;PZ;2.0;5.0;10.0;confermato;anagrafica (stampe Onda 2026)
+70;8 Viteria;V-00049;RONDELLA PIANA M12 INOX;PZ;2.0;0.0;0.0;dedotto;dentro il kit TR-0036-R8
+71;8 Viteria;V-00007;DADO MEDIO M14 INOX;PZ;8.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+72;8 Viteria;V-00050;RONDELLA PIANA M14 INOX;PZ;8.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+73;8 Viteria;V-00248;VITE A2-70 TSEI M10*120 UNI 5933 (GF);PZ;8.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+74;8 Viteria;V-00323;SEGER PER ESTERNI D.20 INOX;PZ;2.0;0.0;0.0;dedotto;anagrafica (stampe Onda 2026)
+75;8 Viteria;V-00014;DADO MEDIO M10 INOX AUTOBLOCCANTE;PZ;8.0;0.07;0.56;confermato;anagrafica (stampe Onda 2026)
+76;8 Viteria;V-00078;VITE A2-70 TE M8*15 UNI 5739 (GF);PZ;3.0;0.05;0.0;dedotto;dentro il kit VS-0027-R2
+77;8 Viteria;V-00281;VITE A2-70 TSEI M8*40 UNI 5933 (GF);PZ;12.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+78;8 Viteria;V-00334;DADO MEDIO M8 INOX FLANGIATO;PZ;12.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+79;8 Viteria;V-00046;RONDELLA PIANA M6 INOX;PZ;24.0;0.01;0.24;confermato;anagrafica (stampe Onda 2026)
+80;8 Viteria;V-00153;VITE A2-70 TBEI M6*15 ISO 7380 (GF);PZ;24.0;0.0;0.0;confermato;anagrafica (stampe Onda 2026)
+81;8 Viteria;V-00228;INSERTO ESAG. INOX M6 TESTA RID;PZ;24.0;0.14;3.36;confermato;anagrafica (stampe Onda 2026)
+82;9 Servizi;SERVIZIO;Servizi: laser c/l, viteria e varie;servizio;1.0;920.0;920.0;dedotto;formula regole

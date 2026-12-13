@@ -1,0 +1,179 @@
+{
+ "famiglia": "COC",
+ "codice_macchina": "COC-CFG-V400G-7500",
+ "titolo": "Trasportatore a coclea V ø400 p400 L=7500",
+ "parametri": {
+  "TIPO": "trasportatore",
+  "SEZIONE": "V400G",
+  "L": 7500,
+  "INCL": 0,
+  "KW": "auto",
+  "COFANO": false,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "nessuna",
+  "CARICO": "nessuno",
+  "SCARICO": "assiale",
+  "SCIVOLO": "nessuno",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "scarti di filtrazione",
+  "PRODOTTO_ALTRO": "",
+  "OFFERTA": "016-26",
+  "CLIENTE": "Greenmac"
+ },
+ "costo_acquisto": 4111.78,
+ "ore_stimate": 81.2,
+ "tariffa_oraria": 42.0,
+ "costo_lavoro": 3410.4,
+ "costo_totale": 7522.18,
+ "listino": {
+  "righe": [
+   {
+    "voce": "CA13G - Canala a \"V\" coclea ø400 p400 con albero ø114 dimensioni 1970x1460h mm telaio in tubo 50x50 e piedini di appoggio",
+    "codice_listino": "CA13G",
+    "qta": 7.5,
+    "um": "m.",
+    "prezzo": 1420.0,
+    "importo": 10650.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "M7 - 5,5 kW. Riduttore assi ortogonali  n=30 g./min. Supporto esterno reggi spinta cuscinetto",
+    "codice_listino": "M7",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 6900.0,
+    "importo": 6900.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "G3 - Giunzione coclea ø400 con bronzina di supporto in teflon caricato vetro composta da due pezzi e telaio di supporto",
+    "codice_listino": "G3",
+    "qta": 1,
+    "um": "n°",
+    "prezzo": 1500.0,
+    "importo": 1500.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "T1 - Scarico assiale con flangia",
+    "codice_listino": "T1",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 960.0,
+    "importo": 960.0,
+    "fonte": "listino 2026, foglio COC"
+   },
+   {
+    "voce": "CV1 - Cavalletto tubo 50x50 mm: tutte le tipologie di trasportatori orizzontali",
+    "codice_listino": "CV1",
+    "qta": 1,
+    "um": "N°",
+    "prezzo": 1000.0,
+    "importo": 1000.0,
+    "fonte": "listino 2026, foglio COC"
+   }
+  ],
+  "totale_cad": 21010.0,
+  "quantita": 1,
+  "totale": 21010.0,
+  "sconto_foglio_pct": 30.0,
+  "netto_foglio": 14707.0,
+  "note": [
+   "il foglio COC riporta in fondo uno sconto del 30%: il netto e' quello del foglio, non una politica nuova"
+  ],
+  "per_canale": [
+   {
+    "canale": "intermediario",
+    "rapporto": 0.693,
+    "prezzo": 14560.0,
+    "voci": 453,
+    "nota": "rivenditori, agenti, integratori (canale del volume 46)"
+   },
+   {
+    "canale": "cliente finale",
+    "rapporto": 0.832,
+    "prezzo": 17480.0,
+    "voci": 4,
+    "nota": "pochi casi: da leggere con cautela"
+   },
+   {
+    "canale": "non indicato",
+    "rapporto": 0.707,
+    "prezzo": 14850.0,
+    "voci": 46,
+    "nota": "offerte senza canale nel volume 46"
+   }
+  ]
+ },
+ "dxf": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26.dxf",
+ "png": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f1.png",
+ "testo_offerta": "N°01 Trasportatore a coclea per scarti di filtrazione interamente realizzato in AISI304 con le seguenti caratteristiche:\n- Lunghezza utile: 7500 mm.\n- Altezza max. 1460 mm.\n- Largh. Max. 1970 mm.\n- Carpenteria in lam. Sp. 2.0 e tubo 50x50\n- Coclea ø400 p400 con albero ø114 con N°01 Supporto intermedio con bussola in teflon\n- Scarico assiale con flangia\n- Motorizzazione con motoriduttore ad assi ortogonali e motore 400 V. 5,5 kW.\n- Trasportatore realizzato in unico troncone\n- Cavalletto di sostegno in tubo 50x50 mm.\n- Dichiarazione di incorporazione per quasi macchina (senza impianto elettrico)",
+ "avvisi": [
+  "potenza 5,5 kW per motore: foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+  "1 supporti intermedi: foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm; 1 tronconi dalla lunghezza"
+ ],
+ "copertura": {
+  "righe": 20,
+  "con_codice": 17,
+  "con_prezzo": 18,
+  "da_trovare": 2,
+  "per_stato": {
+   "confermato": 11,
+   "dedotto": 6,
+   "stima": 1,
+   "da trovare": 2
+  }
+ },
+ "creato": "2026-11-16 21:53:27",
+ "png_fogli": [
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f1.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f2.png"
+ ],
+ "csv": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_98_configuratori\\demo_17-11\\caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_distinta.csv",
+ "kw": 5.5,
+ "supporti": 1,
+ "tronconi": 1,
+ "regola_kw": "foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+ "regola_supporti": "foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm",
+ "classe_prodotto": "scarti di filtrazione",
+ "giunzioni_senza_supporto": 0,
+ "voce_motore": "M7",
+ "quantita": 1,
+ "confronto_consuntivi": {
+  "commesse": 308,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3107.3,
+   "p25": 1738.4,
+   "p75": 4924.4,
+   "n": 301
+  },
+  "rapportini": {
+   "mediana": 2619.6,
+   "p25": 1416.6,
+   "p75": 3806.6,
+   "n": 282
+  },
+  "servizi": {
+   "mediana": 1295.6,
+   "p25": 664.8,
+   "p75": 2260.0,
+   "n": 280
+  },
+  "venduto": {
+   "mediana": 11000.0,
+   "p25": 6140.0,
+   "p75": 15500.0,
+   "n": 308
+  },
+  "nota": "commesse ondaiQ con descrizione COC; costo_rap = lavoro registrato a rapportino"
+ }
+}

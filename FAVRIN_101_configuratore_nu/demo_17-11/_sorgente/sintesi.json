@@ -1,0 +1,162 @@
+[
+ {
+  "caso": "caso_1_standard_265-25",
+  "kw": 1.5,
+  "h": [
+   1833,
+   3010
+  ],
+  "tavola": "NU-MAC-0043",
+  "listino": 9770,
+  "per_canale": [
+   [
+    "intermediario",
+    0.717,
+    7010.0
+   ],
+   [
+    "cliente finale",
+    0.832,
+    8130.0
+   ],
+   [
+    "non indicato",
+    0.749,
+    7320.0
+   ]
+  ],
+  "acquisti": 2994.35,
+  "ore": 13.4,
+  "costo_lavoro": 562.8,
+  "copertura": {
+   "righe": 90,
+   "con_codice": 89,
+   "con_prezzo": 82,
+   "da_trovare": 0,
+   "per_stato": {
+    "confermato": 82,
+    "dedotto": 7,
+    "stima": 1
+   }
+  },
+  "file": [
+   "NU-CFG-500x4500_265-25.dxf",
+   "NU-CFG-500x4500_265-25_distinta.csv",
+   "NU-CFG-500x4500_265-25_f1.png",
+   "NU-CFG-500x4500_265-25_f2.png",
+   "NU-CFG-500x4500_265-25_f3.png",
+   "NU-CFG-500x4500_265-25_f4.png",
+   "riepilogo.txt",
+   "risultato.json",
+   "testo_offerta_generato.txt"
+  ]
+ },
+ {
+  "caso": "caso_2_opzioni_374-26",
+  "kw": 1.5,
+  "h": [
+   2040,
+   3354
+  ],
+  "tavola": "NU-MAC-0044",
+  "listino": 11695,
+  "per_canale": [
+   [
+    "intermediario",
+    0.717,
+    8390.0
+   ],
+   [
+    "cliente finale",
+    0.832,
+    9730.0
+   ],
+   [
+    "non indicato",
+    0.749,
+    8760.0
+   ]
+  ],
+  "acquisti": 3268.59,
+  "ore": 13.9,
+  "costo_lavoro": 583.8,
+  "copertura": {
+   "righe": 86,
+   "con_codice": 80,
+   "con_prezzo": 76,
+   "da_trovare": 4,
+   "per_stato": {
+    "confermato": 71,
+    "da trovare": 4,
+    "dedotto": 8,
+    "stima": 2,
+    "da confermare": 1
+   }
+  },
+  "file": [
+   "NU-CFG-500x5000_374-26.dxf",
+   "NU-CFG-500x5000_374-26_distinta.csv",
+   "NU-CFG-500x5000_374-26_f1.png",
+   "NU-CFG-500x5000_374-26_f2.png",
+   "NU-CFG-500x5000_374-26_f3.png",
+   "NU-CFG-500x5000_374-26_f4.png",
+   "riepilogo.txt",
+   "risultato.json",
+   "testo_offerta_generato.txt"
+  ]
+ },
+ {
+  "caso": "caso_3_lungo_354-24",
+  "kw": 2.2,
+  "h": [
+   2887,
+   4678
+  ],
+  "tavola": "NU-MAC-0048",
+  "listino": 11620,
+  "per_canale": [
+   [
+    "intermediario",
+    0.717,
+    8330.0
+   ],
+   [
+    "cliente finale",
+    0.832,
+    9670.0
+   ],
+   [
+    "non indicato",
+    0.749,
+    8700.0
+   ]
+  ],
+  "acquisti": 3647.96,
+  "ore": 15.9,
+  "costo_lavoro": 667.8,
+  "copertura": {
+   "righe": 88,
+   "con_codice": 81,
+   "con_prezzo": 78,
+   "da_trovare": 5,
+   "per_stato": {
+    "da confermare": 3,
+    "da trovare": 5,
+    "confermato": 69,
+    "dedotto": 9,
+    "stima": 2
+   }
+  },
+  "file": [
+   "NU-CFG-500x7000_354-24.dxf",
+   "NU-CFG-500x7000_354-24_distinta.csv",
+   "NU-CFG-500x7000_354-24_f1.png",
+   "NU-CFG-500x7000_354-24_f2.png",
+   "NU-CFG-500x7000_354-24_f3.png",
+   "NU-CFG-500x7000_354-24_f4.png",
+   "riepilogo.txt",
+   "risultato.json",
+   "testo_offerta_generato.txt"
+  ]
+ }
+]

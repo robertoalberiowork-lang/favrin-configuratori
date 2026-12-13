@@ -1,0 +1,346 @@
+[
+ {
+  "tavola": "NU-MAC-0029",
+  "file": [
+   "_server_favrin\\W_Offerte\\Offerte_2026\\348-26\\NU-MAC-0029-R4.pdf"
+  ],
+  "rev_file": "4",
+  "W": 300,
+  "I_titolo": 2500,
+  "kw": 1.1,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 3,
+  "cilindro": "ALES 50 STELO 30 CORSA 220",
+  "pompa": "PAM-T12",
+  "angoli": "28.42 43.08",
+  "data": "27/08/2019",
+  "fonte": "PDF"
+ },
+ {
+  "tavola": "NU-MAC-0030",
+  "file": [
+   "W_Offerte\\Offerte_2024\\327-24\\327-24-R1.dwg",
+   "W_Offerte\\Offerte_2024\\327-24\\327-24.dwg",
+   "W_Offerte\\Offerte_2024\\327-24\\NU-MAC-0030-R4.dwg",
+   "_server_favrin\\W_Offerte\\Offerte_2024\\401-24\\NU-MAC-0030-R4.pdf"
+  ],
+  "W": 300,
+  "I_titolo": 3000,
+  "data": "27/08/2019",
+  "fonte": "CAD",
+  "rev_file": "4",
+  "kw": 1.1,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 3,
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T12",
+  "angoli": "27.44 42.94"
+ },
+ {
+  "tavola": "NU-MAC-0031",
+  "file": [
+   "W_Offerte\\Offerte_2025\\157-25\\NU-MAC-0031-R5.DWG"
+  ],
+  "rev_file": "5",
+  "W": 300,
+  "I_titolo": 3500,
+  "kw": 1.1,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 3,
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T12",
+  "angoli": "27.44 42.94",
+  "data": "27/08/2019",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0033",
+  "file": [
+   "W_Offerte\\Offerte_2023\\521_23\\NU-MAC-0033-R5.DWG",
+   "W_Offerte\\Offerte_2024\\289_24\\R1\\289-24-R1.dwg",
+   "W_Offerte\\Offerte_2024\\289_24\\R2\\289-24-R2.dwg",
+   "W_Offerte\\Offerte_2024\\289_24\\R3\\289-24-R3.dwg",
+   "W_Offerte\\Offerte_2025\\432-25\\R3\\432-25_Zito.dwg",
+   "W_Offerte\\Offerte_2026\\043-26\\043-26.dwg"
+  ],
+  "rev_file": "5",
+  "W": 300,
+  "I_titolo": 4500,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25",
+  "angoli": "24.44 43.41",
+  "data": "24/08/2020",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0034",
+  "file": [
+   "W_Offerte\\Offerte_2021\\305_21\\305_21.dwg"
+  ],
+  "W": 300,
+  "I_titolo": 5000,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 60 STELO 40 CORSA 400",
+  "pompa": "PAM-T25",
+  "data": "14/12/2016",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0036",
+  "file": [
+   "W_Offerte\\Offerte_2022\\606_22\\606_22.dwg",
+   "W_Offerte\\Offerte_2026\\353-26\\R2\\353-26-R2.dwg"
+  ],
+  "W": 300,
+  "I_titolo": 6000,
+  "kw": 4.0,
+  "pam": "PAM112",
+  "pompa": "PAM-T25",
+  "data": "24/08/2020",
+  "fonte": "CAD",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 6,
+  "cilindro": "ALES 60 STELO 40 CORSA 690"
+ },
+ {
+  "tavola": "NU-MAC-0037",
+  "file": [
+   "W_Offerte\\Offerte_2026\\339-26\\R1\\339-26-R1.dwg",
+   "W_Offerte\\Offerte_2026\\339-26\\R1\\339-26-R1_recover.dwg"
+  ],
+  "W": 300,
+  "I_titolo": 6500,
+  "kw": 4.0,
+  "pam": "PAM112",
+  "pompa": "PAM-T25",
+  "data": "24/08/2020",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0038",
+  "file": [
+   "W_Offerte\\Offerte_2021\\440_21\\440_21_disegno.dwg",
+   "W_Offerte\\Offerte_2026\\353-26\\R1\\353-26-R1.dwg"
+  ],
+  "W": 300,
+  "I_titolo": 7000,
+  "kw": 5.5,
+  "pam": "PAM132",
+  "riduttore": "NMRV_P110 I=15 D=42",
+  "data": "24/08/2020",
+  "fonte": "CAD",
+  "quadro_A": 6,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25"
+ },
+ {
+  "tavola": "NU-MAC-0040",
+  "file": [
+   "V_Luca\\Varie\\NU_500x3000 - Tramoggia magg.DWG",
+   "W_Offerte\\Offerte_2024\\160-24\\NU-MAC-0040-R5.dwg",
+   "W_Offerte\\Offerte_2025\\542-25\\542-25.dwg"
+  ],
+  "W": 500,
+  "I_titolo": 3000,
+  "kw": 1.1,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 3,
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T12",
+  "angoli": "27.44 42.94",
+  "data": "30/09/2019",
+  "fonte": "CAD",
+  "rev_file": "5"
+ },
+ {
+  "tavola": "NU-MAC-0041",
+  "file": [
+   "W_Offerte\\Offerte_2022\\737_22\\737_22.dwg",
+   "W_Offerte\\Offerte_2024\\248-24\\R1\\248-24-R1.dwg",
+   "W_Offerte\\Offerte_2025\\157-25\\NU-MAC-0041-R7.DWG",
+   "W_Offerte\\Offerte_2025\\293-25\\r1\\NU-MAC-0041-R7.DWG",
+   "_server_favrin\\W_Offerte\\Offerte_2025\\293-25\\r1\\293-25-R1_disegno.pdf",
+   "_server_favrin\\W_Offerte\\Offerte_2025\\293-25\\r1\\NU-MAC-0041-R7.pdf",
+   "_server_favrin\\W_Offerte\\Offerte_2026\\291-26\\R2\\NU-MAC-0041-R7.pdf"
+  ],
+  "W": 500,
+  "I_titolo": 3500,
+  "kw": 4.0,
+  "pam": "PAM112",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T25",
+  "data": "07/07/2022",
+  "fonte": "CAD",
+  "rev_file": "7",
+  "quadro_A": 3,
+  "angoli": "27.44 42.94"
+ },
+ {
+  "tavola": "NU-MAC-0042",
+  "file": [
+   "_server_favrin\\W_Offerte\\Offerte_2025\\516-25\\NU-MAC-0042-R5.pdf",
+   "_server_favrin\\W_Offerte\\Offerte_2026\\412-26\\NU-MAC-0042-R5.pdf",
+   "_server_favrin\\W_Offerte\\Offerte_2026\\497-26\\NU-MAC-0042-R5.pdf"
+  ],
+  "rev_file": "5",
+  "W": 500,
+  "I_titolo": 4000,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T12",
+  "angoli": "27.44 42.94",
+  "data": "30/09/2019",
+  "fonte": "PDF"
+ },
+ {
+  "tavola": "NU-MAC-0043",
+  "file": [
+   "W_Offerte\\Offerte_2023\\141_23\\141_23.dwg",
+   "W_Offerte\\Offerte_2025\\049-25\\049-25.dwg",
+   "W_Offerte\\Offerte_2025\\634-25\\R1\\634-25-R1.dwg"
+  ],
+  "W": 500,
+  "I_titolo": 4500,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25",
+  "data": "06/07/2018",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0044",
+  "file": [
+   "V_Luca\\Varie\\OFFERTE\\314_18\\NU500.DWG",
+   "W_Offerte\\Offerte_2021\\464_21\\R1\\464_21_R1.dwg",
+   "W_Offerte\\Offerte_2024\\231-24\\231-24.dwg",
+   "W_Offerte\\Offerte_2024\\432-24\\432-24.dwg",
+   "W_Offerte\\Offerte_2024\\451-24\\NU-MAC-0044-R6.DWG",
+   "W_Offerte\\Offerte_2024\\631-24\\631_24.dwg",
+   "W_Offerte\\Offerte_2025\\091-25\\091-25.dwg",
+   "W_Offerte\\Offerte_2025\\327-25\\R1\\327-25-R1.dwg"
+  ],
+  "W": 500,
+  "I_titolo": 5000,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25",
+  "angoli": "23.05 41.99",
+  "data": "22/08/2018",
+  "fonte": "CAD",
+  "rev_file": "6"
+ },
+ {
+  "tavola": "NU-MAC-0045",
+  "file": [
+   "W_Offerte\\Offerte_2024\\358-24\\358-24.dwg"
+  ],
+  "W": 500,
+  "I_titolo": 5500,
+  "kw": 4.0,
+  "pam": "PAM112",
+  "pompa": "PAM-T25",
+  "data": "24/08/2020",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0046",
+  "file": [
+   "W_Offerte\\Offerte_2021\\379_21\\NU500x6000 - Tram magg.dwg",
+   "W_Offerte\\Offerte_2024\\346-24\\NASTRO UVA.dwg",
+   "W_Offerte\\Offerte_2025\\122-25\\122-25.dwg",
+   "_server_favrin\\W_Offerte\\Offerte_2021\\464_21\\R1\\464_21_R1-Model.pdf"
+  ],
+  "W": 500,
+  "I_titolo": 6000,
+  "angoli": "24.53 42.7",
+  "data": "24/08/2020",
+  "fonte": "CAD",
+  "kw": 2.2,
+  "pam": "PAM100",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 6,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25"
+ },
+ {
+  "tavola": "NU-MAC-0047",
+  "file": [
+   "W_Offerte\\Offerte_2024\\293-24\\Mauro\\293_24.dwg"
+  ],
+  "W": 500,
+  "I_titolo": 6500,
+  "kw": 2.2,
+  "pam": "PAM100",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25",
+  "data": "24/08/2020",
+  "fonte": "CAD"
+ },
+ {
+  "tavola": "NU-MAC-0048",
+  "file": [
+   "W_Offerte\\Offerte_2021\\464_21\\offerta nu.DWG",
+   "W_Offerte\\Offerte_2021\\618_21\\NU_FAVRIN.DWG",
+   "W_Offerte\\Offerte_2021\\619_21\\619_21.dwg",
+   "W_Offerte\\Offerte_2024\\074_24\\074_24.dwg",
+   "W_Offerte\\Offerte_2024\\172-24\\172-24.dwg",
+   "W_Offerte\\Offerte_2024\\195-24\\195_24.dwg",
+   "W_Offerte\\Offerte_2024\\354-24\\354-24.dwg",
+   "W_Offerte\\Offerte_2024\\354-24\\NU-MAC-0048-R7.DWG",
+   "W_Offerte\\Offerte_2024\\527-24\\527-24-NASTRO.dwg",
+   "_server_favrin\\W_Offerte\\Offerte_2023\\667_23\\NU-MAC-0048-R7.pdf",
+   "_server_favrin\\W_Offerte\\Offerte_2024\\354-24\\NU-MAC-0048-R7.pdf"
+  ],
+  "W": 500,
+  "I_titolo": 7000,
+  "kw": 2.2,
+  "pam": "PAM100",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 6,
+  "cilindro": "ALES 60 STELO 40 CORSA 690",
+  "pompa": "PAM-T25",
+  "angoli": "24.53 42.7",
+  "data": "24/08/2020",
+  "fonte": "CAD",
+  "rev_file": "7"
+ },
+ {
+  "tavola": "NU-MAC-0051",
+  "file": [
+   "V_Luca\\Varie\\DISEGNI OFFERTE\\SYTTECNOLOGIA\\289_18\\NU_70_400.DWG"
+  ],
+  "W": 700,
+  "I_titolo": 4000,
+  "kw": 1.5,
+  "pam": "PAM90",
+  "riduttore": "NMRV_P075 I=25 D=28",
+  "quadro_A": 4,
+  "cilindro": "ALES 50 STELO 30 CORSA 311",
+  "pompa": "PAM-T12",
+  "angoli": "27.44 42.94",
+  "data": "25/01/2018",
+  "fonte": "CAD"
+ }
+]

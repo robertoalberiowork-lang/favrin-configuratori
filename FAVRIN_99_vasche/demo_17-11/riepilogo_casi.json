@@ -1,0 +1,76 @@
+{
+ "1_VSS_S04_081_26": {
+  "costo": 17049.73,
+  "acquisti": 6046.53,
+  "carpenteria": 5375.24,
+  "lavoro": 5627.96,
+  "ore": 134.8,
+  "kg": 1791.7,
+  "prezzo_pagina": 28590.0,
+  "da_costo": 26250.0,
+  "ancore_pagina": 28590.0,
+  "ancore_cieca": 30910.0,
+  "listino": null,
+  "stampa": {
+   "n_st": 71,
+   "n_cf": 96,
+   "comuni": 65,
+   "tot_st": 5819.47
+  },
+  "avvisi": []
+ },
+ "2_VSS_bicoclea_610_26": {
+  "costo": 23128.52,
+  "acquisti": 7230.51,
+  "carpenteria": 8445.37,
+  "lavoro": 7452.64,
+  "ore": 175.9,
+  "kg": 2815.1,
+  "prezzo_pagina": 32100.0,
+  "da_costo": 34500.0,
+  "ancore_pagina": 32100.0,
+  "ancore_cieca": 31950.0,
+  "listino": null,
+  "stampa": null,
+  "avvisi": [
+   "Sezione fuori griglia: disegno nuovo (18 ore). A costo il disegno in piu' vale 990 euro a prezzo; il sovrapprezzo lo decide Alessandro."
+  ]
+ },
+ "2b_VSS_bicoclea_603_24_Drusian": {
+  "costo": 30010.14,
+  "acquisti": 9417.27,
+  "carpenteria": 11088.82,
+  "lavoro": 9504.05,
+  "ore": 225.3,
+  "kg": 3696.3,
+  "prezzo_pagina": 41680.0,
+  "da_costo": 44830.0,
+  "ancore_pagina": 41680.0,
+  "ancore_cieca": 40800.0,
+  "listino": null,
+  "stampa": {
+   "n_st": 86,
+   "n_cf": 82,
+   "comuni": 70,
+   "tot_st": 12219.31
+  },
+  "avvisi": [
+   "Sezione fuori griglia: disegno nuovo (18 ore). A costo il disegno in piu' vale 990 euro a prezzo; il sovrapprezzo lo decide Alessandro."
+  ]
+ },
+ "3_VSB_L4000_132_25": {
+  "costo": 9208.12,
+  "acquisti": 4826.18,
+  "carpenteria": 2080.68,
+  "lavoro": 2301.26,
+  "ore": 54.6,
+  "kg": 693.6,
+  "prezzo_pagina": 17400,
+  "da_costo": 12980.0,
+  "ancore_pagina": 11800.0,
+  "ancore_cieca": 11820.0,
+  "listino": 17400,
+  "stampa": null,
+  "avvisi": []
+ }
+}

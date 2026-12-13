@@ -1,0 +1,16 @@
+﻿15 tabelle NU distinte; 503 coppie codice-descrizione
+6da2b506c824 495 file, 2 visibili, 26 righe | CODICE | REV. | DESCRIZIONE | L=3000 ALTO/QUANTITA' | offerte: 001-22, 001-25, 002-23, 004-24, 006-26, 008-22
+213c7bc7ad30 8 file, 2 visibili, 17 righe | CODICE | REV. | DESCRIZIONE | n� | offerte: 097-21, 117-26, 136-26, 392-26, 482-26, 490-26
+0b22325d73f7 2 file, 1 visibili, 71 righe | CODICE | REV. | DESCRIZIONE | N�Pz. | offerte: 146-21
+24bd4e77f7b0 2 file, 0 visibili, 9 righe | CODICE | REVISIONE | DESCRIZIONE | N�Pz. | offerte: 374-25
+c6447db2a260 1 file, 0 visibili, 20 righe | CODICE | REV. | DESCRIZIONE | N�Pz. | offerte: 231-24
+43bd77efdf1a 1 file, 0 visibili, 95 righe | CODICE | REVISIONE | DESCRIZIONE | N�Pz. | offerte: 003-21
+8214e6fda152 1 file, 1 visibili, 7 righe | Passerella esistente | offerte: 236-21
+6a3e7d711f88 1 file, 1 visibili, 94 righe | N�P | offerte: 589-26
+fd43cdae5f15 1 file, 1 visibili, 5 righe | POS | CODICE | DESCRIZIONE | MATERIALE | QTA' | offerte: 358-13
+df721614caf9 1 file, 0 visibili, 104 righe | CODICE | DESCRIZIONE | offerte: 535-25
+f3c002ffd516 1 file, 0 visibili, 55 righe | CODICE | DESCRIZIONE | offerte: 535-25
+a29dc4026132 1 file, 1 visibili, 53 righe | N�P | offerte: 044-23
+990ff6f13774 1 file, 0 visibili, 16 righe | CODICE | REVISIONE | DESCRIZIONE | N�Pz. | offerte: 307-25
+cb1fa7fb7079 1 file, 0 visibili, 121 righe | CODICE | REV. | DESCRIZIONE | N�Pz. | offerte: 346-21
+2eb1f6514947 1 file, 0 visibili, 17 righe | CODICE | REVISIONE | DESCRIZIONE | N�Pz. | offerte: 321-21

@@ -1,0 +1,116 @@
+﻿{
+ "anni_regole": "2017-2023",
+ "anni_prova": "2024-2026",
+ "kw_con_prodotto": {
+  "voci": 481,
+  "uguali": 260,
+  "uguali_pct": 54,
+  "entro_un_gradino_pct": 86,
+  "piu_alta_pct": 30,
+  "piu_bassa_pct": 16
+ },
+ "kw_senza_prodotto": {
+  "voci": 481,
+  "uguali": 252,
+  "uguali_pct": 52,
+  "entro_un_gradino_pct": 82,
+  "piu_alta_pct": 34,
+  "piu_bassa_pct": 13
+ },
+ "kw_tabella_di_prima": {
+  "voci": 483,
+  "uguali": 283,
+  "uguali_pct": 59,
+  "entro_un_gradino_pct": 84,
+  "piu_alta_pct": 30,
+  "piu_bassa_pct": 11
+ },
+ "supporti_regola": {
+  "voci": 320,
+  "uguali": 259,
+  "uguali_pct": 81,
+  "entro_uno_pct": 98
+ },
+ "supporti_regola_di_prima": {
+  "voci": 320,
+  "uguali": 241,
+  "uguali_pct": 75,
+  "entro_uno_pct": 98
+ },
+ "tronconi_regola": {
+  "voci": 166,
+  "uguali": 150,
+  "uguali_pct": 90,
+  "entro_uno_pct": 99,
+  "ogni_mm": 9500
+ },
+ "tronconi_regola_di_prima_9500": {
+  "voci": 166,
+  "uguali": 150,
+  "uguali_pct": 90,
+  "entro_uno_pct": 99
+ },
+ "kw_per_prodotto": {
+  "altro": {
+   "voci": 19,
+   "uguali_pct": 37,
+   "senza_prodotto_pct": 32
+  },
+  "raspi": {
+   "voci": 104,
+   "uguali_pct": 45,
+   "senza_prodotto_pct": 25
+  },
+  "scarti di filtrazione": {
+   "voci": 12,
+   "uguali_pct": 33,
+   "senza_prodotto_pct": 50
+  },
+  "uva": {
+   "voci": 53,
+   "uguali_pct": 25,
+   "senza_prodotto_pct": 36
+  },
+  "vinaccia": {
+   "voci": 293,
+   "uguali_pct": 65,
+   "senza_prodotto_pct": 67
+  }
+ },
+ "scelta_su_2022_2023": {
+  "inizio": 2017,
+  "con_prodotto": true,
+  "nmin_prodotto": 10,
+  "monotono": true,
+  "voci": 313,
+  "uguali_pct": 50.8,
+  "entro_un_gradino_pct": 89.1
+ },
+ "voci": {
+  "tutte": 1693,
+  "regole": 1160,
+  "prova": 533,
+  "con_potenza": 1452,
+  "con_supporti_scritti": 971
+ }
+}
+{'inizio': 2017, 'con_prodotto': True, 'nmin_prodotto': 10, 'monotono': True, 'voci': 313, 'uguali_pct': 50.8, 'entro_un_gradino_pct': 89.1}
+{'inizio': 2017, 'con_prodotto': True, 'nmin_prodotto': 25, 'monotono': True, 'voci': 313, 'uguali_pct': 49.8, 'entro_un_gradino_pct': 88.2}
+{'inizio': 2019, 'con_prodotto': True, 'nmin_prodotto': 10, 'monotono': True, 'voci': 312, 'uguali_pct': 48.1, 'entro_un_gradino_pct': 87.5}
+{'inizio': 2017, 'con_prodotto': False, 'nmin_prodotto': None, 'monotono': True, 'voci': 313, 'uguali_pct': 47.0, 'entro_un_gradino_pct': 83.4}
+{'inizio': 2019, 'con_prodotto': True, 'nmin_prodotto': 25, 'monotono': True, 'voci': 312, 'uguali_pct': 46.5, 'entro_un_gradino_pct': 84.9}
+{'inizio': 2019, 'con_prodotto': False, 'nmin_prodotto': None, 'monotono': True, 'voci': 312, 'uguali_pct': 46.5, 'entro_un_gradino_pct': 83.3}
+{'inizio': 2020, 'con_prodotto': True, 'nmin_prodotto': 25, 'monotono': True, 'voci': 310, 'uguali_pct': 46.1, 'entro_un_gradino_pct': 83.2}
+{'inizio': 2020, 'con_prodotto': False, 'nmin_prodotto': None, 'monotono': True, 'voci': 310, 'uguali_pct': 45.5, 'entro_un_gradino_pct': 82.3}
+{"offerte": 1299, "uguali_alla_mediana": 653, "prodotto": {"vinaccia": {"offerte": 780, "scarto_medio_pct": 9, "piu_alta": 254, "piu_bassa": 65}, "raspi": {"offerte": 296, "scarto_medio_pct": -16, "piu_alta": 40, "piu_bassa": 160}, "uva": {"offerte": 99, "scarto_medio_pct": -5, "piu_alta": 17, "piu_bassa": 42}, "altro": {"offerte": 65, "scarto_medio_pct": -9, "piu_alta": 10, "piu_bassa": 26}, "scarti di filtrazione": {"offerte": 59, "scarto_medio_pct": 3, "piu_alta": 17, "piu_bassa": 15}}, "inclinazione": {"non scritta": {"offerte": 973, "scarto_medio_pct": 0, "piu_alta": 235, "piu_bassa": 226}, "45-59 gradi": {"offerte": 179, "scarto_medio_pct": 6, "piu_alta": 62, "piu_bassa": 21}, "30-44 gradi": {"offerte": 69, "scarto_medio_pct": -5, "piu_alta": 20, "piu_bassa": 28}, "60-74 gradi": {"offerte": 33, "scarto_medio_pct": 5, "piu_alta": 15, "piu_bassa": 12}, "75-89 gradi": {"offerte": 23, "scarto_medio_pct": -14, "piu_alta": 2, "piu_bassa": 11}, "90-104 gradi": {"offerte": 12, "scarto_medio_pct": -13, "piu_alta": 2, "piu_bassa": 5}}, "cliente": {"Longo Enoproject": {"offerte": 182, "scarto_medio_pct": -6, "piu_alta": 43, "piu_bassa": 54}, "Enoveneta": {"offerte": 179, "scarto_medio_pct": -3, "piu_alta": 42, "piu_bassa": 44}, "Diemme Enologia": {"offerte": 119, "scarto_medio_pct": -7, "piu_alta": 28, "piu_bassa": 44}, "Siprem": {"offerte": 97, "scarto_medio_pct": 2, "piu_alta": 22, "piu_bassa": 14}, "Barison Industry": {"offerte": 93, "scarto_medio_pct": 16, "piu_alta": 37, "piu_bassa": 12}, "L.A.S.I.": {"offerte": 56, "scarto_medio_pct": 5, "piu_alta": 15, "piu_bassa": 8}, "Della Toffola (Omnia Technologies)": {"offerte": 51, "scarto_medio_pct": -4, "piu_alta": 8, "piu_bassa": 13}, "Baccotech": {"offerte": 41, "scarto_medio_pct": 35, "piu_alta": 19, "piu_bassa": 5}, "Puleo": {"offerte": 33, "scarto_medio_pct": -1, "piu_alta": 5, "piu_bassa": 5}, "GB Giorgi": {"offerte": 30, "scarto_medio_pct": -7, "piu_alta": 9, "piu_bassa": 11}, "Centroeno": {"offerte": 28, "scarto_medio_pct": -2, "piu_alta": 7, "piu_bassa": 7}}, "anno": {"2025": {"offerte": 182, "scarto_medio_pct": -4, "piu_alta": 34, "piu_bassa": 46}, "2021": {"offerte": 175, "scarto_medio_pct": 2, "piu_alta": 53, "piu_bassa": 41}, "2022": {"offerte": 166, "scarto_medio_pct": 1, "piu_alta": 45, "piu_bassa": 38}, "2024": {"offerte": 134, "scarto_medio_pct": -7, "piu_alta": 22, "piu_bassa": 41}, "2018": {"offerte": 133, "scarto_medio_pct": 11, "piu_alta": 49, "piu_bassa": 26}, "2020": {"offerte": 129, "scarto_medio_pct": 0, "piu_alta": 31, "piu_bassa": 30}, "2023": {"offerte": 128, "scarto_medio_pct": 3, "piu_alta": 33, "piu_bassa": 28}, "2026": {"offerte": 117, "scarto_medio_pct": -6, "piu_alta": 24, "piu_bassa": 29}, "2019": {"offerte": 106, "scarto_medio_pct": 12, "piu_alta": 39, "piu_bassa": 21}, "2017": {"offerte": 29, "scarto_medio_pct": -10, "piu_alta": 8, "piu_bassa": 8}}}
+161 righe Potenze; 10 righe Supporti
+{'canala': 'U', 'D': 300, 'primo_dopo': 4500, 'ogni': 5000, 'offerte': 253, 'uguali_pct': 77, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'U', 'D': 400, 'primo_dopo': 4750, 'ogni': 5250, 'offerte': 492, 'uguali_pct': 84, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'U', 'D': 500, 'primo_dopo': 5000, 'ogni': 5750, 'offerte': 49, 'uguali_pct': 82, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'U', 'D': 'tutti', 'primo_dopo': 4500, 'ogni': 5000, 'offerte': 811, 'uguali_pct': 80, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'V', 'D': 400, 'primo_dopo': 5000, 'ogni': 4750, 'offerte': 33, 'uguali_pct': 70, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'V', 'D': 'tutti', 'primo_dopo': 3750, 'ogni': 6000, 'offerte': 49, 'uguali_pct': 67, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'bicoclea', 'D': 300, 'primo_dopo': 4500, 'ogni': 4750, 'offerte': 38, 'uguali_pct': 82, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'bicoclea', 'D': 400, 'primo_dopo': 4750, 'ogni': 5250, 'offerte': 69, 'uguali_pct': 70, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'bicoclea', 'D': 'tutti', 'primo_dopo': 4500, 'ogni': 4500, 'offerte': 111, 'uguali_pct': 70, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}
+{'canala': 'tutte', 'D': 'tutti', 'primo_dopo': 4750, 'ogni': 5250, 'offerte': 971, 'uguali_pct': 78, 'fonte': 'offerte 2017-2026 che scrivono i supporti (06_potenze_supporti.py)'}

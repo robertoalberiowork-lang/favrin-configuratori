@@ -1,0 +1,169 @@
+{
+ "famiglia": "NU",
+ "codice_macchina": "NU-CFG-500x7000",
+ "titolo": "Nastro elevatore NU 500x7000",
+ "parametri": {
+  "W": 500,
+  "I": 7000,
+  "KW": "auto",
+  "QUADRO": "onoff",
+  "TRAM": "standard",
+  "SCIVOLO": "nessuno",
+  "CAV": "idraulico",
+  "SGANCIO": false,
+  "VARIATORE": false,
+  "FONDO": false,
+  "PROBOSCIDE": false,
+  "TENSIONE": false,
+  "RULL": false,
+  "PRODOTTO": "uva intera",
+  "OFFERTA": "354-24",
+  "CLIENTE": "Enolazio"
+ },
+ "costo_acquisto": 3647.96,
+ "ore_stimate": 15.9,
+ "tariffa_oraria": 42.0,
+ "costo_lavoro": 667.8,
+ "costo_totale": 4315.76,
+ "listino": {
+  "righe": [
+   {
+    "voce": "Nastro NU 500x7000",
+    "qta": 1,
+    "prezzo": 8850,
+    "fonte": "listino 2026, foglio NU",
+    "importo": 8850
+   },
+   {
+    "voce": "Tramoggia standard",
+    "qta": 1,
+    "prezzo": 570,
+    "fonte": "listino 2026, foglio NU",
+    "importo": 570
+   },
+   {
+    "voce": "Cavalletto munito di N°04 Ruote girevoli con freno e regolabile in altezza tramite cilindro idraulico e leva manuale",
+    "qta": 1,
+    "prezzo": 1800,
+    "fonte": "listino 2026, foglio NU",
+    "importo": 1800
+   },
+   {
+    "voce": "Quadro elettrico ON - OFF con fungo di emergenza e documentazione C.E.",
+    "qta": 1,
+    "prezzo": 400,
+    "fonte": "listino 2026, foglio NU",
+    "importo": 400
+   }
+  ],
+  "totale": 11620,
+  "sconto_foglio_pct": 15.0,
+  "netto_foglio": 9877.0,
+  "note": [
+   "il foglio NU riporta in fondo uno sconto del 15%: il netto e' quello del foglio, non una politica nuova"
+  ],
+  "per_canale": [
+   {
+    "canale": "intermediario",
+    "rapporto": 0.717,
+    "prezzo": 8330.0,
+    "voci": 239,
+    "nota": "rivenditori, agenti, integratori (canale del volume 46)"
+   },
+   {
+    "canale": "cliente finale",
+    "rapporto": 0.832,
+    "prezzo": 9670.0,
+    "voci": 18,
+    "nota": "pochi casi: da leggere con cautela"
+   },
+   {
+    "canale": "non indicato",
+    "rapporto": 0.749,
+    "prezzo": 8700.0,
+    "voci": 52,
+    "nota": "offerte senza canale nel volume 46"
+   }
+  ]
+ },
+ "dxf": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24.dxf",
+ "png": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_f1.png",
+ "testo_offerta": "N°01 Nastro elevatore per uva intera interamente realizzato in AISI304 con le seguenti caratteristiche:\n- Telaio portante con struttura in tubolare per rendere completamente lavabile il trasportatore senza la rimozione di alcuna parte\n- Lunghezza utile (interasse tamburi): 7000 mm.\n- Larghezza trasportatore: 570 mm.\n- Larghezza utile palette di trasporto: 500 mm.\n- Altezza palette di trasporto: 50 mm.\n- Canala di gocciolamento con vasca per la raccolta di eventuale mosto munita di N°01 Attacco DN50F Scarico mosto\n- Tappeto in PVC compatibile con gli alimenti\n- Motoriduttore a vite senza fine con motore IP55 trifase 380 V. da 2,2 kW.\n- Tamburo motore rivestito in gomma\n- Tramoggia di carico larghezza 1200 mm. con altezza: 650 mm. da terra\n- Tramoggia di scarico\n- Cavalletto di sostegno regolabile tramite martinetto idraulico azionato da pompa manuale e con ruote\n- Altezza di scarico regolabile da 2887 a 4678 mm. circa\n- Quadro elettrico di comando con interruttore di marcia e fungo di emergenza\n- Portata indicativa 40÷45 m³/h a 0,44 m/s\n- Documentazione C.E.",
+ "avvisi": [
+  "interasse 7000: kit centrale, telaio, kit quadro e tubo passacavi hanno il codice solo per il 4500 (domanda D03)",
+  "potenza 2,2 kW dalle schede tecniche 2024 (uguale alle tavole NU-MAC)",
+  "tavola SolidWorks della taglia: NU-MAC-0048 (letta)"
+ ],
+ "copertura": {
+  "righe": 88,
+  "con_codice": 81,
+  "con_prezzo": 78,
+  "da_trovare": 5,
+  "per_stato": {
+   "da confermare": 3,
+   "da trovare": 5,
+   "confermato": 69,
+   "dedotto": 9,
+   "stima": 2
+  }
+ },
+ "creato": "2026-11-16 21:46:53",
+ "png_fogli": [
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_f1.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_f2.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_f3.png",
+  "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_f4.png"
+ ],
+ "csv": "C:\\Users\\rober\\Desktop\\DOCS DA USB\\favrin\\FAVRIN_101_configuratore_nu\\demo_17-11\\caso_3_lungo_354-24\\NU-CFG-500x7000_354-24_distinta.csv",
+ "vista_solidworks": {
+  "codice": "NU-MAC-0048",
+  "revisione": 7,
+  "W": 500,
+  "I": 7000,
+  "esatta": true
+ },
+ "h_scarico": [
+  2887,
+  4678
+ ],
+ "kw": 2.2,
+ "moduli_fondo": {
+  "3000": 2,
+  "2000": 0,
+  "1500": 0
+ },
+ "cavalletto_L": 7000,
+ "tavola_nu_mac": "NU-MAC-0048",
+ "quadro_onoff": "ME-KB6A",
+ "cilindro": "CILINDRO IDRAULICO NU L=6000 (ALES 60 STELO 40 CORSA 690)",
+ "pompa": "POMPA MAN.IDR.PAM-T25 - S.E. 25CC LT.3",
+ "confronto_consuntivi": {
+  "commesse": 402,
+  "anni": "2021-2026",
+  "materiali": {
+   "mediana": 3077.3,
+   "p25": 2686.2,
+   "p75": 3626.1,
+   "n": 400
+  },
+  "rapportini": {
+   "mediana": 564.2,
+   "p25": 384.4,
+   "p75": 920.0,
+   "n": 401
+  },
+  "servizi": {
+   "mediana": 430.0,
+   "p25": 310.0,
+   "p75": 664.2,
+   "n": 384
+  },
+  "venduto": {
+   "mediana": 7200.0,
+   "p25": 5900.0,
+   "p75": 8800.0,
+   "n": 402
+  },
+  "nota": "commesse ondaiQ con descrizione NU; costo_rap = lavoro registrato a rapportino"
+ }
+}

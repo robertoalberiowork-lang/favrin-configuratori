@@ -1,0 +1,23 @@
+Vasca a coclea VSB L=4000  VSB-4000
+Parametri: {"serie": "VSB", "sezione": "listino VSB", "L": 4000, "W": 2000, "H_opp": 1650, "H_sc": 900, "n_coclee": 1, "n_motori": 1, "kw": 3.0, "regolazione": "variatore", "antiponte": false, "chiusino": "idraulico_pompa", "sponda_idr": false, "protezione": "cancello_manuale", "griglia": false, "quadro": true, "antionda": false, "sp": 2.0}
+Griglia: in griglia (listino VSB)
+
+COSTO
+  commerciali (distinta Onda): 4.826 euro, 76 righe, 76 con prezzo, stati {'da confermare': 4, 'confermato': 4, 'dedotto': 68}
+  carpenteria: 694 kg x 3.0 euro/kg = 2.081 euro (fiancate 230, testate 106, telai 298, tunnel 26, bicoclea 0)
+  lavoro: 54.6 ore (officina 50.6, disegno 4.0) = 2.301 euro
+  TOTALE COSTO: 9.208 euro
+  costo senza le ore di disegno (confrontabile col consuntivo, come la prova a ritroso): 9.008 euro
+
+PREZZO
+  proposto dalla pagina: 17.400 euro (listino 2026 lordo)
+  da costo x ricarico: 12.980 euro
+  offerte simili, modo pagina: 11.800 euro
+  offerte simili, modo cieco (solo offerte precedenti): 11.820 euro
+  ATTENZIONE: nel modo pagina tra le offerte simili c'e' l'offerta vera 132_25
+  voci di listino 2026: Vasca tipo "B" L=4000 14.900; Protezione antinfortunistica mobile manuale "a cancello" con 1.350; Quadro elettrico azionamento coclea 1.150
+  listino 2026 lordo: 17.400 euro
+
+AVVISI
+
+FILE: VSB-4000_132_25_demo.dxf, VSB-4000_132_25_demo.png

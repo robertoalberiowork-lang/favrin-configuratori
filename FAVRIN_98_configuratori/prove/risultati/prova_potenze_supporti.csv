@@ -1,0 +1,534 @@
+﻿offerta;anno;cliente;tipo;canala;D;L;classe;kw;supporti;incl;tronconi;kw_regola;kw_regola_senza_prodotto;kw_tabella_prima;chiave_kw;supporti_regola;supporti_regola_prima;chiave_supporti;tronconi_regola;tronconi_regola_prima
+004_24;2024;Barison Industry;elevatore;U;300;4000;vinaccia;3.0;;;;4.0;3.0;3.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+004_24;2024;Barison Industry;trasportatore;U;300;1800;vinaccia;3.0;;;;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+013_24;2024;Enoveneta;trasportatore;U;300;4000;vinaccia;3.0;0;;1;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+013_24;2024;Enoveneta;elevatore;U;400;4000;vinaccia;5.5;;90;;5.5;5.5;3.0;elevatore U 400 vinaccia;0;0;U 400;1;1
+013_24;2024;Enoveneta;trasportatore;U;300;2000;vinaccia;2.2;0;;;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+031_24;2024;Cadalpe;elevatore;U;200;6500;altro;2.2;;45;;3.0;3.0;2.2;elevatore U 200 *;1;1;U *;1;1
+038_24;2024;Enoveneta;elevatore;U;500;7000;uva;7.5;;30;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+051_24;2024;Della Toffola (Omnia Technologies);trasportatore;U;400;18000;vinaccia;15.0;3;;2;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;2;2
+051_24;2024;Della Toffola (Omnia Technologies);elevatore;U;400;8000;vinaccia;9.2;1;45;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+052_24;2024;Diemme Enologia;trasportatore;U;400;12500;vinaccia;9.2;2;;2;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+056_24;2024;Longo Enoproject;elevatore;U;400;11000;vinaccia;11.0;2;35;2;11.0;11.0;11.0;elevatore U 400 vinaccia;2;2;U 400;2;2
+056_24;2024;Longo Enoproject;trasportatore;U;400;15000;vinaccia;11.0;2;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+056_24;2024;Longo Enoproject;trasportatore;U;400;7000;vinaccia;11.0;1;;;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+056_24;2024;Longo Enoproject;elevatore;U;300;13500;raspi;5.5;;30;2;11.0;9.2;5.5;elevatore U 300 raspi;2;2;U 300;2;2
+056_24;2024;Longo Enoproject;trasportatore;U;300;17000;scarti di filtrazione;7.5;3;;;3.0;7.5;7.5;trasportatore U 300 scarti di filtrazione;3;3;U 300;2;2
+069_24;2024;Longo Enoproject;trasportatore;U;400;6100;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+069_24;2024;Longo Enoproject;elevatore;U;400;16000;vinaccia;18.5;3;35;2;15.0;15.0;18.5;elevatore U 400 vinaccia;3;2;U 400;2;2
+071_24;2024;Della;elevatore;bicoclea;400;8000;uva;7.5;;;;9.2;9.2;7.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+079_24;2024;Della Toffola (Omnia Technologies);elevatore;U;400;9000;raspi;5.5;;90;;5.5;11.0;11.0;elevatore U 400 raspi;1;1;U 400;1;1
+088_24;2024;Gbm;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+088_24;2024;Gbm;elevatore;U;400;6000;vinaccia;7.5;1;50;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+137_24;2024;L.A.S.I.;trasportatore;bicoclea;300;3200;vinaccia;;0;;;3.0;3.0;4.0;trasportatore bicoclea 300 *;0;0;bicoclea 300;1;1
+137_24;2024;L.A.S.I.;trasportatore;U;400;3000;vinaccia;3.0;0;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+137_24;2024;L.A.S.I.;elevatore;U;400;7000;vinaccia;9.2;1;;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+137_24;2024;L.A.S.I.;trasportatore;U;400;1700;vinaccia;2.2;0;;;3.0;2.2;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+137_24;2024;L.A.S.I.;elevatore;U;400;5000;vinaccia;4.0;1;;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+138_24;2024;Longo Enoproject;trasportatore;V;400;5300;vinaccia;4.0;0;;;5.5;5.5;4.0;trasportatore V 400 *;1;1;V 400;1;1
+138_24;2024;Longo Enoproject;elevatore;U;400;9500;vinaccia;7.5;1;45;;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;1;1
+138_24;2024;Longo Enoproject;trasportatore;U;400;8000;vinaccia;5.5;1;;;7.5;7.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+138_24;2024;Longo Enoproject;trasportatore;U;400;9500;vinaccia;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+140_24;2024;GB Giorgi;trasportatore;U;400;14500;raspi;7.5;;;2;5.5;11.0;11.0;trasportatore U 400 raspi;2;2;U 400;2;2
+140_24;2024;GB Giorgi;elevatore;U;400;5000;raspi;4.0;;;;4.0;7.5;5.5;elevatore U 400 raspi;1;0;U 400;1;1
+140_24;2024;GB Giorgi;trasportatore;U;400;22000;vinaccia;18.5;3;;3;18.5;18.5;18.5;trasportatore U 400 vinaccia;4;4;U 400;3;3
+140_24;2024;GB Giorgi;elevatore;U;400;6000;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+153_24;2024;Enol;elevatore;bicoclea;400;8500;uva;7.5;;30;;9.2;9.2;7.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+168_24;2024;Diemme Enologia;trasportatore;U;300;3800;scarti di filtrazione;2.2;1;;;3.0;2.2;3.0;trasportatore U 300 scarti di filtrazione;0;0;U 300;1;1
+168_24;2024;Diemme Enologia;elevatore;U;300;5000;scarti di filtrazione;3.0;1;;;4.0;4.0;4.0;elevatore U 300 *;1;0;U 300;1;1
+171_24;2024;Dm Tecnologie;trasportatore;V;400;8500;vinaccia;7.5;;;;11.0;11.0;7.5;trasportatore V 400 *;1;1;V 400;1;1
+171_24;2024;Dm Tecnologie;elevatore;U;400;5000;vinaccia;5.5;;;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+174_24;2024;Longo Enoproject;trasportatore;U;400;23500;raspi;9.2;;;4;9.2;18.5;18.5;trasportatore U 400 raspi;4;4;U 400;3;3
+174_24;2024;Longo Enoproject;elevatore;U;400;6000;raspi;3.0;;;;4.0;7.5;7.5;elevatore U 400 raspi;1;1;U 400;1;1
+174_24;2024;Longo Enoproject;trasportatore;U;400;12000;raspi;3.0;;;2;5.5;9.2;9.2;trasportatore U 400 raspi;2;2;U 400;2;2
+174_24;2024;Longo Enoproject;elevatore;U;400;18500;raspi;9.2;;;3;7.5;15.0;18.5;elevatore U 400 raspi;3;3;U 400;2;2
+174_24;2024;Longo Enoproject;trasportatore;U;400;10000;raspi;5.5;;;2;5.5;7.5;7.5;trasportatore U 400 raspi;1;1;U 400;2;2
+174_24;2024;Longo Enoproject;trasportatore;U;400;5000;raspi;3.0;;;;4.0;4.0;4.0;trasportatore U 400 raspi;1;0;U 400;1;1
+174_24;2024;Longo Enoproject;trasportatore;bicoclea;400;25000;vinaccia;;2;;4;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;5;4;bicoclea 400;3;3
+174_24;2024;Longo Enoproject;elevatore;bicoclea;400;15300;vinaccia;;3;45;2;11.0;11.0;11.0;elevatore bicoclea 400 *;3;2;bicoclea 400;2;2
+174_24;2024;Longo Enoproject;trasportatore;bicoclea;400;10000;vinaccia;;2;;1;11.0;7.5;7.5;trasportatore bicoclea 400 vinaccia;2;1;bicoclea 400;2;2
+174_24;2024;Longo Enoproject;trasportatore;bicoclea;400;8500;vinaccia;;1;;1;9.2;7.5;7.5;trasportatore bicoclea 400 vinaccia;1;1;bicoclea 400;1;1
+174_24;2024;Longo Enoproject;trasportatore;U;500;6500;vinaccia;;1;;1;7.5;7.5;7.5;trasportatore U 500 vinaccia;1;1;U 500;1;1
+182_24;2024;Cadalpe;trasportatore;U;200;4000;raspi;;;2;;1.5;1.5;2.2;trasportatore U 200 *;0;0;U *;1;1
+184_24;2024;Longo Enoproject;trasportatore;U;400;1000;raspi;1.5;;90;;1.5;1.5;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+184_24;2024;Longo Enoproject;trasportatore;U;400;15000;raspi;5.5;;;2;5.5;11.0;11.0;trasportatore U 400 raspi;2;2;U 400;2;2
+191_24;2024;Barison Industry;elevatore;U;300;9000;vinaccia;5.5;1;;;5.5;5.5;5.5;elevatore U 300 vinaccia;1;1;U 300;1;1
+191_24;2024;Barison Industry;trasportatore;U;300;4500;vinaccia;3.0;;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+191_24;2024;Barison Industry;trasportatore;U;300;3000;vinaccia;2.2;;;;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+197_24;2024;Enoveneta;trasportatore;U;300;1000;raspi;1.5;;80;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+200_24;2024;Enoveneta;trasportatore;U;400;14000;vinaccia;11.0;2;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+217_24;2024;Intercom;trasportatore;U;400;8500;vinaccia;5.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+220_24;2024;Longo Enoproject;trasportatore;U;400;9500;vinaccia;7.5;1;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+220_24;2024;Longo Enoproject;elevatore;U;400;6500;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+220_24;2024;Longo Enoproject;trasportatore;U;400;10000;vinaccia;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+220_24;2024;Longo Enoproject;trasportatore;U;400;5000;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+221_24;2024;Longo Enoproject;trasportatore;U;400;9500;vinaccia;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+221_24;2024;Longo Enoproject;trasportatore;U;400;4500;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+226_24;2024;Longo Enoproject;elevatore;bicoclea;400;6500;uva;5.5;;40;;9.2;9.2;5.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+233_24;2024;Longo Enoproject;elevatore;V;500;6500;uva;11.0;;36;;7.5;9.2;9.2;elevatore U 500 uva;1;1;V *;1;1
+233_24;2024;Longo Enoproject;trasportatore;U;500;3500;uva;2.2;;;;3.0;3.0;3.0;trasportatore U 500 *;0;0;U 500;1;1
+233_24;2024;Longo Enoproject;trasportatore;U;500;8500;raspi;5.5;1;;1;15.0;15.0;11.0;trasportatore U 500 *;1;1;U 500;1;1
+233_24;2024;Longo Enoproject;elevatore;bicoclea;500;9000;raspi;7.5;0;;1;11.0;11.0;11.0;elevatore U 500 *;1;1;bicoclea *;1;1
+257_24;2024;Enoveneta;trasportatore;U;400;3000;raspi;2.2;;;;3.0;3.0;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+277_24;2024;Diemme Enologia;elevatore;U;400;8500;uva;11.0;;40;;7.5;9.2;9.2;elevatore U 400 uva;1;1;U 400;1;1
+283_24;2024;Kalywino;trasportatore;U;400;15000;vinaccia;11.0;3;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+283_24;2024;Kalywino;trasportatore;U;400;8000;vinaccia;7.5;1;;1;7.5;7.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+284_24;2024;Imex;trasportatore;V;500;3500;vinaccia;4.0;0;;;4.0;3.0;3.0;trasportatore U 500 vinaccia;1;0;V *;1;1
+296_24;2024;Longo Enoproject;trasportatore;U;400;2500;vinaccia;3.0;;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+296_24;2024;Longo Enoproject;trasportatore;U;400;14000;vinaccia;11.0;2;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+305_24;2024;Longo Enoproject;elevatore;U;400;2500;uva;3.0;;50;;4.0;4.0;3.0;elevatore U 400 uva;0;0;U 400;1;1
+315_24;2024;Enoveneta;elevatore;U;300;11000;raspi;5.5;;35;2;11.0;5.5;5.5;elevatore U 300 raspi;2;2;U 300;2;2
+319_24;2024;Longo Enoproject;trasportatore;V;300;1800;uva;2.2;;;;4.0;4.0;2.2;trasportatore V 300 *;0;0;V *;1;1
+319_24;2024;Longo Enoproject;elevatore;U;400;5500;raspi;7.5;;50;;4.0;7.5;7.5;elevatore U 400 raspi;1;1;U 400;1;1
+356_24;2024;Enoveneta;trasportatore;V;400;6000;vinaccia;5.5;2;;;5.5;5.5;5.5;trasportatore V 400 *;1;1;V 400;1;1
+356_24;2024;Enoveneta;elevatore;U;400;6000;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+359_24;2024;Contesse;trasportatore;U;400;11000;vinaccia;9.2;3;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+359_24;2024;Contesse;elevatore;U;400;7500;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+362_24;2024;Longo Enoproject;elevatore;bicoclea;500;5000;uva;7.5;;40;;7.5;9.2;7.5;elevatore U 500 uva;1;0;bicoclea *;1;1
+378_24;2024;Puleo;elevatore;U;400;7000;altro;5.5;0;;;7.5;7.5;9.2;elevatore U 400 altro;1;1;U 400;1;1
+394_24;2024;Gbm;trasportatore;U;400;5000;raspi;3.0;;;;4.0;4.0;4.0;trasportatore U 400 raspi;1;0;U 400;1;1
+394_24;2024;Gbm;elevatore;U;400;8000;raspi;5.5;;90;;5.5;9.2;9.2;elevatore U 400 raspi;1;1;U 400;1;1
+394_24;2024;Gbm;trasportatore;U;400;3000;raspi;2.2;;;;3.0;3.0;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+396_24;2024;Diemme Enologia;trasportatore;U;500;3500;raspi;;;;;3.0;3.0;3.0;trasportatore U 500 *;0;0;U 500;1;1
+396_24;2024;Diemme Enologia;elevatore;U;500;12500;raspi;11.0;;50;2;22.0;22.0;11.0;elevatore U 500 *;2;2;U 500;2;2
+397_24;2024;Puleo;trasportatore;U;400;8000;vinaccia;7.5;1;;1;7.5;7.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+397_24;2024;Puleo;elevatore;U;400;9000;vinaccia;11.0;1;45;;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;1;1
+399_24;2024;Meccanica;trasportatore;U;300;5000;scarti di filtrazione;3.0;0;;;3.0;3.0;3.0;trasportatore U 300 scarti di filtrazione;1;0;U 300;1;1
+402_24;2024;Barison Industry;elevatore;U;200;4000;vinaccia;2.2;;;;2.2;2.2;2.2;elevatore U 200 *;0;0;U *;1;1
+437_24;2024;Siprem;trasportatore;U;400;10000;vinaccia;7.5;1;;2;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+456_24;2024;Siprem;trasportatore;U;400;11000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+456_24;2024;Siprem;elevatore;U;400;6000;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+463_24;2024;Enologia;trasportatore;U;400;10500;raspi;5.5;;;2;5.5;7.5;9.2;trasportatore U 400 raspi;2;1;U 400;2;2
+463_24;2024;Enologia;elevatore;U;500;10000;raspi;7.5;;;1;11.0;11.0;11.0;elevatore U 500 *;1;1;U 500;2;2
+467_24;2024;Diemme Enologia;elevatore;U;400;6000;altro;4.0;1;45;;7.5;7.5;7.5;elevatore U 400 altro;1;1;U 400;1;1
+467_24;2024;Diemme Enologia;trasportatore;U;400;8500;altro;3.0;1;;;7.5;7.5;7.5;trasportatore U 400 *;1;1;U 400;1;1
+469_24;2024;Diemme Enologia;elevatore;U;300;4500;altro;;;;;4.0;4.0;4.0;elevatore U 300 *;0;0;U 300;1;1
+479_24;2024;Siprem;elevatore;U;400;8000;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+488_24;2024;Cadalpe;elevatore;U;300;6700;vinaccia;;1;40;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+507_24;2024;L.A.S.I.;trasportatore;bicoclea;300;12200;vinaccia;5.5;3;;2;4.0;4.0;5.5;trasportatore bicoclea 300 *;2;2;bicoclea 300;2;2
+507_24;2024;L.A.S.I.;trasportatore;U;300;1500;raspi;1.5;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+522_24;2024;Diemme Enologia;trasportatore;U;400;1500;raspi;1.5;;;;1.5;2.2;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+522_24;2024;Diemme Enologia;elevatore;U;400;8500;raspi;5.5;;;;5.5;9.2;9.2;elevatore U 400 raspi;1;1;U 400;1;1
+522_24;2024;Diemme Enologia;trasportatore;U;400;10200;vinaccia;11.0;2;;2;7.5;7.5;9.2;trasportatore U 400 vinaccia;2;1;U 400;2;2
+522_24;2024;Diemme Enologia;elevatore;U;400;7000;vinaccia;9.2;1;45;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+525_24;2024;Trecieffe;trasportatore;U;400;20000;vinaccia;15.0;3;;2;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;3;3
+530_24;2024;Raia;elevatore;U;400;4500;uva;4.0;;;;4.0;5.5;4.0;elevatore U 400 uva;0;0;U 400;1;1
+531_24;2024;Siprem;elevatore;U;300;11000;raspi;5.5;;70;2;11.0;5.5;5.5;elevatore U 300 raspi;2;2;U 300;2;2
+531_24;2024;Siprem;trasportatore;U;300;5500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+531_24;2024;Siprem;elevatore;U;300;7000;vinaccia;4.0;1;50;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+531_24;2024;Siprem;trasportatore;U;300;7000;vinaccia;4.0;2;;1;4.0;4.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+531_24;2024;Siprem;trasportatore;U;400;11000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+531_24;2024;Siprem;trasportatore;U;300;3000;vinaccia;1.5;0;;;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+531_24;2024;Siprem;elevatore;U;400;7000;vinaccia;9.2;1;50;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+537_24;2024;Longo Enoproject;trasportatore;U;400;6000;vinaccia;5.5;1;;1;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+537_24;2024;Longo Enoproject;elevatore;U;400;8000;vinaccia;9.2;1;45;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+540_24;2024;Puleo;trasportatore;U;400;19400;vinaccia;15.0;3;;2;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;3;3
+540_24;2024;Puleo;elevatore;U;400;6500;vinaccia;7.5;1;52;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+545_24;2024;Siprem;elevatore;U;500;8000;uva;11.0;;;;7.5;9.2;11.0;elevatore U 500 uva;1;1;U 500;1;1
+549_24;2024;Centroeno;trasportatore;U;400;4500;uva;5.5;;;1;2.2;4.0;4.0;trasportatore U 400 uva;0;0;U 400;1;1
+549_24;2024;Centroeno;trasportatore;U;300;4000;uva;2.2;;;1;2.2;2.2;3.0;trasportatore U 300 uva;0;0;U 300;1;1
+551_24;2024;Puleo;trasportatore;U;400;5000;vinaccia;4.0;1;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+559_24;2024;Longo Enoproject;trasportatore;U;400;2500;vinaccia;3.0;0;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+559_24;2024;Longo Enoproject;elevatore;U;400;9000;vinaccia;11.0;1;45;;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;1;1
+566_24;2024;Dm Tecnologie;trasportatore;U;400;5500;vinaccia;4.0;1;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;1;U 400;1;1
+566_24;2024;Dm Tecnologie;elevatore;U;400;5000;vinaccia;5.5;1;;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+568_24;2024;Enoveneta;trasportatore;U;400;5500;vinaccia;4.0;1;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;1;U 400;1;1
+568_24;2024;Enoveneta;elevatore;U;400;5000;vinaccia;5.5;1;;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+573_24;2024;Intercom;trasportatore;U;300;2000;vinaccia;2.2;0;;1;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+573_24;2024;Intercom;elevatore;U;300;4500;vinaccia;4.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+575_24;2024;Della Toffola (Omnia Technologies);trasportatore;U;400;11000;raspi;5.5;;;;5.5;9.2;9.2;trasportatore U 400 raspi;2;2;U 400;2;2
+575_24;2024;Della Toffola (Omnia Technologies);elevatore;U;400;6000;raspi;4.0;;90;;4.0;7.5;7.5;elevatore U 400 raspi;1;1;U 400;1;1
+575_24;2024;Della Toffola (Omnia Technologies);trasportatore;U;400;6000;raspi;7.5;;;;4.0;4.0;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+578_24;2024;Longo Enoproject;trasportatore;U;400;25800;vinaccia;;2;;3;18.5;18.5;18.5;trasportatore U 400 vinaccia;5;4;U 400;3;3
+578_24;2024;Longo Enoproject;elevatore;bicoclea;400;14600;vinaccia;15.0;2;24;;11.0;11.0;11.0;elevatore bicoclea 400 *;3;2;bicoclea 400;2;2
+597_24;2024;Puleo;trasportatore;U;400;13000;vinaccia;11.0;3;;2;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+597_24;2024;Puleo;elevatore;U;400;7000;vinaccia;7.5;1;55;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+602_24;2024;Enoveneta;trasportatore;U;300;5500;vinaccia;3.0;1;;1;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+602_24;2024;Enoveneta;elevatore;U;300;5000;vinaccia;4.0;1;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;0;U 300;1;1
+610_24;2024;Enoveneta;elevatore;V;500;6500;uva;11.0;;36;;7.5;9.2;9.2;elevatore U 500 uva;1;1;V *;1;1
+610_24;2024;Enoveneta;trasportatore;U;500;3500;uva;2.2;;;;3.0;3.0;3.0;trasportatore U 500 *;0;0;U 500;1;1
+610_24;2024;Enoveneta;elevatore;bicoclea;500;6500;uva;11.0;;36;;7.5;9.2;11.0;elevatore U 500 uva;1;1;bicoclea *;1;1
+610_24;2024;Enoveneta;trasportatore;U;500;17500;raspi;9.2;4;;2;18.5;18.5;22.0;trasportatore U 500 *;3;3;U 500;2;2
+610_24;2024;Enoveneta;trasportatore;U;500;4500;raspi;3.0;0;;1;3.0;3.0;3.0;trasportatore U 500 *;0;0;U 500;1;1
+610_24;2024;Enoveneta;elevatore;U;500;10500;raspi;9.2;;;2;11.0;11.0;11.0;elevatore U 500 *;1;1;U 500;2;2
+610_24;2024;Enoveneta;trasportatore;U;500;1800;raspi;2.2;;;;3.0;3.0;3.0;trasportatore U 500 *;0;0;U 500;1;1
+610_24;2024;Enoveneta;trasportatore;U;400;7500;raspi;4.0;1;;;4.0;5.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+617_24;2024;Diemme Enologia;trasportatore;U;400;9000;altro;5.5;1;;1;7.5;7.5;7.5;trasportatore U 400 *;1;1;U 400;1;1
+617_24;2024;Diemme Enologia;elevatore;U;400;12000;vinaccia;11.0;2;25;2;15.0;15.0;11.0;elevatore U 400 vinaccia;2;2;U 400;2;2
+617_24;2024;Diemme Enologia;trasportatore;U;400;6500;raspi;4.0;1;;;4.0;5.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+620_24;2024;Siprem;trasportatore;U;500;7800;vinaccia;9.2;1;;1;15.0;15.0;11.0;trasportatore U 500 vinaccia;1;1;U 500;1;1
+620_24;2024;Siprem;trasportatore;U;500;15000;vinaccia;11.0;2;;2;15.0;15.0;18.5;trasportatore U 500 vinaccia;2;2;U 500;2;2
+620_24;2024;Siprem;elevatore;U;500;8000;vinaccia;11.0;1;45;;11.0;9.2;11.0;elevatore U 500 vinaccia;1;1;U 500;1;1
+629_24;2024;Enoveneta;trasportatore;U;400;7500;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+629_24;2024;Enoveneta;elevatore;U;400;4500;vinaccia;5.5;;;;5.5;5.5;4.0;elevatore U 400 vinaccia;0;0;U 400;1;1
+629_24;2024;Enoveneta;trasportatore;U;400;2500;vinaccia;2.2;;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+639_24;2024;Siprem;trasportatore;U;500;24000;vinaccia;;4;;3;22.0;22.0;22.0;trasportatore U 500 vinaccia;4;4;U 500;3;3
+647_24;2024;Enoveneta;trasportatore;U;300;1000;raspi;1.5;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+647_24;2024;Enoveneta;elevatore;U;300;3500;raspi;2.2;;70;;3.0;3.0;3.0;elevatore U 300 raspi;0;0;U 300;1;1
+647_24;2024;Enoveneta;trasportatore;U;300;2500;raspi;2.2;;;;1.5;2.2;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+001_25;2025;Siprem;elevatore;U;400;10200;vinaccia;11.0;2;33;;11.0;11.0;11.0;elevatore U 400 vinaccia;2;1;U 400;2;2
+001_25;2025;Siprem;trasportatore;U;400;13500;vinaccia;11.0;2;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+001_25;2025;Siprem;elevatore;U;400;10200;vinaccia;11.0;2;33;;11.0;11.0;11.0;elevatore U 400 vinaccia;2;1;U 400;2;2
+001_25;2025;Siprem;elevatore;U;400;10200;vinaccia;11.0;2;33;;11.0;11.0;11.0;elevatore U 400 vinaccia;2;1;U 400;2;2
+001_25;2025;Siprem;elevatore;U;400;13500;vinaccia;15.0;2;40;;15.0;15.0;15.0;elevatore U 400 vinaccia;2;2;U 400;2;2
+002_25;2025;Barison Industry;trasportatore;U;400;3500;raspi;;0;;;3.0;3.0;4.0;trasportatore U 400 raspi;0;0;U 400;1;1
+002_25;2025;Barison Industry;trasportatore;U;400;6300;raspi;;1;;;4.0;5.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+002_25;2025;Barison Industry;trasportatore;U;400;5000;vinaccia;3.0;0;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+002_25;2025;Barison Industry;trasportatore;U;400;26800;vinaccia;11.0;4;;3;18.5;18.5;18.5;trasportatore U 400 vinaccia;5;4;U 400;3;3
+006_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;10000;vinaccia;7.5;2;;2;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+006_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;6000;vinaccia;7.5;1;50;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+007_25;2025;Bev Tech;elevatore;U;300;9500;altro;5.5;1;30;2;5.5;5.5;5.5;elevatore U 300 *;1;1;U 300;1;1
+011_25;2025;Puleo;trasportatore;U;400;6500;vinaccia;5.5;1;;;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+014_25;2025;Diemme Enologia;trasportatore;U;400;1500;raspi;2.2;;;;1.5;2.2;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+026_25;2025;Bev Tech;elevatore;U;150;3000;altro;1.5;;;;;;;;0;0;U *;1;1
+029_25;2025;Intercom;trasportatore;U;400;10000;vinaccia;7.5;2;;2;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+029_25;2025;Intercom;elevatore;U;400;7000;vinaccia;9.2;1;30;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+030_25;2025;Dm Tecnologie;trasportatore;U;400;6000;vinaccia;5.5;1;;1;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+030_25;2025;Dm Tecnologie;elevatore;U;400;5500;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+036_25;2025;Puleo;trasportatore;U;400;16000;vinaccia;11.0;3;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;3;2;U 400;2;2
+036_25;2025;Puleo;elevatore;U;400;8500;vinaccia;9.2;1;49;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+042_25;2025;Inoxmarca;elevatore;U;400;4500;uva;4.0;;35;;4.0;5.5;4.0;elevatore U 400 uva;0;0;U 400;1;1
+047_25;2025;Barison Industry;elevatore;U;300;5000;vinaccia;4.0;;50;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;0;U 300;1;1
+048_25;2025;Longo Enoproject;trasportatore;U;300;7800;vinaccia;4.0;1;;;4.0;4.0;4.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+049_25;2025;L.A.S.I.;trasportatore;U;400;10000;vinaccia;7.5;1;;2;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+049_25;2025;L.A.S.I.;elevatore;U;400;2000;vinaccia;2.2;;;;5.5;4.0;3.0;elevatore U 400 vinaccia;0;0;U 400;1;1
+049_25;2025;L.A.S.I.;elevatore;U;400;6000;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+051_25;2025;Siprem;trasportatore;U;400;27000;raspi;9.2;;;;9.2;18.5;18.5;trasportatore U 400 raspi;5;4;U 400;3;3
+051_25;2025;Siprem;trasportatore;U;400;21000;raspi;7.5;;;;9.2;15.0;18.5;trasportatore U 400 raspi;4;3;U 400;3;3
+054_25;2025;Longo Enoproject;trasportatore;U;400;4000;uva;4.0;;;;2.2;4.0;4.0;trasportatore U 400 uva;0;0;U 400;1;1
+054_25;2025;Longo Enoproject;trasportatore;U;400;6500;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+054_25;2025;Longo Enoproject;elevatore;U;400;9500;vinaccia;11.0;1;;;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;1;1
+070_25;2025;Baccotech;trasportatore;U;400;5000;vinaccia;4.0;0;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+070_25;2025;Baccotech;elevatore;U;400;6000;vinaccia;7.5;1;50;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+073_25;2025;Puleo;trasportatore;U;400;9000;vinaccia;7.5;2;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+073_25;2025;Puleo;elevatore;U;400;8000;vinaccia;9.2;1;45;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+086_25;2025;Enoveneta;trasportatore;U;400;6000;vinaccia;5.5;1;;1;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+086_25;2025;Enoveneta;elevatore;U;400;6000;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+088_25;2025;Siprem;trasportatore;U;400;7000;vinaccia;5.5;1;;;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+088_25;2025;Siprem;elevatore;U;400;6000;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+100_25;2025;Enoveneta;trasportatore;U;400;5500;vinaccia;4.0;1;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;1;U 400;1;1
+100_25;2025;Enoveneta;elevatore;U;400;5500;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+106_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;25000;raspi;11.0;;;3;9.2;18.5;18.5;trasportatore U 400 raspi;4;4;U 400;3;3
+106_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;8000;raspi;4.0;0;;1;4.0;7.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+106_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;8000;raspi;4.0;0;;1;4.0;7.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+118_25;2025;Pandolfini;trasportatore;U;300;5000;vinaccia;4.0;1;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;1;0;U 300;1;1
+118_25;2025;Pandolfini;elevatore;U;300;7000;vinaccia;4.0;;90;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+120_25;2025;Siprem;elevatore;U;400;3700;vinaccia;4.0;;55;;5.5;5.5;3.0;elevatore U 400 vinaccia;0;0;U 400;1;1
+120_25;2025;Siprem;trasportatore;U;400;12000;vinaccia;9.2;2;;;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+120_25;2025;Siprem;elevatore;U;400;10500;vinaccia;9.2;2;30;;11.0;11.0;11.0;elevatore U 400 vinaccia;2;1;U 400;2;2
+121_25;2025;L.A.S.I.;trasportatore;V;400;3500;vinaccia;;0;;;4.0;4.0;4.0;trasportatore V 400 *;0;0;V 400;1;1
+124_25;2025;Longo Enoproject;elevatore;U;400;10000;vinaccia;1.5;1;;2;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;2;2
+128_25;2025;Longo Enoproject;trasportatore;U;400;5000;uva;4.0;;;;2.2;4.0;4.0;trasportatore U 400 uva;1;0;U 400;1;1
+130_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;2000;vinaccia;3.0;0;;;3.0;2.2;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+130_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;6000;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+130_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;5000;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+131_25;2025;Longo Enoproject;trasportatore;U;400;1000;raspi;5.5;;90;;1.5;1.5;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+133_25;2025;Diemme Enologia;elevatore;bicoclea;400;7900;uva;9.2;;;;9.2;9.2;7.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+133_25;2025;Diemme Enologia;trasportatore;U;400;1500;raspi;1.5;;;;1.5;2.2;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+134_25;2025;Longo Enoproject;elevatore;bicoclea;400;14500;vinaccia;11.0;2;18;2;11.0;11.0;11.0;elevatore bicoclea 400 *;3;2;bicoclea 400;2;2
+135_25;2025;Intercom;trasportatore;U;400;9500;vinaccia;7.5;1;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+135_25;2025;Intercom;elevatore;U;400;7500;vinaccia;9.2;1;35;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+149_25;2025;Baccotech;elevatore;U;300;5500;vinaccia;4.0;1;55;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+150_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;9000;vinaccia;7.5;1;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+150_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;6500;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+150_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;11000;vinaccia;7.5;1;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+152_25;2025;Diemme Enologia;trasportatore;bicoclea;400;17000;vinaccia;;3;;2;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;3;3;bicoclea 400;2;2
+153_25;2025;Diemme Enologia;trasportatore;U;400;2700;raspi;2.2;;;;3.0;3.0;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+153_25;2025;Diemme Enologia;elevatore;U;400;6500;raspi;4.0;;;;4.0;7.5;7.5;elevatore U 400 raspi;1;1;U 400;1;1
+153_25;2025;Diemme Enologia;trasportatore;U;400;14000;raspi;5.5;;;2;5.5;11.0;11.0;trasportatore U 400 raspi;2;2;U 400;2;2
+153_25;2025;Diemme Enologia;elevatore;U;400;11500;raspi;5.5;;;2;7.5;11.0;11.0;elevatore U 400 raspi;2;2;U 400;2;2
+153_25;2025;Diemme Enologia;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+163_25;2025;Baccotech;trasportatore;U;400;2000;uva;1.5;;;1;2.2;2.2;3.0;trasportatore U 400 uva;0;0;U 400;1;1
+173_25;2025;Siprem;trasportatore;U;400;11000;vinaccia;7.5;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+173_25;2025;Siprem;elevatore;U;400;5000;vinaccia;5.5;;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+179_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;4000;vinaccia;4.0;0;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+179_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;11000;vinaccia;11.0;2;;2;11.0;11.0;11.0;elevatore U 400 vinaccia;2;2;U 400;2;2
+180_25;2025;Enoveneta;trasportatore;U;300;5000;vinaccia;3.0;1;;1;3.0;3.0;3.0;trasportatore U 300 vinaccia;1;0;U 300;1;1
+180_25;2025;Enoveneta;elevatore;U;300;6500;vinaccia;4.0;1;;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+190_25;2025;Longo Enoproject;trasportatore;U;400;3000;uva;3.0;;;;2.2;3.0;3.0;trasportatore U 400 uva;0;0;U 400;1;1
+190_25;2025;Longo Enoproject;trasportatore;U;400;6500;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+190_25;2025;Longo Enoproject;trasportatore;U;400;6000;vinaccia;4.0;1;;;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+190_25;2025;Longo Enoproject;trasportatore;U;400;6000;vinaccia;4.0;1;;;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+212_25;2025;L.A.S.I.;trasportatore;bicoclea;300;13000;vinaccia;;0;;;4.0;4.0;5.5;trasportatore bicoclea 300 *;2;2;bicoclea 300;2;2
+212_25;2025;L.A.S.I.;trasportatore;U;400;3000;vinaccia;5.5;;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+214_25;2025;Centro;trasportatore;U;300;7000;uva;3.0;;;;3.0;4.0;3.0;trasportatore U 300 uva;1;1;U 300;1;1
+228_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;300;1500;raspi;1.5;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+228_25;2025;Della Toffola (Omnia Technologies);elevatore;U;300;4000;raspi;3.0;;90;;3.0;3.0;3.0;elevatore U 300 raspi;0;0;U 300;1;1
+250_25;2025;Siprem;trasportatore;U;400;12700;vinaccia;9.2;2;;3;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+266_25;2025;Imex;trasportatore;U;400;4000;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+267_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;9000;vinaccia;7.5;1;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+267_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;7500;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+267_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;13000;vinaccia;9.2;2;;2;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+279_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;6500;vinaccia;7.5;1;55;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+279_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;6500;vinaccia;5.5;1;;;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+298_25;2025;Sfoggiatech;trasportatore;U;200;2200;altro;;;;;1.5;1.5;1.5;trasportatore U 200 *;0;0;U *;1;1
+298_25;2025;Sfoggiatech;trasportatore;U;300;14700;altro;;3;;2;5.5;5.5;5.5;trasportatore U 300 *;2;2;U 300;2;2
+307_25;2025;Enoveneta;elevatore;U;500;7500;uva;9.2;;35;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+315_25;2025;Vistec;trasportatore;U;400;14150;raspi;5.5;;;2;5.5;11.0;11.0;trasportatore U 400 raspi;2;2;U 400;2;2
+320_25;2025;Barison Industry;trasportatore;U;400;2100;vinaccia;3.0;0;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+320_25;2025;Barison Industry;elevatore;U;400;5500;vinaccia;4.0;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+320_25;2025;Barison Industry;trasportatore;U;400;14000;vinaccia;11.0;2;;;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+320_25;2025;Barison Industry;elevatore;U;400;6500;vinaccia;7.5;1;52;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+331_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;4000;vinaccia;3.0;1;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+331_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;10000;vinaccia;7.5;2;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+331_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;7500;vinaccia;9.2;1;45;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+331_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;9000;vinaccia;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+333_25;2025;Longo Enoproject;trasportatore;U;400;7300;uva;5.5;;;;4.0;5.5;5.5;trasportatore U 400 uva;1;1;U 400;1;1
+333_25;2025;Longo Enoproject;trasportatore;U;400;3500;uva;3.0;;;;2.2;3.0;4.0;trasportatore U 400 uva;0;0;U 400;1;1
+358_25;2025;Della Toffola (Omnia Technologies);trasportatore;bicoclea;400;18000;vinaccia;15.0;3;;3;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;3;3;bicoclea 400;2;2
+358_25;2025;Della Toffola (Omnia Technologies);elevatore;U;500;11000;vinaccia;22.0;2;45;2;18.5;11.0;11.0;elevatore U 500 vinaccia;1;2;U 500;2;2
+358_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;500;8000;vinaccia;9.2;1;;;15.0;15.0;11.0;trasportatore U 500 vinaccia;1;1;U 500;1;1
+358_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;500;10000;vinaccia;11.0;1;;;15.0;15.0;11.0;trasportatore U 500 vinaccia;1;1;U 500;2;2
+373_25;2025;Enoveneta;trasportatore;bicoclea;400;8000;vinaccia;5.5;1;;1;9.2;5.5;5.5;trasportatore bicoclea 400 vinaccia;1;1;bicoclea 400;1;1
+373_25;2025;Enoveneta;trasportatore;bicoclea;400;10000;vinaccia;7.5;1;;2;11.0;7.5;7.5;trasportatore bicoclea 400 vinaccia;2;1;bicoclea 400;2;2
+385_25;2025;Enoveneta;trasportatore;U;300;2000;uva;;;;;2.2;1.5;2.2;trasportatore U 300 uva;0;0;U 300;1;1
+393_25;2025;Puleo;elevatore;U;400;6500;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+415_25;2025;Veolia;trasportatore;bicoclea;400;18000;scarti di filtrazione;;5;;2;15.0;15.0;15.0;trasportatore bicoclea 400 *;3;3;bicoclea 400;2;2
+415_25;2025;Veolia;trasportatore;U;400;10000;scarti di filtrazione;;2;;1;7.5;7.5;7.5;trasportatore U 400 scarti di filtrazione;1;1;U 400;2;2
+415_25;2025;Veolia;elevatore;U;400;12000;scarti di filtrazione;;2;;1;15.0;15.0;11.0;elevatore U 400 *;2;2;U 400;2;2
+415_25;2025;Veolia;trasportatore;U;400;28000;scarti di filtrazione;;5;;3;9.2;18.5;18.5;trasportatore U 400 scarti di filtrazione;5;5;U 400;3;3
+415_25;2025;Veolia;trasportatore;U;400;20000;scarti di filtrazione;;2;;3;9.2;15.0;15.0;trasportatore U 400 scarti di filtrazione;3;3;U 400;3;3
+420_25;2025;Baccotech;elevatore;U;300;6500;vinaccia;4.0;1;55;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+424_25;2025;Puleo;elevatore;U;300;7500;scarti di filtrazione;4.0;1;;;5.5;5.5;4.0;elevatore U 300 *;1;1;U 300;1;1
+427_25;2025;Puleo;trasportatore;V;300;12500;altro;7.5;3;;2;4.0;4.0;5.5;trasportatore V 300 *;2;2;V *;2;2
+427_25;2025;Puleo;trasportatore;U;300;17300;altro;7.5;3;;2;7.5;7.5;7.5;trasportatore U 300 *;3;3;U 300;2;2
+434_25;2025;CEP;elevatore;U;400;8000;uva;7.5;;;;7.5;9.2;9.2;elevatore U 400 uva;1;1;U 400;1;1
+435_25;2025;Barison Industry;elevatore;U;300;7500;vinaccia;4.0;1;55;;5.5;5.5;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+435_25;2025;Barison Industry;trasportatore;U;300;11000;vinaccia;4.0;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+439_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;9000;altro;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 *;1;1;U 400;1;1
+439_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;6500;altro;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 altro;1;1;U 400;1;1
+439_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;8000;altro;5.5;1;;;7.5;7.5;5.5;trasportatore U 400 *;1;1;U 400;1;1
+439_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;6000;altro;4.0;1;;;4.0;4.0;5.5;trasportatore U 400 *;1;1;U 400;1;1
+450_25;2025;Longo Enoproject;elevatore;bicoclea;400;5300;uva;5.5;;25;;9.2;9.2;5.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+450_25;2025;Longo Enoproject;trasportatore;U;400;28000;vinaccia;;5;;3;18.5;18.5;18.5;trasportatore U 400 vinaccia;5;5;U 400;3;3
+450_25;2025;Longo Enoproject;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+450_25;2025;Longo Enoproject;elevatore;bicoclea;400;9000;vinaccia;;1;45;;11.0;11.0;7.5;elevatore bicoclea 400 *;2;1;bicoclea 400;1;1
+450_25;2025;Longo Enoproject;trasportatore;bicoclea;400;10000;vinaccia;;1;;;11.0;7.5;7.5;trasportatore bicoclea 400 vinaccia;2;1;bicoclea 400;2;2
+458_25;2025;Della Toffola (Omnia Technologies);trasportatore;bicoclea;300;8800;vinaccia;5.5;1;;3;4.0;4.0;5.5;trasportatore bicoclea 300 *;1;1;bicoclea 300;1;1
+463_25;2025;Spalla;trasportatore;U;300;6500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+463_25;2025;Spalla;trasportatore;U;300;6500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+463_25;2025;Spalla;trasportatore;U;300;4500;vinaccia;2.2;;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+463_25;2025;Spalla;elevatore;U;300;5600;vinaccia;4.0;1;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+463_25;2025;Spalla;trasportatore;U;300;5600;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+478_25;2025;Longo Enoproject;trasportatore;U;400;7000;uva;4.0;;;;2.2;5.5;5.5;trasportatore U 400 uva;1;1;U 400;1;1
+502_25;2025;Siprem;elevatore;U;500;7000;uva;9.2;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+504_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;300;8000;raspi;2.2;2;;1;4.0;4.0;4.0;trasportatore U 300 raspi;1;1;U 300;1;1
+514_25;2025;Enoveneta;elevatore;U;500;7000;uva;9.2;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+514_25;2025;Enoveneta;trasportatore;U;400;6000;raspi;3.0;;;;4.0;4.0;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+514_25;2025;Enoveneta;elevatore;U;400;5000;raspi;3.0;;60;;4.0;7.5;5.5;elevatore U 400 raspi;1;0;U 400;1;1
+514_25;2025;Enoveneta;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+514_25;2025;Enoveneta;elevatore;U;400;5000;vinaccia;7.5;1;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+520_25;2025;L.A.S.I.;elevatore;U;500;7000;uva;9.2;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+520_25;2025;L.A.S.I.;trasportatore;U;400;6000;raspi;3.0;;;;4.0;4.0;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+520_25;2025;L.A.S.I.;elevatore;U;400;5000;raspi;3.0;;60;;4.0;7.5;5.5;elevatore U 400 raspi;1;0;U 400;1;1
+520_25;2025;L.A.S.I.;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+520_25;2025;L.A.S.I.;elevatore;U;400;5000;vinaccia;7.5;1;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+526_25;2025;Poljoopskrba;elevatore;U;500;7000;uva;9.2;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+526_25;2025;Poljoopskrba;trasportatore;U;400;6000;raspi;3.0;;;;4.0;4.0;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+526_25;2025;Poljoopskrba;elevatore;U;400;5000;raspi;3.0;;60;;4.0;7.5;5.5;elevatore U 400 raspi;1;0;U 400;1;1
+526_25;2025;Poljoopskrba;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+526_25;2025;Poljoopskrba;elevatore;U;400;5000;vinaccia;7.5;1;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+534_25;2025;Diemme Enologia;trasportatore;U;300;3000;raspi;1.5;;;;2.2;2.2;3.0;trasportatore U 300 raspi;0;0;U 300;1;1
+534_25;2025;Diemme Enologia;trasportatore;U;400;7000;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+538_25;2025;Longo Enoproject;elevatore;U;500;8000;vinaccia;15.0;1;;1;11.0;9.2;11.0;elevatore U 500 vinaccia;1;1;U 500;1;1
+538_25;2025;Longo Enoproject;elevatore;U;500;7000;vinaccia;15.0;1;;1;11.0;9.2;9.2;elevatore U 500 vinaccia;1;1;U 500;1;1
+538_25;2025;Longo Enoproject;trasportatore;U;400;17500;vinaccia;15.0;3;;3;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;2;2
+539_25;2025;Siprem;trasportatore;U;500;22000;raspi;11.0;;;3;22.0;22.0;22.0;trasportatore U 500 *;3;4;U 500;3;3
+539_25;2025;Siprem;elevatore;U;500;12000;raspi;11.0;;;2;22.0;22.0;11.0;elevatore U 500 *;2;2;U 500;2;2
+539_25;2025;Siprem;trasportatore;U;400;8000;vinaccia;7.5;1;;;7.5;7.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+539_25;2025;Siprem;elevatore;U;400;7500;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+547_25;2025;Siprem;trasportatore;U;400;9000;vinaccia;7.5;1;;1;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+549_25;2025;Baccotech;trasportatore;U;400;7000;vinaccia;5.5;1;;1;5.5;5.5;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+549_25;2025;Baccotech;elevatore;U;400;7000;vinaccia;;1;;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+554_25;2025;Dm Tecnologie;elevatore;bicoclea;500;10000;uva;11.0;;36;;11.0;11.0;11.0;elevatore U 500 uva;2;1;bicoclea *;2;2
+556_25;2025;Sacmi Defranceschi;trasportatore;bicoclea;400;6000;vinaccia;7.5;2;;1;5.5;5.5;5.5;trasportatore bicoclea 400 vinaccia;1;1;bicoclea 400;1;1
+562_25;2025;Enoveneta;elevatore;U;400;6000;uva;7.5;;;;7.5;7.5;7.5;elevatore U 400 uva;1;1;U 400;1;1
+562_25;2025;Enoveneta;trasportatore;U;400;3000;vinaccia;3.0;0;;1;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+562_25;2025;Enoveneta;elevatore;U;400;7000;vinaccia;9.2;1;;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+581_25;2025;Longo Enoproject;trasportatore;U;400;2000;raspi;2.2;;;;1.5;2.2;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+581_25;2025;Longo Enoproject;elevatore;U;400;8500;raspi;;;;;5.5;9.2;9.2;elevatore U 400 raspi;1;1;U 400;1;1
+581_25;2025;Longo Enoproject;trasportatore;U;400;11000;raspi;5.5;;;;5.5;9.2;9.2;trasportatore U 400 raspi;2;2;U 400;2;2
+585_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;2500;uva;3.0;;;;4.0;4.0;3.0;elevatore U 400 uva;0;0;U 400;1;1
+597_25;2025;Tecnionoxparma;trasportatore;V;200;2000;raspi;1.1;;45;;1.5;1.5;1.5;trasportatore U 200 *;0;0;V *;1;1
+598_25;2025;L.A.S.I.;trasportatore;U;200;2000;raspi;1.1;;;;1.5;1.5;1.5;trasportatore U 200 *;0;0;U *;1;1
+601_25;2025;Barison Industry;trasportatore;U;300;12000;vinaccia;5.5;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+603_25;2025;Longo Enoproject;trasportatore;U;300;4500;vinaccia;5.5;;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+611_25;2025;;elevatore;U;300;5000;vinaccia;3.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;0;U 300;1;1
+614_25;2025;Bev Tech;trasportatore;U;300;9500;scarti di filtrazione;4.0;2;;1;3.0;4.0;4.0;trasportatore U 300 scarti di filtrazione;1;1;U 300;1;1
+616_25;2025;Siprem;trasportatore;U;400;7000;raspi;3.0;;;;4.0;5.5;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+616_25;2025;Siprem;trasportatore;U;400;9300;raspi;4.0;;;;4.0;7.5;7.5;trasportatore U 400 raspi;1;1;U 400;1;1
+618_25;2025;Diemme Enologia;trasportatore;U;300;2500;scarti di filtrazione;1.5;1;;1;3.0;2.2;2.2;trasportatore U 300 scarti di filtrazione;0;0;U 300;1;1
+623_25;2025;Dm Tecnologie;elevatore;bicoclea;400;8000;uva;7.5;;;;9.2;9.2;7.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+626_25;2025;Barison Industry;elevatore;U;400;5700;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+626_25;2025;Barison Industry;trasportatore;U;400;14000;vinaccia;11.0;2;;;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+626_25;2025;Barison Industry;trasportatore;U;400;2000;vinaccia;3.0;0;;;3.0;2.2;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+626_25;2025;Barison Industry;trasportatore;U;400;4300;vinaccia;3.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+628_25;2025;Enoveneta;elevatore;U;500;10000;uva;15.0;;;;11.0;11.0;11.0;elevatore U 500 uva;1;1;U 500;2;2
+630_25;2025;Longo Enoproject;elevatore;U;400;6000;uva;7.5;;45;;7.5;7.5;7.5;elevatore U 400 uva;1;1;U 400;1;1
+637_25;2025;Pandolfini;trasportatore;U;400;5000;vinaccia;5.5;1;;1;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;0;U 400;1;1
+639_25;2025;Cantina;elevatore;U;400;7000;vinaccia;7.5;1;45;;7.5;7.5;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+639_25;2025;Cantina;trasportatore;U;400;25000;vinaccia;18.5;5;;3;18.5;18.5;18.5;trasportatore U 400 vinaccia;4;4;U 400;3;3
+639_25;2025;Cantina;trasportatore;U;400;14000;vinaccia;11.0;5;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+641_25;2025;Baccotech;trasportatore;U;400;2500;vinaccia;5.5;0;;1;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+641_25;2025;Baccotech;elevatore;U;400;5500;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+642_25;2025;Diemme Enologia;trasportatore;U;400;6000;vinaccia;5.5;2;;1;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+647_25;2025;Longo Enoproject;elevatore;bicoclea;500;10000;uva;;;;;11.0;11.0;11.0;elevatore U 500 uva;2;1;bicoclea *;2;2
+659_25;2025;Siprem;elevatore;U;500;5500;uva;7.5;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+669_25;2025;Andreola;trasportatore;U;400;12500;vinaccia;9.2;2;;;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+669_25;2025;Andreola;elevatore;bicoclea;400;7000;vinaccia;;1;;;9.2;9.2;5.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+677_25;2025;Robbatek;trasportatore;U;300;21000;vinaccia;7.5;4;;3;7.5;7.5;7.5;trasportatore U 300 vinaccia;4;3;U 300;3;3
+681_25;2025;Intercom;trasportatore;U;400;13000;vinaccia;11.0;3;;;11.0;11.0;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+681_25;2025;Intercom;elevatore;U;400;8500;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+682_25;2025;Enoveneta;trasportatore;U;300;21000;vinaccia;7.5;4;;3;7.5;7.5;7.5;trasportatore U 300 vinaccia;4;3;U 300;3;3
+692_25;2025;Della Toffola (Omnia Technologies);trasportatore;U;400;16000;vinaccia;15.0;3;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;3;2;U 400;2;2
+692_25;2025;Della Toffola (Omnia Technologies);elevatore;U;400;7500;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+715_25;2025;Siprem;elevatore;U;300;6000;vinaccia;4.0;1;45;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+016_26;2026;Greenmac;trasportatore;V;400;7500;scarti di filtrazione;5.5;1;;;11.0;11.0;5.5;trasportatore V 400 *;1;1;V 400;1;1
+019_26;2026;Della Toffola (Omnia Technologies);trasportatore;bicoclea;300;2700;scarti di filtrazione;;0;;;3.0;3.0;4.0;trasportatore bicoclea 300 *;0;0;bicoclea 300;1;1
+020_26;2026;Robbatek;elevatore;U;400;5500;vinaccia;7.5;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+020_26;2026;Robbatek;elevatore;U;400;8000;vinaccia;9.2;1;;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+026_26;2026;Vistec;trasportatore;U;400;6000;vinaccia;5.5;1;;1;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+045_26;2026;Dalitecno;trasportatore;U;300;11000;uva;2.2;;;;3.0;5.5;5.5;trasportatore U 300 uva;2;2;U 300;2;2
+047_26;2026;Longo Enoproject;trasportatore;U;400;2000;vinaccia;2.2;0;;;3.0;2.2;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+047_26;2026;Longo Enoproject;elevatore;U;400;9000;vinaccia;7.5;1;;1;11.0;11.0;11.0;elevatore U 400 vinaccia;1;1;U 400;1;1
+047_26;2026;Longo Enoproject;trasportatore;U;400;1500;vinaccia;1.5;;;;3.0;2.2;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+076_26;2026;Meccanica;trasportatore;U;300;1500;raspi;1.1;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+078_26;2026;Filtertechnik;trasportatore;U;300;1500;raspi;1.5;;70;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+080_26;2026;Diemme Enologia;trasportatore;U;300;1500;raspi;1.5;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+086_26;2026;Frilli;trasportatore;U;300;6500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+086_26;2026;Frilli;trasportatore;U;400;9200;vinaccia;5.5;2;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+088_26;2026;Intercom;trasportatore;bicoclea;400;18500;vinaccia;;4;;2;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;4;3;bicoclea 400;2;2
+088_26;2026;Intercom;elevatore;bicoclea;400;8000;vinaccia;9.2;1;55;;9.2;9.2;7.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+097_26;2026;Tecno Pi;elevatore;bicoclea;400;6000;altro;;1;;;9.2;9.2;5.5;elevatore bicoclea 400 *;1;1;bicoclea 400;1;1
+098_26;2026;Siprem;trasportatore;U;300;12000;vinaccia;5.5;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+098_26;2026;Siprem;trasportatore;U;300;3500;vinaccia;2.2;;;;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+098_26;2026;Siprem;trasportatore;U;300;10000;vinaccia;4.0;2;;;4.0;4.0;4.0;trasportatore U 300 vinaccia;2;1;U 300;2;2
+098_26;2026;Siprem;elevatore;U;300;9500;vinaccia;5.5;1;;;5.5;5.5;5.5;elevatore U 300 vinaccia;1;1;U 300;1;1
+098_26;2026;Siprem;trasportatore;U;300;6000;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+098_26;2026;Siprem;trasportatore;U;300;3000;vinaccia;2.2;;;;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+098_26;2026;Siprem;trasportatore;U;400;12000;vinaccia;9.2;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+098_26;2026;Siprem;trasportatore;U;400;3500;vinaccia;3.0;;;;3.0;3.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+098_26;2026;Siprem;trasportatore;U;400;10000;vinaccia;7.5;2;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;2;2
+098_26;2026;Siprem;trasportatore;U;400;9500;vinaccia;7.5;1;;;7.5;7.5;7.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+098_26;2026;Siprem;trasportatore;U;400;6000;vinaccia;5.5;1;;;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+098_26;2026;Siprem;trasportatore;U;400;3000;vinaccia;3.0;;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+101_26;2026;Diemme Enologia;trasportatore;bicoclea;300;3800;raspi;;0;;1;3.0;3.0;4.0;trasportatore bicoclea 300 *;0;0;bicoclea 300;1;1
+108_26;2026;Enoveneta;elevatore;bicoclea;400;9000;uva;;;;;11.0;11.0;7.5;elevatore bicoclea 400 *;2;1;bicoclea 400;1;1
+109_26;2026;Diemme Enologia;trasportatore;U;300;4700;vinaccia;3.0;1;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+122_26;2026;Surmont;elevatore;U;300;4500;altro;2.2;;;;4.0;4.0;4.0;elevatore U 300 *;0;0;U 300;1;1
+132_26;2026;L.A.S.I.;trasportatore;bicoclea;300;3000;vinaccia;;0;;;3.0;3.0;4.0;trasportatore bicoclea 300 *;0;0;bicoclea 300;1;1
+143_26;2026;Luiz;trasportatore;U;300;5500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+145_26;2026;L’enotecnica;trasportatore;U;300;4000;raspi;2.2;;;;2.2;2.2;3.0;trasportatore U 300 raspi;0;0;U 300;1;1
+154_26;2026;Enoveneta;elevatore;U;500;7000;uva;;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+158_26;2026;GB Giorgi;trasportatore;U;400;9000;raspi;4.0;;;;4.0;7.5;7.5;trasportatore U 400 raspi;1;1;U 400;1;1
+158_26;2026;GB Giorgi;elevatore;U;400;8500;raspi;5.5;;55;;5.5;9.2;9.2;elevatore U 400 raspi;1;1;U 400;1;1
+179_26;2026;Puleo;trasportatore;U;400;14500;vinaccia;11.0;3;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+203_26;2026;Diemme Enologia;trasportatore;bicoclea;300;11000;scarti di filtrazione;;3;;1;4.0;4.0;5.5;trasportatore bicoclea 300 *;2;2;bicoclea 300;2;2
+203_26;2026;Diemme Enologia;elevatore;U;400;5500;vinaccia;4.0;1;;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+204_26;2026;Siprem;elevatore;U;500;7500;uva;;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+204_26;2026;Siprem;trasportatore;U;400;3500;uva;1.5;;;;2.2;3.0;4.0;trasportatore U 400 uva;0;0;U 400;1;1
+210_26;2026;Longo Enoproject;elevatore;bicoclea;400;5000;uva;5.5;;;;9.2;9.2;5.5;elevatore bicoclea 400 *;1;0;bicoclea 400;1;1
+218_26;2026;Enoveneta;trasportatore;U;300;20000;raspi;7.5;;;;5.5;7.5;7.5;trasportatore U 300 raspi;4;3;U 300;3;3
+222_26;2026;Longo Enoproject;trasportatore;bicoclea;400;20000;vinaccia;15.0;4;;2;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;4;3;bicoclea 400;3;3
+225_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;300;5500;vinaccia;3.0;1;;;4.0;3.0;3.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+243_26;2026;Enoveneta;trasportatore;U;400;6000;raspi;3.0;;;;4.0;4.0;5.5;trasportatore U 400 raspi;1;1;U 400;1;1
+243_26;2026;Enoveneta;elevatore;U;400;5000;raspi;4.0;;;;4.0;7.5;5.5;elevatore U 400 raspi;1;0;U 400;1;1
+246_26;2026;Enoveneta;elevatore;U;400;5000;uva;7.5;;50;;4.0;7.5;5.5;elevatore U 400 uva;1;0;U 400;1;1
+247_26;2026;Longo Enoproject;elevatore;U;400;3000;vinaccia;3.0;;;;5.5;4.0;3.0;elevatore U 400 vinaccia;0;0;U 400;1;1
+250_26;2026;Dalitecno;trasportatore;U;400;3000;vinaccia;3.0;0;;;3.0;3.0;3.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+250_26;2026;Dalitecno;elevatore;U;400;5000;vinaccia;7.5;;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+254_26;2026;GB Giorgi;trasportatore;U;400;9600;raspi;4.0;;;;5.5;7.5;7.5;trasportatore U 400 raspi;1;1;U 400;2;2
+254_26;2026;GB Giorgi;elevatore;U;400;11000;raspi;7.5;;40;;7.5;11.0;11.0;elevatore U 400 raspi;2;2;U 400;2;2
+263_26;2026;Barison Industry;trasportatore;U;300;5000;vinaccia;3.0;0;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;1;0;U 300;1;1
+263_26;2026;Barison Industry;elevatore;U;300;5500;vinaccia;4.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+265_26;2026;Diemme Enologia;trasportatore;U;300;5400;scarti di filtrazione;3.0;1;;;3.0;3.0;3.0;trasportatore U 300 scarti di filtrazione;1;1;U 300;1;1
+265_26;2026;Diemme Enologia;elevatore;U;300;5500;scarti di filtrazione;5.5;;;;4.0;4.0;4.0;elevatore U 300 *;1;1;U 300;1;1
+271_26;2026;Diemme Enologia;trasportatore;bicoclea;300;9800;raspi;4.0;1;;;4.0;4.0;5.5;trasportatore bicoclea 300 *;2;1;bicoclea 300;2;2
+274_26;2026;Della Toffola (Omnia Technologies);trasportatore;bicoclea;300;9000;raspi;4.0;2;;;4.0;4.0;5.5;trasportatore bicoclea 300 *;1;1;bicoclea 300;1;1
+276_26;2026;Enoveneta;trasportatore;U;300;8000;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+281_26;2026;Della Toffola (Omnia Technologies);trasportatore;bicoclea;400;4000;raspi;5.5;;;;3.0;3.0;5.5;trasportatore bicoclea 400 *;0;0;bicoclea 400;1;1
+290_26;2026;Bev Tech;elevatore;U;400;14000;vinaccia;15.0;2;35;2;15.0;15.0;15.0;elevatore U 400 vinaccia;2;2;U 400;2;2
+310_26;2026;Enoveneta;elevatore;U;500;10000;uva;;;;;11.0;11.0;11.0;elevatore U 500 uva;1;1;U 500;2;2
+312_26;2026;Sfoggiatech;elevatore;U;300;2000;altro;;;45;;3.0;3.0;3.0;elevatore U 300 *;0;0;U 300;1;1
+315_26;2026;Tecno Pi;trasportatore;U;400;5500;vinaccia;4.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;1;1;U 400;1;1
+315_26;2026;Tecno Pi;elevatore;U;400;5000;vinaccia;5.5;1;45;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+323_26;2026;Diemme Enologia;trasportatore;bicoclea;500;17200;vinaccia;;;;;18.5;18.5;11.0;trasportatore U 500 vinaccia;3;3;bicoclea *;2;2
+349_26;2026;Puleo;trasportatore;U;400;2500;uva;3.0;;;;2.2;3.0;3.0;trasportatore U 400 uva;0;0;U 400;1;1
+349_26;2026;Puleo;elevatore;U;400;5000;altro;5.5;;;;5.5;7.5;5.5;elevatore U 400 altro;1;0;U 400;1;1
+349_26;2026;Puleo;trasportatore;U;400;4000;raspi;3.0;;;;3.0;4.0;4.0;trasportatore U 400 raspi;0;0;U 400;1;1
+350_26;2026;Diemme Enologia;trasportatore;bicoclea;300;6300;raspi;4.0;1;;1;4.0;4.0;4.0;trasportatore bicoclea 300 *;1;1;bicoclea 300;1;1
+351_26;2026;Diemme Enologia;trasportatore;bicoclea;300;8000;raspi;4.0;4;;1;4.0;4.0;4.0;trasportatore bicoclea 300 *;1;1;bicoclea 300;1;1
+351_26;2026;Diemme Enologia;elevatore;U;300;6500;scarti di filtrazione;5.5;;;1;5.5;5.5;4.0;elevatore U 300 *;1;1;U 300;1;1
+352_26;2026;Diemme Enologia;trasportatore;U;500;7000;raspi;7.5;;;1;11.0;11.0;11.0;trasportatore U 500 *;1;1;U 500;1;1
+359_26;2026;Diemme Enologia;trasportatore;U;300;3590;scarti di filtrazione;3.0;0;;;3.0;2.2;3.0;trasportatore U 300 scarti di filtrazione;0;0;U 300;1;1
+359_26;2026;Diemme Enologia;elevatore;U;300;4400;vinaccia;4.0;;30;;4.0;4.0;4.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+360_26;2026;CEP;trasportatore;U;400;15000;vinaccia;11.0;3;;2;11.0;11.0;11.0;trasportatore U 400 vinaccia;2;2;U 400;2;2
+360_26;2026;CEP;elevatore;U;400;8500;vinaccia;9.2;1;30;;9.2;9.2;9.2;elevatore U 400 vinaccia;1;1;U 400;1;1
+364_26;2026;Enochemical;trasportatore;U;300;1200;raspi;2.2;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+369_26;2026;Diemme Enologia;elevatore;U;500;5500;uva;9.2;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+378_26;2026;Siprem;trasportatore;V;400;15000;vinaccia;11.0;;;;11.0;11.0;11.0;trasportatore V 400 *;3;2;V 400;2;2
+395_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;400;12000;raspi;7.5;;;;5.5;9.2;9.2;trasportatore U 400 raspi;2;2;U 400;2;2
+395_26;2026;Della Toffola (Omnia Technologies);elevatore;U;400;9000;raspi;7.5;;;;5.5;11.0;11.0;elevatore U 400 raspi;1;1;U 400;1;1
+395_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;400;9000;raspi;5.5;;;;4.0;7.5;7.5;trasportatore U 400 raspi;1;1;U 400;1;1
+400_26;2026;Enoveneta;trasportatore;U;400;6000;vinaccia;5.5;1;;;5.5;4.0;5.5;trasportatore U 400 vinaccia;1;1;U 400;1;1
+406_26;2026;Kalywino;trasportatore;U;300;1500;raspi;1.5;;;;1.5;1.5;2.2;trasportatore U 300 raspi;0;0;U 300;1;1
+406_26;2026;Kalywino;elevatore;U;300;9000;altro;5.5;;;;5.5;5.5;5.5;elevatore U 300 *;1;1;U 300;1;1
+410_26;2026;Barison Industry;trasportatore;U;300;1750;vinaccia;2.2;;;;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+410_26;2026;Barison Industry;elevatore;U;300;4000;vinaccia;3.0;;;;4.0;3.0;3.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+417_26;2026;Siprem;trasportatore;U;300;2500;vinaccia;2.2;;;;3.0;2.2;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+430_26;2026;Enoveneta;trasportatore;bicoclea;300;13500;vinaccia;4.0;2;;;4.0;4.0;5.5;trasportatore bicoclea 300 *;2;2;bicoclea 300;2;2
+430_26;2026;Enoveneta;elevatore;U;400;5000;vinaccia;3.0;1;;;7.5;7.5;5.5;elevatore U 400 vinaccia;1;0;U 400;1;1
+431_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;300;8000;vinaccia;4.0;1;;;4.0;4.0;4.0;trasportatore U 300 vinaccia;1;1;U 300;1;1
+436_26;2026;Longo Enoproject;elevatore;bicoclea;600;7000;uva;;;36;;;;11.0;;1;1;bicoclea *;1;1
+440_26;2026;Barison Industry;trasportatore;U;300;2000;vinaccia;3.0;0;;;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+440_26;2026;Barison Industry;trasportatore;U;300;3000;vinaccia;4.0;0;;;3.0;2.2;3.0;trasportatore U 300 vinaccia;0;0;U 300;1;1
+440_26;2026;Barison Industry;trasportatore;U;300;5000;vinaccia;5.0;1;;;3.0;3.0;3.0;trasportatore U 300 vinaccia;1;0;U 300;1;1
+440_26;2026;Barison Industry;elevatore;U;300;6500;raspi;4.0;1;;;4.0;5.5;4.0;elevatore U 300 raspi;1;1;U 300;1;1
+440_26;2026;Barison Industry;elevatore;U;300;7000;raspi;4.0;1;;;4.0;5.5;4.0;elevatore U 300 raspi;1;1;U 300;1;1
+440_26;2026;Barison Industry;elevatore;U;300;8000;raspi;5.5;1;;;4.0;5.5;5.5;elevatore U 300 raspi;1;1;U 300;1;1
+440_26;2026;Barison Industry;elevatore;U;300;7000;raspi;5.5;1;;;4.0;5.5;4.0;elevatore U 300 raspi;1;1;U 300;1;1
+445_26;2026;Longo Enoproject;elevatore;bicoclea;600;5500;uva;11.0;;36;;;;11.0;;1;1;bicoclea *;1;1
+445_26;2026;Longo Enoproject;trasportatore;U;500;5000;raspi;4.0;;;;3.0;3.0;7.5;trasportatore U 500 *;0;0;U 500;1;1
+445_26;2026;Longo Enoproject;elevatore;U;500;9500;raspi;9.2;;25;;11.0;11.0;11.0;elevatore U 500 *;1;1;U 500;1;1
+448_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;300;1000;vinaccia;2.2;0;;;3.0;1.5;2.2;trasportatore U 300 vinaccia;0;0;U 300;1;1
+449_26;2026;Siprem;elevatore;U;500;7000;altro;11.0;;;;9.2;9.2;9.2;elevatore U 500 *;1;1;U 500;1;1
+466_26;2026;Enoveneta;trasportatore;U;600;8000;vinaccia;9.2;1;;1;;;9.2;;1;1;U *;1;1
+474_26;2026;Tecninox;elevatore;U;500;4000;altro;2.2;;;;9.2;9.2;5.5;elevatore U 500 *;0;0;U 500;1;1
+487_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;400;12000;vinaccia;11.0;2;;2;9.2;9.2;9.2;trasportatore U 400 vinaccia;2;2;U 400;2;2
+487_26;2026;Della Toffola (Omnia Technologies);trasportatore;bicoclea;400;17000;vinaccia;15.0;3;;2;15.0;15.0;15.0;trasportatore bicoclea 400 vinaccia;3;3;bicoclea 400;2;2
+487_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;500;8000;vinaccia;11.0;1;;1;15.0;15.0;11.0;trasportatore U 500 vinaccia;1;1;U 500;1;1
+489_26;2026;Enoveneta;elevatore;U;400;5000;uva;5.5;;;;4.0;7.5;5.5;elevatore U 400 uva;1;0;U 400;1;1
+490_26;2026;Della Toffola (Omnia Technologies);elevatore;U;400;4000;altro;3.0;;;;5.5;5.5;3.0;elevatore U 400 altro;0;0;U 400;1;1
+507_26;2026;Primec;trasportatore;U;400;18000;vinaccia;;3;;2;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;2;2
+507_26;2026;Primec;elevatore;U;400;6000;vinaccia;7.5;1;45;;7.5;7.5;7.5;elevatore U 400 vinaccia;1;1;U 400;1;1
+507_26;2026;Primec;trasportatore;U;400;4000;vinaccia;3.0;;;;4.0;4.0;4.0;trasportatore U 400 vinaccia;0;0;U 400;1;1
+508_26;2026;Barison Industry;trasportatore;U;300;12000;vinaccia;5.5;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+516_26;2026;Barison Industry;elevatore;U;300;6000;vinaccia;4.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+529_26;2026;Barison Industry;trasportatore;U;300;12000;vinaccia;5.5;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+529_26;2026;Barison Industry;elevatore;U;300;6000;vinaccia;4.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;1;1;U 300;1;1
+534_26;2026;Longo Enoproject;trasportatore;bicoclea;300;4500;raspi;3.0;;;;3.0;3.0;4.0;trasportatore bicoclea 300 *;0;0;bicoclea 300;1;1
+546_26;2026;Enoveneta;elevatore;U;400;7000;uva;11.0;;;;7.5;7.5;9.2;elevatore U 400 uva;1;1;U 400;1;1
+548_26;2026;Bev Tech;trasportatore;U;500;10500;vinaccia;11.0;2;;2;15.0;15.0;18.5;trasportatore U 500 vinaccia;1;1;U 500;2;2
+548_26;2026;Bev Tech;trasportatore;U;500;16500;vinaccia;18.5;2;;2;18.5;18.5;18.5;trasportatore U 500 vinaccia;2;3;U 500;2;2
+548_26;2026;Bev Tech;trasportatore;U;500;15500;vinaccia;18.5;2;;2;15.0;15.0;18.5;trasportatore U 500 vinaccia;2;2;U 500;2;2
+548_26;2026;Bev Tech;trasportatore;U;500;6500;vinaccia;7.5;;;;7.5;7.5;7.5;trasportatore U 500 vinaccia;1;1;U 500;1;1
+550_26;2026;Della Toffola (Omnia Technologies);trasportatore;U;300;15000;vinaccia;5.5;3;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;3;2;U 300;2;2
+562_26;2026;Longo Enoproject;trasportatore;U;400;1000;raspi;1.5;;90;;1.5;1.5;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+562_26;2026;Longo Enoproject;trasportatore;U;400;5000;raspi;3.0;0;;;4.0;4.0;4.0;trasportatore U 400 raspi;1;0;U 400;1;1
+562_26;2026;Longo Enoproject;trasportatore;U;400;2000;raspi;1.5;0;;;1.5;2.2;3.0;trasportatore U 400 raspi;0;0;U 400;1;1
+562_26;2026;Longo Enoproject;elevatore;U;500;8000;vinaccia;15.0;;45;;11.0;9.2;11.0;elevatore U 500 vinaccia;1;1;U 500;1;1
+566_26;2026;Longo Enoproject;elevatore;U;300;4500;vinaccia;3.0;0;;;4.0;4.0;4.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+577_26;2026;Longo Enoproject;trasportatore;U;400;11000;uva;1.5;;;;4.0;9.2;9.2;trasportatore U 400 uva;2;2;U 400;2;2
+594_26;2026;Puleo;elevatore;U;400;4000;uva;4.0;;;;4.0;5.5;3.0;elevatore U 400 uva;0;0;U 400;1;1
+595_26;2026;Aps Ecosystem;elevatore;U;200;4000;altro;;;;;2.2;2.2;2.2;elevatore U 200 *;0;0;U *;1;1
+598_26;2026;Enoveneta;trasportatore;U;500;7000;vinaccia;9.2;1;;;11.0;11.0;11.0;trasportatore U 500 vinaccia;1;1;U 500;1;1
+598_26;2026;Enoveneta;elevatore;U;500;6000;vinaccia;11.0;1;45;;11.0;9.2;9.2;elevatore U 500 vinaccia;1;1;U 500;1;1
+622_26;2026;;elevatore;U;300;4500;vinaccia;4.0;;;;4.0;4.0;4.0;elevatore U 300 vinaccia;0;0;U 300;1;1
+622_26;2026;;trasportatore;U;300;12000;vinaccia;5.5;2;;2;5.5;5.5;5.5;trasportatore U 300 vinaccia;2;2;U 300;2;2
+622_26;2026;;elevatore;U;300;8500;vinaccia;5.5;2;50;;5.5;5.5;5.5;elevatore U 300 vinaccia;1;1;U 300;1;1
+625_26;2026;Consegna:;trasportatore;U;400;20000;vinaccia;18.5;4;;3;15.0;15.0;15.0;trasportatore U 400 vinaccia;3;3;U 400;3;3
+628_26;2026;Siprem;elevatore;U;500;7500;uva;;;;;7.5;9.2;9.2;elevatore U 500 uva;1;1;U 500;1;1
+632_26;2026;Easy;elevatore;U;300;7000;altro;4.0;;30;;5.5;5.5;4.0;elevatore U 300 *;1;1;U 300;1;1
+639_26;2026;Della Toffola (Omnia Technologies);elevatore;U;500;8000;uva;11.0;;40;;7.5;9.2;11.0;elevatore U 500 uva;1;1;U 500;1;1
+640_26;2026;;elevatore;U;400;4500;uva;5.5;;40;;4.0;5.5;4.0;elevatore U 400 uva;0;0;U 400;1;1
+645_26;2026;Diemme Enologia;trasportatore;bicoclea;300;7000;scarti di filtrazione;;1;;1;4.0;4.0;4.0;trasportatore bicoclea 300 *;1;1;bicoclea 300;1;1

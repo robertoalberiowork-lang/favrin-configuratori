@@ -1,0 +1,21 @@
+﻿pos;gruppo;codice;descrizione;um;qta;prezzo;importo;stato;fonte;fonte_prezzo
+1;Motorizzazione;MMEIE3-18.5KW;MOTORE IE3 18,5 KW 4P B5;PZ;1;;;da trovare;codice dalla potenza (anagrafica MMEIE3);codice non trovato nelle stampe Onda
+2;Motorizzazione;MR-STM-EXB7;RIDUTTORE PER 18,5 KW (30 g/min);PZ;1;1140,00;1140,00;dedotto;foglio Motori: rapporto da scegliere per i giri;anagrafica Onda 2026 (2 righe)
+3;Motorizzazione;None;BRACCIO DI REAZIONE;PZ;1;;;dedotto;foglio Motori;codice non trovato nelle stampe Onda
+4;Motorizzazione;TR-0065-R5;TRASMISSIONE ALBERO COCLEA;PZ;1;882,65;882,65;dedotto;foglio Motori (bicoclea: TR-0015, stampe 465_22, 483_22, 556-25);anagrafica Onda 2026 (2 righe)
+5;Trasmissione;TR-0017-R3;SUPPORTO LATO SCARICO TUBO D114;PZ;1;128,84;128,84;dedotto;anagrafica TR-0016/0017/0025/0028;anagrafica Onda 2026 (6 righe)
+6;Coclea;C-4040-114-SX;COCLEA 400*400*114 SX AISI304;MT;26,8;48,23;1292,56;confermato;stampe 080-25, 124-25, 288-25 (a metro);anagrafica Onda 2026 (28 righe)
+7;Coclea;TI304-114-040;TUBO INOX D.114 SP. 4.0 (albero coclea);MT;26,8;31,05;832,14;confermato;stampe 080-25, 124-25, 288-25;anagrafica Onda 2026 (28 righe)
+8;Giunzioni;GU-0009-R8;GIUNZIONE ALBERO D114 CON SUPPORTO;PZ;5;270,37;1351,85;dedotto;stampa 080-25 (D90), anagrafica (D114, D168);anagrafica Onda 2025 (10 righe)
+9;Giunzioni;COC-0023;KIT CARPENTERIA SUPPORTO GIUNZIONE D114;PZ;5;20,49;102,45;dedotto;stampa 080-25;anagrafica Onda 2025 (2 righe)
+10;Giunzioni;V-00004;DADO MEDIO M8 INOX;PZ;20;0,02;0,40;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+11;Giunzioni;V-00007;DADO MEDIO M14 INOX;PZ;10;0,11;1,10;confermato;stampa 080-25;anagrafica Onda 2026 (2 righe)
+12;Giunzioni;V-00047;RONDELLA PIANA M8 INOX;PZ;20;0,01;0,20;confermato;stampa 080-25;anagrafica Onda 2026 (6 righe)
+13;Giunzioni;V-00126;VITE A2-70 TE M14*110 UNI 5737;PZ;10;0,76;7,60;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+14;Giunzioni;V-00080;VITE A2-70 TE M8*25 UNI 5739;PZ;20;0,06;1,20;confermato;stampa 080-25;anagrafica Onda 2025 (2 righe)
+15;Carpenteria;;CANALA U 570x590 L=26800 lamiera AISI304 sp. 2.0 e tubo 50x50 (laser c/l, peso stimato);KG;697;3,20;2230,40;stima;"peso: stima geometrica (domanda C05); materiale a kg come la lamiera AISI304 della stampa 7556";regola Excel
+16;Carpenteria;;COPERTURA GRIGLIATO L=26800;M;26,8;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+17;Carpenteria;;FLANGE DI GIUNZIONE CANALA (tronconi 3);PZ;4;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+18;Carpenteria;;SCARICO ASSIALE;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+19;Carpenteria;;CAVALLETTO Cavalletto tubo 50x50 mm: tutte le tipologie di trasportatori orizzontali;PZ;1;;;da trovare;"nessun codice in anagrafica Onda; da chiedere all'ufficio tecnico (domanda C07)";
+20;Appoggi;MC-0929;PIEDINO BASE STAMP. M16;PZ;8;14,91;119,28;dedotto;stampa 080-25;anagrafica Onda 2026 (14 righe)

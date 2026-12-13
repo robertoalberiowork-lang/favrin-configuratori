@@ -1,0 +1,310 @@
+﻿offerta;anno;canale;cliente;W;I;quadro;sgancio;tramoggia;cavalletto;kw_offerta;kw_config;prezzo_offerta;lordo;netto_foglio;err_lordo;err_netto;err_canale;acquisti;righe;da_trovare
+002_24;2024;cliente finale;Barbarossa;500;5000;onoff;False;standard;idraulico;1,5;1,5;7950,0;10270;8729,5;29,2;9,8;7,4;3091,34;87;4
+010_24;2024;intermediario;Centroeno;500;3000;onoff;False;standard;idraulico;1,1;1,1;5130,0;8770;7454,5;71,0;45,3;22,6;2116,92;87;5
+024_24;2024;intermediario;Baccotech;500;6500;onoff;False;standard;fisso_ruote;2,2;2,2;7750,0;10270;8729,5;32,5;12,6;-5,0;2872,38;66;5
+025_24;2024;intermediario;Bev Tech;500;3000;onoff;False;standard;idraulico;1,5;1,1;6400,0;8770;7454,5;37,0;16,5;-1,7;2116,92;87;5
+035_24;2024;intermediario;Dm Tecnologie;500;2500;onoff;False;standard;fisso_piedini;0,55;1,1;3000,0;7470;6349,5;149,0;111,7;78,7;1781,96;60;5
+054_24;2024;intermediario;Tecno Pi;500;4000;onoff;False;standard;idraulico;1,5;1,5;7900,0;9520;8092,0;20,5;2,4;-13,5;2851,26;87;4
+074_24;2024;intermediario;Oenoitalia;500;7000;onoff;False;standard;idraulico;3,0;2,2;10400,0;11620;9877,0;11,7;-5,0;-19,9;3749,41;88;4
+082_24;2024;non indicato;Velo;500;5500;onoff;False;standard;idraulico;1,5;2,2;7900,0;10520;8942,0;33,2;13,2;-0,3;3487,44;90;4
+084_24;2024;intermediario;Vinifera;500;5500;onoff;False;standard;idraulico;2,2;2,2;8300,0;10695;9090,75;28,9;9,5;-7,6;3487,44;90;4
+089_24;2024;intermediario;Enoveneta;500;3500;onoff;False;standard;idraulico;1,5;1,1;5900,0;9220;7837,0;56,3;32,8;12,0;2197,72;88;6
+090_24;2024;intermediario;Centro;500;2500;onoff;False;standard;idraulico;1,1;1,1;5900,0;8520;7242,0;44,4;22,7;3,6;2019,89;87;5
+092_24;2024;intermediario;Gbm;500;3000;onoff;False;standard;idraulico;1,5;1,1;7100,0;8770;7454,5;23,5;5,0;-11,4;2116,92;87;5
+102_24;2024;intermediario;Oenoitalia;500;7000;inverter;False;standard;idraulico;2,2;2,2;10550,0;12670;10769,5;20,1;2,1;-13,9;3693,21;88;5
+125_24;2024;intermediario;Vinifera;500;3500;inverter;False;standard;idraulico;1,5;1,1;7050,0;10270;8729,5;45,7;23,8;4,4;2591,76;88;6
+136_24;2024;non indicato;GB Giorgi;500;3500;onoff;False;standard;idraulico;1,5;1,1;6350,0;9220;7837,0;45,2;23,4;8,8;2197,72;88;6
+139_24;2024;intermediario;Dalitecno;500;5500;onoff;False;standard;idraulico;2,2;2,2;4900,0;10520;8942,0;114,7;82,5;53,9;3487,44;90;4
+152_24;2024;intermediario;CEP;500;3000;onoff;False;standard;idraulico;1,5;1,1;6450,0;8770;7454,5;36,0;15,6;-2,5;2116,92;87;5
+160_24;2024;intermediario;L’enotecnica;500;3000;onoff;False;standard;idraulico;1,1;1,1;6900,0;8770;7454,5;27,1;8,0;-8,8;2116,92;87;5
+163_24;2024;intermediario;Longo Enoproject;500;4000;onoff;False;standard;idraulico;1,5;1,5;6500,0;9520;8092,0;46,5;24,5;5,1;2851,26;87;4
+172_24;2024;intermediario;Dm Tecnologie;500;7000;onoff;False;standard;idraulico;2,2;2,2;8800,0;11620;9877,0;32,0;12,2;-5,3;3749,41;88;4
+180_24;2024;intermediario;Oenoitalia;500;7000;onoff;False;standard;idraulico;2,2;2,2;9100,0;11620;9877,0;27,7;8,5;-8,5;3749,41;88;4
+181_24;2024;intermediario;Centro;500;4000;onoff;False;standard;idraulico;1,5;1,5;6750,0;9520;8092,0;41,0;19,9;1,2;2851,26;87;4
+185_24;2024;intermediario;Emporio;300;4000;onoff;False;standard;idraulico;1,1;1,5;5700,0;8020;6817,0;40,7;19,6;0,9;1813,94;82;12
+195_24;2024;intermediario;Intercom;500;6000;onoff;False;standard;idraulico;2,2;2,2;8150,0;10870;9239,5;33,4;13,4;-4,4;3639,6;90;3
+198_24;2024;non indicato;Hts Enologia;500;4000;onoff;False;standard;idraulico;1,5;1,5;6950,0;9520;8092,0;37,0;16,4;2,6;2851,26;87;4
+210_24;2024;intermediario;Imex;500;6500;onoff;False;standard;idraulico;2,2;2,2;7650,0;11170;9494,5;46,0;24,1;4,7;3727,53;90;4
+228_24;2024;intermediario;Imex;500;8000;inverter;False;standard;fisso_piedini;3,0;3,0;10100,0;14070,0;11959,5;39,3;18,4;-0,1;2708,95;61;6
+231_24;2024;intermediario;Oenoitalia;500;5000;inverter;False;standard;idraulico;1,5;1,5;9250,0;11320;9622,0;22,4;4,0;-12,2;3485,38;87;4
+247_24;2024;intermediario;Oenoitalia;500;6500;onoff;False;standard;idraulico;2,2;2,2;8850,0;11170;9494,5;26,2;7,3;-9,5;3727,53;90;4
+260_24;2024;intermediario;Dm Tecnologie;500;4500;onoff;False;standard;idraulico;1,5;1,5;7450,0;9770;8304,5;31,1;11,5;-5,9;2994,35;90;0
+272_24;2024;intermediario;Vaslin;500;3500;onoff;False;standard;idraulico;1,5;1,1;7000,0;9220;7837,0;31,7;12,0;-5,6;2197,72;88;6
+285_24;2024;intermediario;Siprem;500;5500;inverter;False;standard;idraulico;2,2;2,2;10350,0;11570;9834,5;11,8;-5,0;-19,8;3431,24;90;5
+286_24;2024;intermediario;Enoveneta;500;5500;onoff;False;standard;fisso_piedini;2,2;2,2;6050,0;9470;8049,5;56,5;33,0;12,2;2539,26;62;5
+292_24;2024;intermediario;L.A.S.I.;300;4500;inverter;False;standard;idraulico;1,5;1,5;7300,0;9420;8007,0;29,0;9,7;-7,5;2306,92;83;10
+293_24;2024;intermediario;Vaslin;500;6500;onoff;False;standard;idraulico;2,2;2,2;8950,0;11170;9494,5;24,8;6,1;-10,5;3727,53;90;4
+309_24;2024;intermediario;Siprem;500;5500;inverter;False;standard;idraulico;2,2;2,2;10350,0;11570;9834,5;11,8;-5,0;-19,8;3431,24;90;5
+316_24;2024;intermediario;L’enotecnica;300;2500;onoff;False;standard;idraulico;1,1;1,1;5800,0;7220;6137,0;24,5;5,8;-10,7;1061,48;82;13
+317_24;2024;intermediario;Zambelli Enotech;300;3000;onoff;False;standard;idraulico;1,1;1,1;6100,0;7420;6307,0;21,6;3,4;-12,8;1127,75;82;13
+319_24;2024;intermediario;Longo Enoproject;500;7500;onoff;False;standard;fisso_ruote;2,2;3,0;7600,0;11120;9452,0;46,3;24,4;4,9;3065,75;68;5
+319_24;2024;intermediario;Longo Enoproject;500;5500;onoff;False;standard;fisso_ruote;2,2;2,2;6900,0;9620;8177,0;39,4;18,5;0,0;2632,29;66;5
+327_24;2024;non indicato;Quality;300;3000;inverter;False;standard;idraulico;1,1;1,1;6000,0;8470;7199,5;41,2;20,0;5,7;1521,79;82;13
+339_24;2024;intermediario;Tecno Pi;500;5500;onoff;False;standard;fisso_piedini;1,5;2,2;6850,0;9470;8049,5;38,2;17,5;-0,9;2539,26;62;5
+345_24;2024;intermediario;Enoveneta;500;2500;onoff;False;standard;fisso_piedini;0,55;1,1;3000,0;7470;6349,5;149,0;111,7;78,7;1781,96;60;5
+345_24;2024;intermediario;Enoveneta;500;8500;onoff;False;standard;fisso_piedini;1,5;3,0;9250,0;13420,0;11407,0;45,1;23,3;4,0;2833,08;61;6
+346_24;2024;intermediario;Baccotech;500;6000;onoff;False;standard;idraulico;1,5;2,2;8250,0;10870;9239,5;31,8;12,0;-5,6;3639,6;90;3
+354_24;2024;intermediario;Enolazio;500;7000;onoff;False;standard;idraulico;2,2;2,2;8300,0;11620;9877,0;40,0;19,0;0,4;3749,41;88;4
+358_24;2024;intermediario;Centro;500;5500;onoff;False;standard;idraulico;2,2;2,2;7900,0;10520;8942,0;33,2;13,2;-4,6;3487,44;90;4
+374_24;2024;intermediario;Enoveneta;500;4000;onoff;False;standard;fisso_piedini;1,5;1,5;7600,0;8470;7199,5;11,4;-5,3;-20,1;2112,95;60;5
+379_24;2024;intermediario;Enochemical;500;4000;onoff;False;standard;idraulico;1,5;1,5;7200,0;9520;8092,0;32,2;12,4;-5,1;2851,26;87;4
+380_24;2024;intermediario;Siprem;700;4500;onoff;False;standard;fisso_piedini;2,2;1,5;8400,0;10840;9214,0;29,0;9,7;-7,5;1507,45;56;11
+384_24;2024;non indicato;Sacmi Defranceschi;500;4000;inverter;False;ribaltamento;idraulico;1,5;1,5;8300,0;11890;10106,5;43,3;21,8;7,3;3233,7;85;5
+391_24;2024;intermediario;CEP;300;2500;onoff;False;standard;fisso_piedini;1,1;1,1;3900,0;6250;5312,5;60,3;36,2;14,9;823,55;55;13
+395_24;2024;non indicato;Vinifera;500;4500;onoff;False;standard;idraulico;1,5;1,5;7300,0;9770;8304,5;33,8;13,8;0,3;2994,35;90;0
+401_24;2024;intermediario;Kalywino;300;3000;onoff;False;standard;idraulico;1,1;1,1;5700,0;7420;6307,0;30,2;10,6;-6,7;1127,75;82;13
+403_24;2024;non indicato;Vinifera;500;2500;onoff;False;standard;idraulico;1,1;1,1;5900,0;8520;7242,0;44,4;22,7;8,1;2019,89;87;5
+425_24;2024;intermediario;Della Toffola (Omnia Technologies);500;7000;onoff;False;standard;idraulico;2,2;2,2;8200,0;11620;9877,0;41,7;20,5;1,6;3749,41;88;4
+425_24;2024;intermediario;Della Toffola (Omnia Technologies);500;4450;onoff;False;standard;idraulico;2,2;1,5;18000,0;9770;8304,5;-45,7;-53,9;-61,1;2923,99;88;5
+432_24;2024;intermediario;Barison Industry;300;5000;onoff;False;standard;idraulico;1,5;1,5;6350,0;8720;7412,0;37,3;16,7;-1,6;1979,13;82;12
+438_24;2024;non indicato;Enologia;500;5500;onoff;False;standard;idraulico;1,5;2,2;7400,0;10520;8942,0;42,2;20,8;6,5;3487,44;90;4
+443_24;2024;intermediario;Centro;500;4000;onoff;False;standard;idraulico;1,5;1,5;7150,0;9520;8092,0;33,1;13,2;-4,5;2851,26;87;4
+451_24;2024;non indicato;Enologia;500;5000;onoff;False;standard;idraulico;1,5;1,5;10350,0;10270;8729,5;-0,8;-15,7;-25,7;3091,34;87;4
+456_24;2024;intermediario;Siprem;500;12000;onoff;False;standard;fisso_piedini;3,0;3,0;10800,0;16220,0;13787,0;50,2;27,7;7,7;3500,06;61;6
+471_24;2024;intermediario;Enoveneta;700;10000;onoff;False;standard;idraulico;4,0;3,0;13500,0;18520,0;15742,0;37,2;16,6;-1,6;2978,0;78;13
+503_24;2024;intermediario;Enomet Impianti;300;3500;onoff;False;standard;idraulico;1,1;1,1;5300,0;7670;6519,5;44,7;23,0;3,8;1190,95;83;14
+506_24;2024;intermediario;Intercom;500;5000;onoff;True;standard;idraulico;1,5;1,5;7350,0;10690;9086,5;45,4;23,6;4,2;3164,11;100;4
+507_24;2024;intermediario;L.A.S.I.;500;7500;onoff;False;standard;fisso_piedini;2,2;3,0;7700,0;10970;9324,5;42,5;21,1;2,2;2972,72;64;5
+509_24;2024;non indicato;Agrotecnica Isontina;500;5000;inverter;False;standard;idraulico;1,5;1,5;7800,0;11320;9622,0;45,1;23,4;8,7;3485,38;87;4
+521_24;2024;intermediario;Siprem;500;5000;onoff;False;standard;idraulico;1,5;1,5;7600,0;10445;8878,25;37,4;16,8;-1,4;3091,34;87;4
+526_24;2024;intermediario;Zambelli Enotech;300;3500;onoff;False;standard;idraulico;1,5;1,1;5750,0;7670;6519,5;33,4;13,4;-4,3;1190,95;83;14
+531_24;2024;intermediario;Siprem;500;8500;onoff;False;standard;fisso_piedini;3,0;3,0;8950,0;13420,0;11407,0;49,9;27,5;7,5;2833,08;61;6
+532_24;2024;intermediario;Enochemical;500;6000;onoff;False;standard;fisso_piedini;2,2;2,2;11800,0;9820;8347,0;-16,8;-29,3;-40,3;2691,42;62;4
+543_24;2024;intermediario;Dm Tecnologie;300;2500;onoff;False;standard;idraulico;1,1;1,1;4900,0;7220;6137,0;47,3;25,2;5,7;1061,48;82;13
+545_24;2024;intermediario;Siprem;700;8000;onoff;False;standard;fisso_piedini;3,0;3,0;13800,0;15790,0;13421,5;14,4;-2,7;-18,0;2365,65;55;12
+551_24;2024;intermediario;Puleo;500;11000;onoff;False;standard;idraulico;3,0;3,0;15850,0;16470,0;13999,5;3,9;-11,7;-25,5;3573,05;84;6
+552_24;2024;intermediario;Baccotech;500;6000;onoff;False;standard;fisso_ruote;2,2;2,2;7100,0;9970;8474,5;40,4;19,4;0,7;2784,45;66;4
+559_24;2024;intermediario;Longo Enoproject;500;6000;onoff;False;standard;fisso_piedini;2,2;2,2;6700,0;9820;8347,0;46,6;24,6;5,1;2691,42;62;4
+559_24;2024;intermediario;Longo Enoproject;500;3000;onoff;False;standard;idraulico;1,1;1,1;5500,0;8770;7454,5;59,5;35,5;14,4;2116,92;87;5
+562_24;2024;intermediario;Oenoitalia;500;7000;onoff;False;standard;idraulico;2,2;2,2;9100,0;11620;9877,0;27,7;8,5;-8,5;3749,41;88;4
+571_24;2024;intermediario;Siprem;500;12000;onoff;False;standard;fisso_piedini;3,0;3,0;10200,0;16220,0;13787,0;59,0;35,2;14,0;3500,06;61;6
+577_24;2024;intermediario;Diemme Enologia;500;3500;onoff;False;standard;idraulico;1,5;1,1;6300,0;9220;7837,0;46,3;24,4;4,9;2197,72;88;6
+596_24;2024;intermediario;Oenoitalia;300;5000;inverter;False;cernita;idraulico;1,5;1,5;7600,0;9940;8449,0;30,8;11,2;-6,2;2373,17;82;12
+598_24;2024;intermediario;Enochemical;500;5000;onoff;False;standard;idraulico;1,5;1,5;7200,0;10270;8729,5;42,6;21,2;2,2;3091,34;87;4
+602_24;2024;intermediario;Enoveneta;500;6500;onoff;False;standard;idraulico;2,2;2,2;8300,0;11170;9494,5;34,6;14,4;-3,5;3727,53;90;4
+615_24;2024;non indicato;Luiz;500;6000;onoff;False;standard;fisso_piedini;2,2;2,2;9600,0;9820;8347,0;2,3;-13,1;-23,3;2691,42;62;4
+618_24;2024;intermediario;Enoveneta;500;6000;onoff;False;standard;idraulico;2,2;2,2;9100,0;10870;9239,5;19,5;1,5;-14,4;3639,6;90;3
+625_24;2024;intermediario;Intercom;500;3500;onoff;False;standard;idraulico;1,5;1,1;6850,0;9220;7837,0;34,6;14,4;-3,5;2197,72;88;6
+628_24;2024;non indicato;Villa;500;4500;onoff;False;standard;idraulico;1,5;1,5;9700,0;9770;8304,5;0,7;-14,4;-24,5;2994,35;90;0
+631_24;2024;non indicato;Luiz;500;9000;onoff;False;standard;fisso_piedini;2,2;3,0;8800,0;13820,0;11747,0;57,0;33,5;17,6;2930,09;61;6
+633_24;2024;intermediario;Puleo;500;6000;inverter;False;enoveneta;idraulico;2,2;2,2;9500,0;12960;11016,0;36,4;16,0;-2,2;3571,8;88;5
+646_24;2024;intermediario;Enomet Impianti;500;3500;onoff;False;standard;idraulico;1,5;1,1;6750,0;9220;7837,0;36,6;16,1;-2,1;2197,72;88;6
+649_24;2024;intermediario;Puleo;500;6000;onoff;False;standard;idraulico;2,2;2,2;7000,0;10870;9239,5;55,3;32,0;11,3;3639,6;90;3
+649_24;2024;intermediario;Puleo;500;2500;onoff;False;standard;idraulico;1,1;1,1;7800,0;8520;7242,0;9,2;-7,2;-21,7;2019,89;87;5
+649_24;2024;intermediario;Puleo;500;7500;onoff;False;standard;idraulico;2,2;3,0;10400,0;12020;10217,0;15,6;-1,8;-17,1;3920,9;92;4
+013_25;2025;non indicato;Hts Enologia;500;10000;onoff;False;standard;fisso_ruote;3,0;3,0;13450,0;14770,0;12554,5;9,8;-6,7;-17,8;3188,07;63;6
+016_25;2025;non indicato;Banfi;500;7500;onoff;False;standard;fisso_ruote;1,5;3,0;9200,0;11120;9452,0;20,9;2,7;-9,5;3065,75;68;5
+016_25;2025;non indicato;Banfi;500;11000;onoff;False;standard;fisso_piedini;2,2;3,0;12450,0;15420,0;13107,0;23,9;5,3;-7,2;3335,12;61;6
+019_25;2025;intermediario;Enochemical;300;4500;onoff;False;standard;idraulico;1,5;1,5;6600,0;8370;7114,5;26,8;7,8;-9,1;1912,88;83;10
+022_25;2025;non indicato;Bbm;300;3500;onoff;False;standard;idraulico;1,1;1,1;5500,0;7670;6519,5;39,5;18,5;4,4;1190,95;83;14
+034_25;2025;non indicato;Univ;500;2500;onoff;False;standard;fisso_ruote;1,1;1,1;5950,0;7620;6477,0;28,1;8,9;-4,0;1874,99;64;5
+036_25;2025;intermediario;Puleo;500;3500;onoff;False;standard;idraulico;1,5;1,1;6400,0;9220;7837,0;44,1;22,5;3,3;2197,72;88;6
+036_25;2025;intermediario;Puleo;500;6000;onoff;False;standard;idraulico;2,2;2,2;7650,0;10870;9239,5;42,1;20,8;1,8;3639,6;90;3
+049_25;2025;intermediario;L.A.S.I.;500;6000;onoff;False;standard;idraulico;2,2;2,2;8700,0;10870;9239,5;24,9;6,2;-10,5;3639,6;90;3
+049_25;2025;intermediario;L.A.S.I.;500;4500;onoff;False;standard;idraulico;1,5;1,5;6700,0;9770;8304,5;45,8;23,9;4,6;2994,35;90;0
+052_25;2025;intermediario;Puleo;500;5500;onoff;False;ribaltamento;idraulico;2,2;2,2;11350,0;11840;10064,0;4,3;-11,3;-25,2;3475,84;88;5
+054_25;2025;intermediario;Longo Enoproject;500;5000;onoff;False;standard;fisso_piedini;0,55;1,5;2700,0;9220;7837,0;241,5;190,3;144,8;2353,03;60;5
+056_25;2025;non indicato;Borgo;700;7500;onoff;False;standard;idraulico;3,0;3,0;18800,0;14870;12639,5;-20,9;-32,8;-40,7;3212,36;86;13
+091_25;2025;intermediario;Tecno Pi;500;5000;onoff;False;standard;idraulico;1,5;1,5;7650,0;10270;8729,5;34,2;14,1;-3,8;3091,34;87;4
+099_25;2025;intermediario;Primec;500;4500;onoff;False;standard;idraulico;1,5;1,5;6950,0;9770;8304,5;40,6;19,5;0,9;2994,35;90;0
+100_25;2025;intermediario;Enoveneta;500;8000;onoff;False;enoveneta;idraulico;3,0;3,0;10900,0;16560,0;14076,0;51,9;29,1;8,9;2991,48;82;7
+102_25;2025;non indicato;Mauro;300;6000;onoff;False;standard;fisso_piedini;0,55;2,2;3500,0;8150;6927,5;132,9;97,9;74,3;1475,92;56;13
+109_25;2025;intermediario;Diemme Enologia;500;6000;onoff;False;standard;fisso_piedini;2,2;2,2;6600,0;9820;8347,0;48,8;26,5;6,7;2691,42;62;4
+112_25;2025;intermediario;Imex;500;5000;onoff;False;standard;idraulico;1,5;1,5;7000,0;10270;8729,5;46,7;24,7;5,1;3091,34;87;4
+121_25;2025;intermediario;L.A.S.I.;500;11500;onoff;False;standard;idraulico;3,0;3,0;13350,0;16870,0;14339,5;26,4;7,4;-9,4;3640,98;84;6
+122_25;2025;intermediario;Enochemical;500;6000;onoff;False;standard;idraulico;1,5;2,2;7650,0;10870;9239,5;42,1;20,8;1,8;3639,6;90;3
+126_25;2025;intermediario;Enoveneta;300;8000;onoff;False;cernita;idraulico;2,2;3,0;8100,0;12240,0;10404,0;51,1;28,4;8,4;2024,27;78;12
+128_25;2025;intermediario;Longo Enoproject;500;5000;inverter;False;standard;fisso_piedini;1,5;1,5;8050,0;10270;8729,5;27,6;8,4;-8,6;2747,07;60;5
+140_25;2025;non indicato;Vinifera;500;4000;onoff;False;standard;idraulico;1,5;1,5;7200,0;9520;8092,0;32,2;12,4;-1,0;2851,26;87;4
+141_25;2025;intermediario;Zambelli Enotech;500;3000;onoff;False;standard;idraulico;1,5;1,1;6150,0;8770;7454,5;42,6;21,2;2,3;2116,92;87;5
+143_25;2025;non indicato;Stellin;300;2500;onoff;False;standard;idraulico;1,1;1,1;5000,0;7220;6137,0;44,4;22,7;8,2;1061,48;82;13
+144_25;2025;non indicato;Vinifera;500;6000;inverter;False;standard;idraulico;2,2;2,2;8800,0;11920;10132,0;35,5;15,1;1,5;3583,4;90;4
+151_25;2025;intermediario;CEP;300;2500;onoff;False;ribaltamento;idraulico;1,1;1,1;5600,0;8450;7182,5;50,9;28,3;8,2;1061,48;82;13
+152_25;2025;intermediario;Diemme Enologia;500;8000;inverter;False;enoveneta;idraulico;3,0;3,0;10900,0;16160,0;13736,0;48,3;26,0;6,3;2935,28;82;7
+157_25;2025;intermediario;L’enotecnica;500;3500;inverter;False;standard;idraulico;1,5;1,1;7650,0;10270;8729,5;34,2;14,1;-3,8;2591,76;88;6
+162_25;2025;intermediario;Centro;500;4000;onoff;False;standard;idraulico;1,5;1,5;6750,0;9520;8092,0;41,0;19,9;1,2;2851,26;87;4
+164_25;2025;intermediario;Puleo;500;7500;onoff;False;standard;idraulico;3,0;3,0;12200,0;12020;10217,0;-1,5;-16,3;-29,3;3920,9;92;4
+171_25;2025;intermediario;Longo Enoproject;500;4000;onoff;False;standard;idraulico;1,5;1,5;7600,0;9520;8092,0;25,3;6,5;-10,1;2851,26;87;4
+171_25;2025;intermediario;Longo Enoproject;300;2500;onoff;False;standard;idraulico;1,1;1,1;4100,0;7220;6137,0;76,1;49,7;26,3;1061,48;82;13
+172_25;2025;intermediario;Enochemical;500;8000;onoff;False;standard;idraulico;3,0;3,0;12700,0;14070,0;11959,5;10,8;-5,8;-20,6;3003,08;84;6
+183_25;2025;non indicato;Mosetti Enologia;500;3500;onoff;False;standard;idraulico;1,5;1,1;7400,0;9220;7837,0;24,6;5,9;-6,6;2197,72;88;6
+188_25;2025;non indicato;GB Giorgi;300;3500;onoff;False;standard;idraulico;1,5;1,1;6600,0;7670;6519,5;16,2;-1,2;-13,0;1190,95;83;14
+193_25;2025;intermediario;Della Toffola (Omnia Technologies);500;4000;onoff;False;standard;idraulico;1,5;1,5;6250,0;9520;8092,0;52,3;29,5;9,3;2851,26;87;4
+196_25;2025;intermediario;Longo Enoproject;300;3000;onoff;False;standard;fisso_piedini;1,1;1,1;4800,0;6450;5482,5;34,4;14,2;-3,8;889,82;55;13
+202_25;2025;cliente finale;Gri Alessio;500;5000;inverter;False;standard;idraulico;1,5;1,5;10200,0;11320;9622,0;11,0;-5,7;-7,6;3485,38;87;4
+206_25;2025;non indicato;Logica;500;6000;inverter;False;standard;idraulico;2,2;2,2;8550,0;11920;10132,0;39,4;18,5;4,4;3583,4;90;4
+210_25;2025;intermediario;Enochemical;500;3000;onoff;False;standard;idraulico;1,5;1,1;7050,0;8770;7454,5;24,4;5,7;-10,8;2116,92;87;5
+234_25;2025;intermediario;Oenoitalia;500;7000;inverter;False;standard;idraulico;2,2;2,2;12300,0;12670;10769,5;3,0;-12,4;-26,2;3693,21;88;5
+245_25;2025;intermediario;Centroeno;500;5000;onoff;False;ribaltamento;idraulico;2,2;1,5;8850,0;11590;9851,5;31,0;11,3;-6,1;3079,74;85;5
+259_25;2025;intermediario;Siprem;500;7500;onoff;False;standard;fisso_piedini;2,2;3,0;9950,0;10970;9324,5;10,3;-6,3;-20,9;2972,72;64;5
+265_25;2025;intermediario;Primec;500;4500;onoff;False;standard;idraulico;1,5;1,5;6950,0;9770;8304,5;40,6;19,5;0,9;2994,35;90;0
+267_25;2025;intermediario;Della Toffola (Omnia Technologies);500;4000;onoff;False;standard;idraulico;1,5;1,5;6250,0;9520;8092,0;52,3;29,5;9,3;2851,26;87;4
+268_25;2025;intermediario;Puleo;500;2500;onoff;False;standard;fisso_ruote;1,1;1,1;4750,0;7620;6477,0;60,4;36,4;14,9;1874,99;64;5
+287_25;2025;non indicato;Vinifera;500;5000;inverter;False;standard;idraulico;1,5;1,5;7950,0;11320;9622,0;42,4;21,0;6,7;3485,38;87;4
+293_25;2025;intermediario;Puleo;500;3500;inverter;False;standard;idraulico;1,5;1,1;7250,0;10270;8729,5;41,7;20,4;1,5;2591,76;88;6
+295_25;2025;non indicato;I Tek;500;7500;onoff;False;standard;fisso_piedini;2,2;3,0;9300,0;10970;9324,5;18,0;0,3;-11,6;2972,72;64;5
+309_25;2025;intermediario;Enoveneta;500;5500;onoff;False;standard;fisso_piedini;2,2;2,2;6500,0;9470;8049,5;45,7;23,8;4,5;2539,26;62;5
+313_25;2025;intermediario;Puleo;500;4500;inverter;False;standard;idraulico;1,5;1,5;7800,0;10820;9197,0;38,7;17,9;-0,5;3388,39;90;0
+318_25;2025;non indicato;Loran;500;2500;onoff;False;standard;fisso_ruote;1,5;1,1;5400,0;7620;6477,0;41,1;19,9;5,7;1874,99;64;5
+327_25;2025;intermediario;Oenoitalia;500;5000;inverter;False;standard;idraulico;2,2;1,5;10450,0;11320;9622,0;8,3;-7,9;-22,3;3485,38;87;4
+334_25;2025;intermediario;Primec;500;5000;inverter;False;standard;idraulico;1,5;1,5;33600,0;11320;9622,0;-66,3;-71,4;-75,8;3485,38;87;4
+335_25;2025;non indicato;Adg Forniture;500;5500;onoff;False;standard;idraulico;1,5;2,2;8000,0;10520;8942,0;31,5;11,8;-1,5;3487,44;90;4
+342_25;2025;non indicato;Societa’;500;6000;onoff;False;standard;idraulico;2,2;2,2;11700,0;10870;9239,5;-7,1;-21,0;-30,4;3639,6;90;3
+363_25;2025;non indicato;Vinifera;300;4000;onoff;False;standard;idraulico;1,5;1,5;5500,0;8020;6817,0;45,8;23,9;9,3;1813,94;82;12
+365_25;2025;intermediario;Siprem;300;4500;onoff;False;standard;idraulico;1,5;1,5;5900,0;8370;7114,5;41,9;20,6;1,7;1912,88;83;10
+368_25;2025;intermediario;Tmci;500;6000;onoff;False;standard;idraulico;1,5;2,2;7600,0;10870;9239,5;43,0;21,6;2,5;3639,6;90;3
+377_25;2025;non indicato;GB Giorgi;500;5500;onoff;False;standard;fisso_piedini;1,5;2,2;6100,0;9470;8049,5;55,2;32,0;16,2;2539,26;62;5
+377_25;2025;non indicato;GB Giorgi;500;8500;onoff;False;standard;fisso_piedini;2,2;3,0;7750,0;13420,0;11407,0;73,2;47,2;29,7;2833,08;61;6
+389_25;2025;non indicato;I Tek;700;7000;onoff;False;standard;idraulico;2,2;3,0;10100,0;14470;12299,5;43,3;21,8;7,3;3078,25;84;13
+391_25;2025;intermediario;Puleo;500;3000;onoff;False;standard;idraulico;1,1;1,1;6950,0;8770;7454,5;26,2;7,3;-9,5;2116,92;87;5
+391_25;2025;intermediario;Puleo;500;10000;onoff;False;standard;idraulico;3,0;3,0;14200,0;15670,0;13319,5;10,4;-6,2;-20,8;3332,97;82;6
+400_25;2025;non indicato;Mosetti Enologia;500;7000;inverter;False;standard;idraulico;1,5;2,2;9100,0;12670;10769,5;39,2;18,3;4,3;3693,21;88;5
+401_25;2025;intermediario;Enoitalia;500;3500;onoff;False;standard;idraulico;1,5;1,1;7400,0;9220;7837,0;24,6;5,9;-10,7;2197,72;88;6
+405_25;2025;non indicato;Montanaro;300;3500;onoff;False;standard;idraulico;1,1;1,1;6300,0;7670;6519,5;21,7;3,5;-8,9;1190,95;83;14
+411_25;2025;intermediario;Etjen Bizaj;300;2500;onoff;False;standard;idraulico;1,1;1,1;4950,0;7220;6137,0;45,9;24,0;4,6;1061,48;82;13
+413_25;2025;intermediario;L’enotecnica;500;6000;onoff;False;standard;idraulico;2,2;2,2;7500,0;10870;9239,5;44,9;23,2;3,9;3639,6;90;3
+425_25;2025;non indicato;Societa’;500;6000;onoff;False;standard;idraulico;2,2;2,2;11700,0;10870;9239,5;-7,1;-21,0;-30,4;3639,6;90;3
+440_25;2025;intermediario;Enoveneta;500;8000;onoff;False;standard;idraulico;3,0;3,0;9500,0;14070,0;11959,5;48,1;25,9;6,2;3003,08;84;6
+450_25;2025;intermediario;Longo Enoproject;500;2500;onoff;False;standard;fisso_piedini;1,1;1,1;4700,0;7470;6349,5;58,9;35,1;14,0;1781,96;60;5
+456_25;2025;intermediario;Puleo;500;7000;onoff;False;standard;idraulico;2,2;2,2;7950,0;11620;9877,0;46,2;24,2;4,8;3749,41;88;4
+466_25;2025;intermediario;Della Toffola (Omnia Technologies);500;3500;onoff;False;standard;idraulico;1,5;1,1;5350,0;9220;7837,0;72,3;46,5;23,6;2197,72;88;6
+466_25;2025;intermediario;Della Toffola (Omnia Technologies);500;5000;onoff;False;standard;idraulico;1,5;1,5;6050,0;10270;8729,5;69,8;44,3;21,7;3091,34;87;4
+469_25;2025;intermediario;Puleo;500;5500;onoff;False;standard;idraulico;2,2;2,2;8600,0;10520;8942,0;22,3;4,0;-12,3;3487,44;90;4
+478_25;2025;intermediario;Longo Enoproject;500;7500;onoff;False;standard;idraulico;3,0;3,0;9700,0;12020;10217,0;23,9;5,3;-11,1;3920,9;92;4
+478_25;2025;intermediario;Longo Enoproject;500;2000;onoff;False;standard;idraulico;1,1;1,1;4300,0;8520;7242,0;98,1;68,4;42,1;1858,3;86;6
+478_25;2025;intermediario;Longo Enoproject;500;4500;onoff;False;standard;fisso_ruote;1,5;1,5;16500,0;8870;7539,5;-46,2;-54,3;-61,5;2349,07;67;1
+496_25;2025;intermediario;Puleo;500;4500;onoff;False;standard;idraulico;1,5;1,5;9850,0;9770;8304,5;-0,8;-15,7;-28,8;2994,35;90;0
+504_25;2025;intermediario;Della Toffola (Omnia Technologies);300;4000;onoff;False;standard;idraulico;1,5;1,5;5200,0;8020;6817,0;54,2;31,1;10,6;1813,94;82;12
+507_25;2025;non indicato;Syderma;500;3500;onoff;False;standard;idraulico;1,5;1,1;6850,0;9220;7837,0;34,6;14,4;0,9;2197,72;88;6
+508_25;2025;intermediario;Enoveneta;500;5000;onoff;False;standard;fisso_ruote;1,5;1,5;5900,0;9370;7964,5;58,8;35,0;13,9;2446,06;64;5
+516_25;2025;non indicato;L’avventura;500;4000;onoff;False;standard;idraulico;1,5;1,5;8200,0;9520;8092,0;16,1;-1,3;-13,0;2851,26;87;4
+534_25;2025;intermediario;Diemme Enologia;500;8500;onoff;False;standard;fisso_ruote;3,0;3,0;11500,0;13570,0;11534,5;18,0;0,3;-15,4;2926,11;65;6
+534_25;2025;intermediario;Diemme Enologia;500;3000;onoff;False;standard;fisso_ruote;1,1;1,1;5250,0;7870;6689,5;49,9;27,4;7,4;1972,02;64;5
+539_25;2025;intermediario;Siprem;500;11000;onoff;False;standard;fisso_piedini;3,0;3,0;10600,0;15420,0;13107,0;45,5;23,7;4,3;3335,12;61;6
+550_25;2025;intermediario;Puleo;500;4500;inverter;False;standard;idraulico;1,5;1,5;7900,0;10820;9197,0;37,0;16,4;-1,8;3388,39;90;0
+557_25;2025;intermediario;Barison Industry;700;5500;onoff;False;standard;idraulico;1,5;2,2;7500,0;12970;11024,5;72,9;47,0;24,0;2761,14;85;13
+557_25;2025;intermediario;Barison Industry;500;2500;onoff;False;standard;idraulico;1,1;1,1;10300,0;8520;7242,0;-17,3;-29,7;-40,7;2019,89;87;5
+561_25;2025;cliente finale;Capo;500;2000;onoff;False;standard;idraulico;1,1;1,1;9900,0;8520;7242,0;-13,9;-26,8;-28,4;1858,3;86;6
+565_25;2025;intermediario;Bev Tech;500;5000;onoff;False;standard;idraulico;1,5;1,5;7000,0;10270;8729,5;46,7;24,7;5,1;3091,34;87;4
+568_25;2025;non indicato;GB Giorgi;500;7000;onoff;False;standard;idraulico;1,5;2,2;7100,0;11620;9877,0;63,7;39,1;22,5;3749,41;88;4
+568_25;2025;non indicato;GB Giorgi;500;7000;onoff;False;standard;idraulico;1,5;2,2;7100,0;11620;9877,0;63,7;39,1;22,5;3749,41;88;4
+571_25;2025;intermediario;Barison Industry;500;3000;inverter;True;standard;fisso_ruote;1,5;1,1;7500,0;9340;7939,0;24,5;5,9;-10,7;2438,83;77;5
+580_25;2025;intermediario;GB Giorgi;500;7000;onoff;False;standard;idraulico;1,5;2,2;5650,0;11620;9877,0;105,7;74,8;47,4;3749,41;88;4
+581_25;2025;intermediario;Longo Enoproject;500;3200;onoff;False;standard;idraulico;1,1;1,1;4950,0;9220;7837,0;86,3;58,3;33,5;2158,45;88;6
+581_25;2025;intermediario;Longo Enoproject;500;5700;onoff;False;standard;idraulico;1,5;2,2;6700,0;10870;9239,5;62,2;37,9;16,3;3513,78;91;5
+588_25;2025;intermediario;Longo Enoproject;500;7000;inverter;False;standard;idraulico;2,2;2,2;10200,0;12670;10769,5;24,2;5,6;-11,0;3693,21;88;5
+594_25;2025;intermediario;Enochemical;500;4000;onoff;False;standard;idraulico;1,5;1,5;6500,0;9520;8092,0;46,5;24,5;5,1;2851,26;87;4
+609_25;2025;intermediario;Tecno Pi;500;4500;onoff;False;standard;fisso_piedini;1,5;1,5;11000,0;8720;7412,0;-20,7;-32,6;-43,2;2256,04;63;1
+619_25;2025;non indicato;Caporilli;300;3000;onoff;False;standard;idraulico;1,1;1,1;6150,0;7420;6307,0;20,7;2,6;-9,6;1127,75;82;13
+630_25;2025;intermediario;Longo Enoproject;500;6000;onoff;False;standard;fisso_piedini;1,5;2,2;6900,0;9820;8347,0;42,3;21,0;2,0;2691,42;62;4
+630_25;2025;intermediario;Longo Enoproject;500;6000;onoff;False;standard;idraulico;1,5;2,2;7500,0;10870;9239,5;44,9;23,2;3,9;3639,6;90;3
+634_25;2025;non indicato;Boscolonghino;500;4500;onoff;False;standard;idraulico;1,5;1,5;8700,0;9945;8453,25;14,3;-2,8;-14,4;2994,35;90;0
+635_25;2025;intermediario;Longo Enoproject;500;4000;onoff;False;standard;idraulico;1,1;1,5;8700,0;9520;8092,0;9,4;-7,0;-21,5;2851,26;87;4
+647_25;2025;intermediario;Longo Enoproject;500;6000;onoff;False;standard;fisso_piedini;1,5;2,2;7200,0;9820;8347,0;36,4;15,9;-2,2;2691,42;62;4
+650_25;2025;intermediario;Siprem;700;6000;onoff;False;standard;idraulico;1,5;2,2;8500,0;13420;11407,0;57,9;34,2;13,2;2862,6;85;13
+650_25;2025;intermediario;Siprem;500;3000;onoff;False;standard;idraulico;1,5;1,1;6150,0;8770;7454,5;42,6;21,2;2,3;2116,92;87;5
+652_25;2025;intermediario;L.A.S.I.;500;6000;onoff;False;standard;idraulico;1,5;2,2;8200,0;10870;9239,5;32,6;12,7;-5,0;3639,6;90;3
+669_25;2025;non indicato;Andreola;500;7000;onoff;False;standard;idraulico;3,0;2,2;12400,0;11620;9877,0;-6,3;-20,3;-29,8;3749,41;88;4
+679_25;2025;non indicato;GB Giorgi;500;4000;onoff;False;standard;idraulico;1,5;1,5;5500,0;9520;8092,0;73,1;47,1;29,6;2851,26;87;4
+694_25;2025;intermediario;Tecno Pi;500;5000;onoff;False;standard;idraulico;1,5;1,5;7950,0;10270;8729,5;29,2;9,8;-7,4;3091,34;87;4
+698_25;2025;intermediario;Enoveneta;500;7000;onoff;False;standard;idraulico;2,2;2,2;7200,0;11620;9877,0;61,4;37,2;15,7;3749,41;88;4
+700_25;2025;non indicato;Albrigi;500;4500;onoff;False;standard;idraulico;1,5;1,5;7800,0;9770;8304,5;25,3;6,5;-6,2;2994,35;90;0
+709_25;2025;non indicato;Cuore;500;2500;onoff;False;standard;fisso_ruote;0,55;1,1;15000,0;7620;6477,0;-49,2;-56,8;-61,9;1874,99;64;5
+001_26;2026;cliente finale;Sabatino;300;2500;onoff;False;standard;idraulico;1,1;1,1;5900,0;7220;6137,0;22,4;4,0;1,9;1061,48;82;13
+022_26;2026;intermediario;Giacalone;500;4500;onoff;False;standard;idraulico;1,1;1,5;12700,0;9770;8304,5;-23,1;-34,6;-44,8;2994,35;90;0
+031_26;2026;intermediario;CEP;300;9000;onoff;False;standard;idraulico;2,2;3,0;9900,0;12870,0;10939,5;30,0;10,5;-6,8;2141,06;78;12
+035_26;2026;intermediario;Dalitecno;500;4500;onoff;False;standard;idraulico;1,5;1,5;7200,0;9770;8304,5;35,7;15,3;-2,6;2994,35;90;0
+043_26;2026;intermediario;Pietrandrea;500;4500;onoff;False;standard;idraulico;1,5;1,5;5900,0;9770;8304,5;65,6;40,8;18,8;2994,35;90;0
+044_26;2026;intermediario;Roberto;300;3500;onoff;True;standard;idraulico;1,5;1,1;6880,0;8090;6876,5;17,6;-0,1;-15,7;1263,72;96;14
+055_26;2026;cliente finale;Tenuta;300;4500;onoff;False;standard;idraulico;1,5;1,5;8250,0;8545;7263,25;3,6;-12,0;-13,8;1912,88;83;10
+055_26;2026;cliente finale;Tenuta;500;4500;onoff;False;standard;idraulico;1,5;1,5;9300,0;9945;8453,25;6,9;-9,1;-11,1;2994,35;90;0
+059_26;2026;intermediario;Puleo;500;2500;onoff;True;standard;idraulico;1,5;1,1;6150,0;8940;7599,0;45,4;23,6;4,2;2092,66;100;5
+059_26;2026;intermediario;Puleo;500;4000;onoff;True;standard;idraulico;1,5;1,5;6800,0;9940;8449,0;46,2;24,2;4,9;2924,03;100;4
+064_26;2026;intermediario;Imex;500;4500;onoff;False;standard;idraulico;1,5;1,5;7150,0;9770;8304,5;36,6;16,1;-2,0;2994,35;90;0
+072_26;2026;intermediario;Puleo;500;3000;onoff;False;standard;idraulico;1,5;1,1;5800,0;8770;7454,5;51,2;28,5;8,4;2116,92;87;5
+080_26;2026;intermediario;Diemme Enologia;500;3500;onoff;False;standard;fisso_ruote;1,5;1,1;7500,0;8320;7072,0;10,9;-5,7;-20,4;2052,82;65;6
+084_26;2026;intermediario;Bev Tech;500;8500;inverter;True;standard;idraulico;3,0;3,0;13900,0;17070,0;14509,5;22,8;4,4;-11,9;3109,86;104;7
+093_26;2026;cliente finale;Giovanni;300;5000;onoff;False;standard;idraulico;1,5;1,5;7250,0;8720;7412,0;20,3;2,2;0,1;1979,13;82;12
+096_26;2026;intermediario;Centro;500;4000;onoff;False;standard;idraulico;1,5;1,5;6900,0;9520;8092,0;38,0;17,3;-1,0;2851,26;87;4
+114_26;2026;intermediario;Etjen Bizaj;300;4000;onoff;False;standard;idraulico;1,5;1,5;5900,0;8020;6817,0;35,9;15,5;-2,5;1813,94;82;12
+115_26;2026;intermediario;Csa Corrado;500;5000;onoff;False;standard;idraulico;3,0;1,5;11900,0;15770;13404,5;32,5;12,6;-5,0;3091,34;87;4
+124_26;2026;intermediario;Bev Tech;500;9000;inverter;True;standard;idraulico;3,0;3,0;14000,0;16340,0;13889,0;16,7;-0,8;-16,3;3184,59;97;6
+125_26;2026;intermediario;Bev Tech;500;6500;onoff;False;standard;idraulico;2,2;2,2;7650,0;11170;9494,5;46,0;24,1;4,7;3727,53;90;4
+125_26;2026;intermediario;Bev Tech;500;2000;onoff;False;standard;fisso_ruote;1,1;1,1;5300,0;7620;6477,0;43,8;22,2;3,0;1713,4;63;6
+126_26;2026;intermediario;Vinifera;300;4500;onoff;False;standard;idraulico;1,5;1,5;6700,0;8370;7114,5;24,9;6,2;-10,4;1912,88;83;10
+129_26;2026;intermediario;Kalywino;500;6500;onoff;False;standard;idraulico;2,2;2,2;8100,0;11170;9494,5;37,9;17,2;-1,1;3727,53;90;4
+134_26;2026;cliente finale;Antonio;500;4000;onoff;False;standard;idraulico;1,5;1,5;7900,0;9520;8092,0;20,5;2,4;0,3;2851,26;87;4
+143_26;2026;intermediario;Luiz;300;2000;onoff;False;standard;fisso_piedini;0,55;1,1;3000,0;6250;5312,5;108,3;77,1;49,3;719,04;54;13
+149_26;2026;intermediario;I Tek;500;6000;onoff;False;standard;fisso_piedini;2,2;2,2;8800,0;9820;8347,0;11,6;-5,1;-20,0;2691,42;62;4
+162_26;2026;cliente finale;Silvio;500;3000;onoff;False;standard;idraulico;1,5;1,1;7200,0;8770;7454,5;21,8;3,5;1,4;2116,92;87;5
+171_26;2026;intermediario;Enoveneta;500;9000;onoff;True;standard;idraulico;3,0;3,0;12000,0;15290,0;12996,5;27,4;8,3;-8,7;3240,79;97;6
+177_26;2026;intermediario;Barison Industry;700;5500;onoff;False;standard;fisso_ruote;1,5;2,2;8800,0;12070;10259,5;37,2;16,6;-1,7;1905,99;60;13
+177_26;2026;intermediario;Barison Industry;500;2500;onoff;False;standard;idraulico;1,1;1,1;10300,0;8520;7242,0;-17,3;-29,7;-40,7;2019,89;87;5
+183_26;2026;intermediario;Adg Forniture;500;5500;inverter;False;standard;idraulico;1,5;2,2;8350,0;11570;9834,5;38,6;17,8;-0,6;3431,24;90;5
+185_26;2026;intermediario;Enolazio;300;3000;onoff;False;standard;idraulico;1,5;1,1;5100,0;7420;6307,0;45,5;23,7;4,3;1127,75;82;13
+208_26;2026;intermediario;Enomet Impianti;300;3000;onoff;False;standard;idraulico;1,1;1,1;5500,0;7420;6307,0;34,9;14,7;-3,3;1127,75;82;13
+214_26;2026;cliente finale;Vie Romans;300;7000;onoff;False;standard;idraulico;2,2;2,2;9900,0;11070;9409,5;11,8;-5,0;-7,0;2540,91;83;12
+215_26;2026;intermediario;Giancalone;300;3000;onoff;False;standard;idraulico;1,1;1,1;5100,0;7420;6307,0;45,5;23,7;4,3;1127,75;82;13
+221_26;2026;intermediario;Centro;500;5000;onoff;False;standard;idraulico;2,2;1,5;10400,0;14220;12087,0;36,7;16,2;-1,9;3091,34;87;4
+241_26;2026;intermediario;CEP;300;4500;onoff;False;standard;idraulico;1,5;1,5;6050,0;8370;7114,5;38,3;17,6;-0,8;1912,88;83;10
+251_26;2026;intermediario;Imex;500;4000;onoff;False;standard;idraulico;1,5;1,5;6550,0;9520;8092,0;45,3;23,5;4,3;2851,26;87;4
+258_26;2026;intermediario;Puleo;300;3500;inverter;False;standard;idraulico;1,5;1,1;6000,0;8720;7412,0;45,3;23,5;4,2;1584,99;83;14
+261_26;2026;intermediario;GB Giorgi;500;6000;onoff;False;standard;fisso_piedini;0,55;2,2;6300,0;9820;8347,0;55,9;32,5;11,7;2691,42;62;4
+266_26;2026;intermediario;Puleo;500;4000;onoff;False;maggiorata;idraulico;1,5;1,5;7500,0;10120;8602,0;34,9;14,7;-3,2;2839,66;85;5
+268_26;2026;intermediario;Gbm Manfrini;300;3500;onoff;False;standard;idraulico;1,1;1,1;5300,0;7670;6519,5;44,7;23,0;3,8;1190,95;83;14
+270_26;2026;intermediario;Dm Tecnologie;300;4000;onoff;False;standard;idraulico;1,1;1,5;5500,0;8020;6817,0;45,8;23,9;4,5;1813,94;82;12
+270_26;2026;intermediario;Dm Tecnologie;500;4000;onoff;False;standard;idraulico;1,1;1,5;6500,0;9520;8092,0;46,5;24,5;5,1;2851,26;87;4
+283_26;2026;intermediario;Enoveneta;700;4000;onoff;False;standard;idraulico;1,5;1,5;7600,0;11620;9877,0;52,9;30,0;9,6;2111,63;83;13
+284_26;2026;intermediario;Christos;300;6000;onoff;False;standard;idraulico;1,1;2,2;7550,0;9120;7752,0;20,8;2,7;-13,4;2424,1;84;12
+285_26;2026;cliente finale;Manerba;500;3000;onoff;False;maggiorata;idraulico;1,5;1,1;6800,0;9370;7964,5;37,8;17,1;14,7;2105,32;85;6
+286_26;2026;intermediario;Enol;500;5000;onoff;False;standard;fisso_piedini;1,5;1,5;13500,0;9220;7837,0;-31,7;-41,9;-51,0;2353,03;60;5
+291_26;2026;intermediario;Della Toffola (Omnia Technologies);300;3500;onoff;False;standard;idraulico;1,5;1,1;5000,0;7670;6519,5;53,4;30,4;10,0;1190,95;83;14
+294_26;2026;cliente finale;Vie Romans;300;7000;inverter;False;standard;idraulico;2,2;2,2;11393,44;12120;10302,0;6,4;-9,6;-11,5;2484,71;83;13
+296_26;2026;intermediario;I Tek;500;2000;onoff;False;standard;fisso_ruote;1,5;1,1;6400,0;7620;6477,0;19,1;1,2;-14,7;1713,4;63;6
+305_26;2026;intermediario;Enoveneta;300;7000;onoff;False;cernita;idraulico;2,2;2,2;6000,0;9790;8321,5;63,2;38,7;17,0;2540,91;83;12
+314_26;2026;intermediario;Della Toffola (Omnia Technologies);500;5000;onoff;False;standard;fisso_piedini;1,5;1,5;8900,0;13170;11194,5;48,0;25,8;6,1;2353,03;60;5
+317_26;2026;intermediario;Oenoitalia;500;4500;onoff;False;maggiorata;idraulico;1,5;1,5;7100,0;10370;8814,5;46,1;24,1;4,8;2982,75;88;1
+327_26;2026;intermediario;Puleo;500;3000;onoff;False;standard;idraulico;3,0;1,1;6200,0;8945;7603,25;44,3;22,6;3,4;2116,92;87;5
+330_26;2026;intermediario;Enochemical;300;5500;onoff;False;standard;fisso_ruote;1,5;2,2;13900,0;8000;6800,0;-42,4;-51,1;-58,7;1502,69;60;13
+339_26;2026;intermediario;Primec;500;6500;onoff;False;standard;idraulico;1,5;2,2;7700,0;11170;9494,5;45,1;23,3;4,0;3727,53;90;4
+339_26;2026;intermediario;Primec;500;7000;onoff;False;standard;idraulico;1,5;2,2;8250,0;17120;14552,0;107,5;76,4;48,8;3749,41;88;4
+340_26;2026;cliente finale;Gori;300;7000;onoff;False;standard;idraulico;1,5;2,2;8000,0;9620;8177,0;20,2;2,2;0,0;2540,91;83;12
+340_26;2026;cliente finale;Gori;500;7000;onoff;False;standard;idraulico;1,5;2,2;9700,0;11620;9877,0;19,8;1,8;-0,3;3749,41;88;4
+342_26;2026;intermediario;Della Toffola (Omnia Technologies);500;5000;onoff;False;standard;idraulico;1,5;1,5;6800,0;10270;8729,5;51,0;28,4;8,2;3091,34;87;4
+342_26;2026;intermediario;Della Toffola (Omnia Technologies);500;5000;onoff;False;standard;fisso_piedini;1,5;1,5;6050,0;9220;7837,0;52,4;29,5;9,3;2353,03;60;5
+348_26;2026;cliente finale;Parsec;300;2500;onoff;False;standard;idraulico;1,5;1,1;5250,0;7220;6137,0;37,5;16,9;14,5;1061,48;82;13
+353_26;2026;intermediario;Puleo;300;6000;onoff;False;maggiorata;idraulico;2,2;2,2;6750,0;9670;8219,5;43,3;21,8;2,7;2424,1;84;12
+361_26;2026;intermediario;Delta;300;3500;inverter;False;standard;idraulico;1,5;1,1;7200,0;8720;7412,0;21,1;2,9;-13,2;1584,99;83;14
+361_26;2026;intermediario;Delta;300;4000;inverter;False;standard;idraulico;1,5;1,5;7400,0;9070;7709,5;22,6;4,2;-12,2;2207,98;82;12
+365_26;2026;intermediario;Enoveneta;500;5000;onoff;False;standard;idraulico;1,5;1,5;9500,0;14220;12087,0;49,7;27,2;7,4;3091,34;87;4
+367_26;2026;intermediario;I Tek;300;3000;onoff;False;standard;idraulico;1,1;1,1;4800,0;7420;6307,0;54,6;31,4;10,8;1127,75;82;13
+367_26;2026;intermediario;I Tek;300;3500;onoff;False;standard;idraulico;1,1;1,1;5000,0;7670;6519,5;53,4;30,4;10,0;1190,95;83;14
+370_26;2026;intermediario;Vinifera;500;2500;onoff;False;standard;fisso_ruote;1,5;1,1;5250,0;7620;6477,0;45,1;23,4;4,0;1874,99;64;5
+371_26;2026;intermediario;Bev Tech;500;4000;onoff;False;maggiorata;idraulico;1,5;1,5;7050,0;10295;8750,75;46,0;24,1;4,7;2839,66;85;5
+374_26;2026;intermediario;Tecno Pi;500;5000;onoff;False;maggiorata;idraulico;1,5;1,5;8000,0;11045;9388,25;38,1;17,4;-1,0;3079,74;85;5
+398_26;2026;intermediario;Primec;500;5500;onoff;False;standard;idraulico;1,1;2,2;8400,0;11650;9902,5;38,7;17,9;-0,6;3509,72;97;5
+399_26;2026;cliente finale;Aquila;500;4000;onoff;False;standard;idraulico;1,1;1,5;9000,0;9520;8092,0;5,8;-10,1;-12,0;2851,26;87;4
+403_26;2026;intermediario;Puleo;500;5500;onoff;False;maggiorata;idraulico;1,5;2,2;8200,0;11295;9600,75;37,7;17,1;-1,2;3475,84;88;5
+407_26;2026;intermediario;I Tek;300;3500;onoff;False;standard;idraulico;1,5;1,1;5700,0;7670;6519,5;34,6;14,4;-3,5;1190,95;83;14
+412_26;2026;intermediario;Eno Fast;500;4000;onoff;False;standard;idraulico;1,5;1,5;6500,0;9520;8092,0;46,5;24,5;5,1;2851,26;87;4
+414_26;2026;cliente finale;Monte;500;4500;onoff;False;maggiorata;idraulico;1,5;1,5;8600,0;10370;8814,5;20,6;2,5;0,3;2982,75;88;1
+425_26;2026;intermediario;Puleo;500;3000;onoff;False;maggiorata;idraulico;1,5;1,1;6300,0;9545;8113,25;51,5;28,8;8,6;2105,32;85;6
+428_26;2026;intermediario;Della Toffola (Omnia Technologies);500;5800;onoff;False;standard;idraulico;1,5;2,2;7200,0;10870;9239,5;51,0;28,3;8,2;3526,71;91;5
+428_26;2026;intermediario;Della Toffola (Omnia Technologies);500;6800;onoff;False;standard;idraulico;1,5;2,2;7700,0;11620;9877,0;50,9;28,3;8,2;3766,79;91;5
+429_26;2026;intermediario;Eno Tech;500;6500;onoff;False;standard;idraulico;2,2;2,2;7100,0;11170;9494,5;57,3;33,7;12,8;3727,53;90;4
+429_26;2026;intermediario;Eno Tech;500;6500;onoff;False;standard;idraulico;2,2;2,2;8500,0;11170;9494,5;31,4;11,7;-5,8;3727,53;90;4
+446_26;2026;intermediario;L’enotecnica;500;6500;onoff;False;standard;idraulico;2,2;2,2;7700,0;11170;9494,5;45,1;23,3;4,0;3727,53;90;4
+454_26;2026;intermediario;Enoveneta;700;4500;onoff;False;standard;idraulico;1,5;1,5;8200,0;11970;10174,5;46,0;24,1;4,6;2245,76;84;11
+454_26;2026;intermediario;Enoveneta;700;5500;onoff;False;standard;idraulico;1,5;2,2;8900,0;12970;11024,5;45,7;23,9;4,5;2761,14;85;13
+467_26;2026;cliente finale;Luca;300;4000;onoff;False;standard;idraulico;1,5;1,5;6350,0;8020;6817,0;26,3;7,4;5,0;1813,94;82;12
+497_26;2026;intermediario;Della Toffola (Omnia Technologies);500;4000;onoff;False;maggiorata;idraulico;1,5;1,5;6950,0;10120;8602,0;45,6;23,8;4,5;2839,66;85;5
+510_26;2026;intermediario;Barison Industry;500;3000;onoff;False;standard;fisso_ruote;1,1;1,1;5700,0;7870;6689,5;38,1;17,4;-1,1;1972,02;64;5
+518_26;2026;intermediario;Puleo;300;5000;onoff;False;standard;idraulico;1,5;1,5;6900,0;8720;7412,0;26,4;7,4;-9,4;1979,13;82;12
+562_26;2026;intermediario;Longo Enoproject;500;4000;onoff;False;standard;idraulico;1,5;1,5;5250,0;9520;8092,0;81,3;54,1;30,1;2851,26;87;4
+562_26;2026;intermediario;Longo Enoproject;500;5000;onoff;False;standard;idraulico;1,5;1,5;5800,0;10270;8729,5;77,1;50,5;26,9;3091,34;87;4
+571_26;2026;intermediario;Imex;300;3500;onoff;False;standard;idraulico;1,1;1,1;6500,0;7670;6519,5;18,0;0,3;-15,4;1190,95;83;14
+580_26;2026;intermediario;Sgorbati;300;3000;onoff;False;standard;fisso_piedini;0,55;1,1;3500,0;6450;5482,5;84,3;56,6;32,0;889,82;55;13
+605_26;2026;non indicato;L’enotecnica;500;7000;onoff;False;standard;idraulico;2,2;2,2;9800,0;11620;9877,0;18,6;0,8;-11,2;3749,41;88;4
+605_26;2026;non indicato;L’enotecnica;500;3500;onoff;False;cernita;idraulico;1,5;1,1;7000,0;9390;7981,5;34,1;14,0;0,4;2186,12;86;7
+606_26;2026;non indicato;L’enotecnica;500;2500;onoff;False;standard;idraulico;1,1;1,1;6500,0;8520;7242,0;31,1;11,4;-1,8;2019,89;87;5
+623_26;2026;non indicato;Enoveneta;700;4500;onoff;False;standard;idraulico;2,2;1,5;9800,0;11970;10174,5;22,1;3,8;-8,5;2245,76;84;11

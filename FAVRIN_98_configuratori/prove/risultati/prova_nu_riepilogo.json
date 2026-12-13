@@ -1,0 +1,99 @@
+{
+ "prezzi": {
+  "voci": 309,
+  "offerte": 273,
+  "lordo": {
+   "n": 309,
+   "mediana_errore_pct": 37.4,
+   "mediana_errore_assoluto_pct": 38.0,
+   "entro_10pct": 6,
+   "entro_15pct": 11,
+   "entro_25pct": 27
+  },
+  "netto_foglio": {
+   "n": 309,
+   "mediana_errore_pct": 16.8,
+   "mediana_errore_assoluto_pct": 18.5,
+   "entro_10pct": 26,
+   "entro_15pct": 39,
+   "entro_25pct": 75
+  },
+  "prezzo_del_canale": {
+   "n": 309,
+   "mediana_errore_pct": 0.0,
+   "mediana_errore_assoluto_pct": 7.5,
+   "entro_10pct": 62,
+   "entro_15pct": 77,
+   "entro_25pct": 88
+  },
+  "lordo_cliente finale": {
+   "n": 18,
+   "mediana_errore_pct": 20.2,
+   "mediana_errore_assoluto_pct": 20.2,
+   "entro_10pct": 22,
+   "entro_15pct": 39,
+   "entro_25pct": 78
+  },
+  "netto_cliente finale": {
+   "n": 18,
+   "mediana_errore_pct": 2.2,
+   "mediana_errore_assoluto_pct": 6.6,
+   "entro_10pct": 72,
+   "entro_15pct": 83,
+   "entro_25pct": 94
+  },
+  "lordo_intermediario": {
+   "n": 239,
+   "mediana_errore_pct": 39.4,
+   "mediana_errore_assoluto_pct": 40.6,
+   "entro_10pct": 3,
+   "entro_15pct": 8,
+   "entro_25pct": 21
+  },
+  "netto_intermediario": {
+   "n": 239,
+   "mediana_errore_pct": 18.5,
+   "mediana_errore_assoluto_pct": 20.6,
+   "entro_10pct": 23,
+   "entro_15pct": 34,
+   "entro_25pct": 72
+  },
+  "lordo_non indicato": {
+   "n": 52,
+   "mediana_errore_pct": 33.5,
+   "mediana_errore_assoluto_pct": 34.0,
+   "entro_10pct": 13,
+   "entro_15pct": 15,
+   "entro_25pct": 37
+  },
+  "netto_non indicato": {
+   "n": 52,
+   "mediana_errore_pct": 13.5,
+   "mediana_errore_assoluto_pct": 17.4,
+   "entro_10pct": 27,
+   "entro_15pct": 44,
+   "entro_25pct": 83
+  },
+  "kw_uguali": "199 su 309",
+  "per_larghezza": {
+   "300": 60,
+   "500": 237,
+   "700": 12
+  }
+ },
+ "distinte": {
+  "stampe": 5,
+  "codici_stampa": 184,
+  "ritrovati": 157,
+  "copertura_pct": 85,
+  "copertura_7556_pct": 92,
+  "copertura_senza_7556_pct": 77,
+  "per_stampa": {
+   "024_20": "13/19",
+   "325_23": "92/100",
+   "403_24": "12/14",
+   "593_24": "34/36",
+   "734_23": "6/15"
+  }
+ }
+}

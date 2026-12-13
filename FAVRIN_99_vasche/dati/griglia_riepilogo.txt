@@ -1,0 +1,38 @@
+Vasche usate: 723 offerte 2020-2026 (una vasca per riga, con prezzo) e 197 vasche costruite (storico)
+Sezioni diverse (misure arrotondate a 50 mm): 492; usate una volta sola: 359
+Copertura (tolleranza 100 mm su W, HO, HS; stesso numero di coclee) al crescere delle sezioni:
+   2 sezioni: 20.3% di tutte, 19.2% delle offerte, 24.4% delle costruite (entro 25 mm: 15.7%)
+   4 sezioni: 34.8% di tutte, 35.4% delle offerte, 32.5% delle costruite (entro 25 mm: 16.8%)
+   6 sezioni: 42.7% di tutte, 44.0% delle offerte, 38.1% delle costruite (entro 25 mm: 17.1%)
+   8 sezioni: 49.0% di tutte, 50.3% delle offerte, 44.2% delle costruite (entro 25 mm: 17.7%)
+  10 sezioni: 54.2% di tutte, 56.0% delle offerte, 47.7% delle costruite (entro 25 mm: 18.4%)
+  12 sezioni: 57.2% di tutte, 58.2% delle offerte, 53.3% delle costruite (entro 25 mm: 19.2%)
+  15 sezioni: 60.4% di tutte, 61.1% delle offerte, 57.9% delle costruite (entro 25 mm: 19.8%)
+  20 sezioni: 65.3% di tutte, 66.0% delle offerte, 62.9% delle costruite (entro 25 mm: 20.4%)
+  25 sezioni: 69.1% di tutte, 70.1% delle offerte, 65.5% delle costruite (entro 25 mm: 21.5%)
+  30 sezioni: 72.0% di tutte, 73.0% delle offerte, 68.0% delle costruite (entro 25 mm: 22.3%)
+Griglia proposta: 14 sezioni, copertura 59.5% (offerte 60.4%, costruite 55.8%)
+  VSA 2450x2060/1000         offerte  94  costruite  22  ENOVENETA (27), PULEO (10), SIPREM (8)
+  VSB 2000x1650/900          offerte  45  costruite  26  ENOVENETA (22), ENOITALIA (5), TECNOPI (4)
+  S03 2450x2200/1400         offerte  61  costruite  10  ENOVENETA (20), DALITECNO (6), INTERCOM (5)
+  S04 3000x2400/1600         offerte  56  costruite   6  ENOVENETA (23), G.B (7), LASI (4)
+  S05 2500x2500/1600         offerte  31  costruite  10  ENOVENETA (20), DALITECNO (7), LONGO (2)
+  S06 3100x2450/1700 BIC     offerte  31  costruite   1  ENOVENETA (9), SIPREM (3), LONGO (3)
+  S07 3000x2300/1400         offerte  40  costruite   4  ENOVENETA (11), BACCOTECH (3), ZAMBELLI (3)
+  S08 2450x2100/1250         offerte  34  costruite  11  ENOVENETA (12), DALITECNO (4), CENTROENO (2)
+  S09 2500x2500/1800         offerte  26  costruite   4  BACCOTECH (5), DALITECNO (4), ENOVENETA (4)
+  S10 2900x2400/1850         offerte  20  costruite   4  ENOVENETA (6), G.B (3), GB (3)
+  S11 2000x2250/1500         offerte  10  costruite   5  SIPREM (5), BARISON (3), BACCOTECH (2)
+  S12 3300x2500/1700         offerte   6  costruite   6  ENOCHEMICAL (3), ENOVENETA (3), GB (2)
+  S13 2500x2800/2000         offerte   9  costruite   2  PULEO (1), BEV-TECH (1), BACCOTECH (1)
+  S14 3100x2200/1400         offerte  28  costruite   5  ENOVENETA (10), DALITECNO (5), BACCOTECH (2)
+Fuori griglia: 373 vasche (41%). Le piu' frequenti fuori griglia:
+  3000x2450/1500 BIC: 5
+  3200x2450/1500 BIC: 4
+  2500x2250/1600: 4
+  3200x2400/1500: 3
+  3200x3000/2300 BIC: 3
+  2000x1200/1200: 3
+  3250x2650/1900 BIC: 3
+  2000x1650/1650: 3
+Variante con lato scarico libero (sezione = larghezza e lato opposto): 14 sezioni coprono il 77.4%

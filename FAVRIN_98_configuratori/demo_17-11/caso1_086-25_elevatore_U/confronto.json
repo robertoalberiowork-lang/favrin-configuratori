@@ -1,0 +1,124 @@
+{
+ "caso": "caso1_086-25_elevatore_U",
+ "titolo": "Elevatore a coclea U ø400 p300, 6 m, vinaccia esausta",
+ "offerta": "086-25",
+ "cliente": "Enoveneta",
+ "canale": "intermediario",
+ "data_offerta": "04/02/2025",
+ "parametri_inseriti": {
+  "TIPO": "elevatore",
+  "SEZIONE": "U400_300",
+  "L": 6000,
+  "INCL": 50,
+  "KW": "auto",
+  "COFANO": true,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "lamiera",
+  "CARICO": "flangiato",
+  "SCARICO": "basso",
+  "SCIVOLO": "manuale",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "vinaccia esausta",
+  "OFFERTA": "086-25",
+  "CLIENTE": "Enoveneta"
+ },
+ "configuratore_auto": {
+  "kw": 7.5,
+  "regola_kw": "foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+  "supporti": 1,
+  "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+  "tronconi": 1,
+  "voce_motore": "M10",
+  "listino_lordo": 22020.0,
+  "netto_foglio": 15414.0,
+  "prezzo_canale": 15260.0,
+  "costo_acquisto": 3382.48,
+  "ore": 55.0,
+  "costo_totale": 5692.48,
+  "copertura": {
+   "righe": 23,
+   "con_codice": 16,
+   "con_prezzo": 17,
+   "da_trovare": 6,
+   "per_stato": {
+    "confermato": 11,
+    "dedotto": 5,
+    "stima": 1,
+    "da trovare": 6
+   }
+  },
+  "avvisi": [
+   "potenza 7,5 kW per motore: foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+   "1 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 1 tronconi dalla lunghezza"
+  ],
+  "errore_netto_pct": 18.6,
+  "errore_canale_pct": 17.4
+ },
+ "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+  "parametri": {
+   "KW": "7.5",
+   "SUPPORTI": "1",
+   "TRONCONI": "1"
+  },
+  "listino_lordo": 22020.0,
+  "netto_foglio": 15414.0,
+  "prezzo_canale": 15260.0,
+  "errore_netto_pct": 18.6,
+  "errore_canale_pct": 17.4,
+  "avvisi": []
+ },
+ "confronto_omogeneo": {
+  "param": {
+   "SCIVOLO": "nessuno"
+  },
+  "prezzo_vero": 12600,
+  "nota": "senza scivolo da tutte e due le parti: configuratore senza scivolo contro i 12.600 del foglio a mano",
+  "netto_foglio": 13349.0,
+  "listino_lordo": 19070.0,
+  "errore_netto_pct": 5.9
+ },
+ "offerta_vera": {
+  "prezzo": 13000,
+  "kw": 7.5,
+  "supporti_intermedi": 1,
+  "tronconi": "non scritti (unico pezzo da 6 m)",
+  "motoriduttore": "testo: assi ortogonali; foglio a mano: NMRV (vite senza fine)",
+  "scivolo": "rotante L=1000 mm manuale, 750 euro sul foglio a mano",
+  "carico": "testo: tramoggia per la vinaccia dal trasportatore; foglio a mano: ingresso flangiato",
+  "inclinazione": "max. 50° (testo)",
+  "prezzo_nota": "foglio a mano: elevatore 12.600 + scivolo rotante manuale (tipo NU) 750, totale cerchiato 13.000 (la somma fa 13.350); in offerta 13.000",
+  "prezzo_senza_scivolo": 12600,
+  "trasportatore_stessa_offerta": "foglio a mano: 6,0 m coclea V ø400 + 2 supporti + scarico assiale + motore 5,5 kW + griglia, 'List. Sc. 30%', 12.000"
+ },
+ "fonti": {
+  "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 086_25 elevatore; originale _server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.doc",
+  "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.pdf, pagina 4",
+  "richiesta": "stesso PDF, pagina 3 (mail Enoveneta del 03/02/2025)",
+  "disegno": "_server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.dwg (sezioni a sinistra nel modello)"
+ },
+ "file_configuratore": [
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25.dxf",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_distinta.csv",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_distinta_leggibile.md",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f1.png",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f2.png",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_listino_2026.csv",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_prezzo_per_canale.csv",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_risultato.json",
+  "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_testo_offerta.txt"
+ ],
+ "file_favrin": [
+  "caso1_086-25_elevatore_U\\favrin\\086-25_pag1.png",
+  "caso1_086-25_elevatore_U\\favrin\\086-25_pag2.png",
+  "caso1_086-25_elevatore_U\\favrin\\086-25_pag3.png",
+  "caso1_086-25_elevatore_U\\favrin\\086-25_pag4.png"
+ ]
+}

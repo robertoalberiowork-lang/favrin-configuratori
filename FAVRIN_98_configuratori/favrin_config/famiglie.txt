@@ -1,0 +1,3 @@
+﻿# Famiglie fatte da altri volumi: SIGLA ; cartella (relativa a favrin) ; modulo
+# VS e VSS della chat 99 (nota FAVRIN_99_risposta_interfaccia del 15/11): si salta se la cartella non c'e'.
+VS ; FAVRIN_99_vasche ; vs_config.vs

@@ -1,0 +1,363 @@
+[
+ {
+  "caso": "caso1_086-25_elevatore_U",
+  "titolo": "Elevatore a coclea U ø400 p300, 6 m, vinaccia esausta",
+  "offerta": "086-25",
+  "cliente": "Enoveneta",
+  "canale": "intermediario",
+  "data_offerta": "04/02/2025",
+  "parametri_inseriti": {
+   "TIPO": "elevatore",
+   "SEZIONE": "U400_300",
+   "L": 6000,
+   "INCL": 50,
+   "KW": "auto",
+   "COFANO": true,
+   "MAT": "AISI304",
+   "SUPPORTI": "auto",
+   "TRONCONI": "auto",
+   "PROFILO": false,
+   "COPERTURA": "lamiera",
+   "CARICO": "flangiato",
+   "SCARICO": "basso",
+   "SCIVOLO": "manuale",
+   "CAVALLETTO": "si",
+   "RUOTE": false,
+   "LAVAGGIO": false,
+   "PORTE": 0,
+   "SGRONDO": false,
+   "QTA": 1,
+   "PRODOTTO": "vinaccia esausta",
+   "OFFERTA": "086-25",
+   "CLIENTE": "Enoveneta"
+  },
+  "configuratore_auto": {
+   "kw": 7.5,
+   "regola_kw": "foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+   "supporti": 1,
+   "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+   "tronconi": 1,
+   "voce_motore": "M10",
+   "listino_lordo": 22020.0,
+   "netto_foglio": 15414.0,
+   "prezzo_canale": 15260.0,
+   "costo_acquisto": 3382.48,
+   "ore": 55.0,
+   "costo_totale": 5692.48,
+   "copertura": {
+    "righe": 23,
+    "con_codice": 16,
+    "con_prezzo": 17,
+    "da_trovare": 6,
+    "per_stato": {
+     "confermato": 11,
+     "dedotto": 5,
+     "stima": 1,
+     "da trovare": 6
+    }
+   },
+   "avvisi": [
+    "potenza 7,5 kW per motore: foglio Potenze, elevatore U ø400, prodotto vinaccia, fino a L=7000 (193 offerte nel gruppo)",
+    "1 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 1 tronconi dalla lunghezza"
+   ],
+   "errore_netto_pct": 18.6,
+   "errore_canale_pct": 17.4
+  },
+  "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+   "parametri": {
+    "KW": "7.5",
+    "SUPPORTI": "1",
+    "TRONCONI": "1"
+   },
+   "listino_lordo": 22020.0,
+   "netto_foglio": 15414.0,
+   "prezzo_canale": 15260.0,
+   "errore_netto_pct": 18.6,
+   "errore_canale_pct": 17.4,
+   "avvisi": []
+  },
+  "confronto_omogeneo": {
+   "param": {
+    "SCIVOLO": "nessuno"
+   },
+   "prezzo_vero": 12600,
+   "nota": "senza scivolo da tutte e due le parti: configuratore senza scivolo contro i 12.600 del foglio a mano",
+   "netto_foglio": 13349.0,
+   "listino_lordo": 19070.0,
+   "errore_netto_pct": 5.9
+  },
+  "offerta_vera": {
+   "prezzo": 13000,
+   "kw": 7.5,
+   "supporti_intermedi": 1,
+   "tronconi": "non scritti (unico pezzo da 6 m)",
+   "motoriduttore": "testo: assi ortogonali; foglio a mano: NMRV (vite senza fine)",
+   "scivolo": "rotante L=1000 mm manuale, 750 euro sul foglio a mano",
+   "carico": "testo: tramoggia per la vinaccia dal trasportatore; foglio a mano: ingresso flangiato",
+   "inclinazione": "max. 50° (testo)",
+   "prezzo_nota": "foglio a mano: elevatore 12.600 + scivolo rotante manuale (tipo NU) 750, totale cerchiato 13.000 (la somma fa 13.350); in offerta 13.000",
+   "prezzo_senza_scivolo": 12600,
+   "trasportatore_stessa_offerta": "foglio a mano: 6,0 m coclea V ø400 + 2 supporti + scarico assiale + motore 5,5 kW + griglia, 'List. Sc. 30%', 12.000"
+  },
+  "fonti": {
+   "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 086_25 elevatore; originale _server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.doc",
+   "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.pdf, pagina 4",
+   "richiesta": "stesso PDF, pagina 3 (mail Enoveneta del 03/02/2025)",
+   "disegno": "_server_favrin\\W_Offerte\\Offerte_2025\\086-25\\086-25.dwg (sezioni a sinistra nel modello)"
+  },
+  "file_configuratore": [
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25.dxf",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_distinta.csv",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_distinta_leggibile.md",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f1.png",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_f2.png",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_listino_2026.csv",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_prezzo_per_canale.csv",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_risultato.json",
+   "caso1_086-25_elevatore_U\\configuratore\\COC-CFG-U400_300-6000_086-25_testo_offerta.txt"
+  ],
+  "file_favrin": [
+   "caso1_086-25_elevatore_U\\favrin\\086-25_pag1.png",
+   "caso1_086-25_elevatore_U\\favrin\\086-25_pag2.png",
+   "caso1_086-25_elevatore_U\\favrin\\086-25_pag3.png",
+   "caso1_086-25_elevatore_U\\favrin\\086-25_pag4.png"
+  ]
+ },
+ {
+  "caso": "caso2_016-26_trasportatore_canala_larga",
+  "titolo": "Trasportatore a coclea ø400 in canala larga 2000x1000, 7,5 m, scarti di filtrazione",
+  "offerta": "016-26",
+  "cliente": "Greenmac",
+  "canale": "intermediario",
+  "data_offerta": "14/01/2026",
+  "parametri_inseriti": {
+   "TIPO": "trasportatore",
+   "SEZIONE": "V400G",
+   "L": 7500,
+   "INCL": 0,
+   "KW": "auto",
+   "COFANO": false,
+   "MAT": "AISI304",
+   "SUPPORTI": "auto",
+   "TRONCONI": "auto",
+   "PROFILO": false,
+   "COPERTURA": "nessuna",
+   "CARICO": "nessuno",
+   "SCARICO": "assiale",
+   "SCIVOLO": "nessuno",
+   "CAVALLETTO": "si",
+   "RUOTE": false,
+   "LAVAGGIO": false,
+   "PORTE": 0,
+   "SGRONDO": false,
+   "QTA": 1,
+   "PRODOTTO": "scarti di filtrazione",
+   "OFFERTA": "016-26",
+   "CLIENTE": "Greenmac"
+  },
+  "configuratore_auto": {
+   "kw": 5.5,
+   "regola_kw": "foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+   "supporti": 1,
+   "regola_supporti": "foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm",
+   "tronconi": 1,
+   "voce_motore": "M7",
+   "listino_lordo": 21010.0,
+   "netto_foglio": 14707.0,
+   "prezzo_canale": 14560.0,
+   "costo_acquisto": 4111.78,
+   "ore": 81.2,
+   "costo_totale": 7522.18,
+   "copertura": {
+    "righe": 20,
+    "con_codice": 17,
+    "con_prezzo": 18,
+    "da_trovare": 2,
+    "per_stato": {
+     "confermato": 11,
+     "dedotto": 6,
+     "stima": 1,
+     "da trovare": 2
+    }
+   },
+   "avvisi": [
+    "potenza 5,5 kW per motore: foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+    "1 supporti intermedi: foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm; 1 tronconi dalla lunghezza"
+   ],
+   "errore_netto_pct": -1.3,
+   "errore_canale_pct": -2.3
+  },
+  "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+   "parametri": {
+    "KW": "5.5",
+    "SUPPORTI": "1",
+    "TRONCONI": "1"
+   },
+   "listino_lordo": 21010.0,
+   "netto_foglio": 14707.0,
+   "prezzo_canale": 14560.0,
+   "errore_netto_pct": -1.3,
+   "errore_canale_pct": -2.3,
+   "avvisi": []
+  },
+  "confronto_omogeneo": {
+   "param": {},
+   "prezzo_vero": 13500,
+   "nota": "senza l'extra del collo, che il configuratore non conosce: configuratore contro i 13.500 della coclea sul foglio a mano",
+   "netto_foglio": 14707.0,
+   "listino_lordo": 21010.0,
+   "errore_netto_pct": 8.9
+  },
+  "offerta_vera": {
+   "prezzo": 14900,
+   "kw": 5.5,
+   "supporti_intermedi": 1,
+   "tronconi": "non scritti",
+   "motoriduttore": "assi ortogonali (testo)",
+   "canala": "altezza max 1000, larghezza max 2000 (testo e schizzo)",
+   "prezzo_nota": "foglio a mano: 7,5 m coclea V ø400 + 2 supporti + motore 5,5 kW + scarico assiale 13.500; extra lamiera del collo, sviluppo 3500 invece di 2500 (lamiera 304 e lavoro esterno) 1.450; in offerta 14.900 (la somma fa 14.950)",
+   "prezzo_senza_extra": 13500,
+   "portata": "schizzo: 180 q.li/h di fanghetto esausto da filtropressa, circa 300 kg/min"
+  },
+  "fonti": {
+   "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 016_26; originale _server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.doc",
+   "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.pdf, pagina 3",
+   "schizzo": "stesso PDF, pagina 4",
+   "offerta_pdf": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\OFF-016-26.pdf",
+   "disegno": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.dwg"
+  },
+  "file_configuratore": [
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26.dxf",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_distinta.csv",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_distinta_leggibile.md",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f1.png",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f2.png",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_listino_2026.csv",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_prezzo_per_canale.csv",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_risultato.json",
+   "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_testo_offerta.txt"
+  ],
+  "file_favrin": [
+   "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag1.png",
+   "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag2.png",
+   "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag3.png",
+   "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag4.png",
+   "caso2_016-26_trasportatore_canala_larga\\favrin\\OFF-016-26_pag1.png"
+  ]
+ },
+ {
+  "caso": "caso3_002-25_K_trasportatore_26m",
+  "titolo": "Trasportatore a coclea U ø400 p400, 26,8 m, 3 tronconi, vinaccia esausta (pos. K)",
+  "offerta": "002-25 R2, pos. K",
+  "cliente": "Barison Industry",
+  "canale": "intermediario",
+  "data_offerta": "06/03/2025",
+  "parametri_inseriti": {
+   "TIPO": "trasportatore",
+   "SEZIONE": "U400",
+   "L": 26800,
+   "INCL": 0,
+   "KW": "auto",
+   "COFANO": false,
+   "MAT": "AISI304",
+   "SUPPORTI": "auto",
+   "TRONCONI": "auto",
+   "PROFILO": false,
+   "COPERTURA": "grigliato",
+   "CARICO": "nessuno",
+   "SCARICO": "assiale",
+   "SCIVOLO": "nessuno",
+   "CAVALLETTO": "si",
+   "RUOTE": false,
+   "LAVAGGIO": false,
+   "PORTE": 0,
+   "SGRONDO": false,
+   "QTA": 1,
+   "PRODOTTO": "vinaccia esausta",
+   "OFFERTA": "002-25-R2-K",
+   "CLIENTE": "Barison Industry"
+  },
+  "configuratore_auto": {
+   "kw": 18.5,
+   "regola_kw": "foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+   "supporti": 5,
+   "regola_supporti": "foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm",
+   "tronconi": 3,
+   "voce_motore": "M15",
+   "listino_lordo": 51428.0,
+   "netto_foglio": 35999.6,
+   "prezzo_canale": 35640.0,
+   "costo_acquisto": 8090.67,
+   "ore": 159.0,
+   "costo_totale": 14768.67,
+   "copertura": {
+    "righe": 20,
+    "con_codice": 15,
+    "con_prezzo": 14,
+    "da_trovare": 5,
+    "per_stato": {
+     "da trovare": 5,
+     "dedotto": 7,
+     "confermato": 7,
+     "stima": 1
+    }
+   },
+   "avvisi": [
+    "potenza 18,5 kW per motore: foglio Potenze, trasportatore U ø400, prodotto vinaccia, fino a L=oltre (306 offerte nel gruppo)",
+    "5 supporti intermedi: foglio Supporti U ø400, primo dopo 4750 mm poi ogni 5250 mm; 3 tronconi dalla lunghezza"
+   ],
+   "errore_netto_pct": 1.7,
+   "errore_canale_pct": 0.7
+  },
+  "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+   "parametri": {
+    "KW": "11",
+    "SUPPORTI": "4",
+    "TRONCONI": "3"
+   },
+   "listino_lordo": 47878.0,
+   "netto_foglio": 33514.6,
+   "prezzo_canale": 33180.0,
+   "errore_netto_pct": -5.3,
+   "errore_canale_pct": -6.3,
+   "avvisi": [
+    "motorizzazione 11 kW: codici da confermare"
+   ]
+  },
+  "confronto_omogeneo": null,
+  "offerta_vera": {
+   "prezzo": 35400,
+   "kw": 11.0,
+   "supporti_intermedi": 4,
+   "tronconi": 3,
+   "motoriduttore": "assi ortogonali (testo)",
+   "supporti_nota": "testo: N°04 supporti intermedi e supporto terminale; foglio a mano: 5 supp. coclea",
+   "tronconi_nota": "testo: N°03 tronconi; foglio a mano: N°02 giunt. canala",
+   "prezzo_nota": "foglio a mano: 27 m canala U ø400 p400, copertura grigliato, 2 giunzioni canala, 5 supporti, motore 11 kW, scarico assiale: 35.400",
+   "appoggi": "piedi di sostegno regolabili (testo)"
+  },
+  "fonti": {
+   "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 002_25 pos. K; originale _server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2.doc",
+   "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2.pdf, pagina 4",
+   "disegno": "_server_favrin\\W_Offerte\\Offerte_2025\\002-25\\R2\\002-25-R2_Barison.dwg (impianto del cliente)"
+  },
+  "file_configuratore": [
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K.dxf",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_distinta.csv",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_distinta_leggibile.md",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f1.png",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_f2.png",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_listino_2026.csv",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_prezzo_per_canale.csv",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_risultato.json",
+   "caso3_002-25_K_trasportatore_26m\\configuratore\\COC-CFG-U400-26800_002-25-R2-K_testo_offerta.txt"
+  ],
+  "file_favrin": [
+   "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag1.png",
+   "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag2.png",
+   "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag3.png",
+   "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag4.png",
+   "caso3_002-25_K_trasportatore_26m\\favrin\\002-25-R2_pag5.png"
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+{
+ "caso": "caso2_016-26_trasportatore_canala_larga",
+ "titolo": "Trasportatore a coclea ø400 in canala larga 2000x1000, 7,5 m, scarti di filtrazione",
+ "offerta": "016-26",
+ "cliente": "Greenmac",
+ "canale": "intermediario",
+ "data_offerta": "14/01/2026",
+ "parametri_inseriti": {
+  "TIPO": "trasportatore",
+  "SEZIONE": "V400G",
+  "L": 7500,
+  "INCL": 0,
+  "KW": "auto",
+  "COFANO": false,
+  "MAT": "AISI304",
+  "SUPPORTI": "auto",
+  "TRONCONI": "auto",
+  "PROFILO": false,
+  "COPERTURA": "nessuna",
+  "CARICO": "nessuno",
+  "SCARICO": "assiale",
+  "SCIVOLO": "nessuno",
+  "CAVALLETTO": "si",
+  "RUOTE": false,
+  "LAVAGGIO": false,
+  "PORTE": 0,
+  "SGRONDO": false,
+  "QTA": 1,
+  "PRODOTTO": "scarti di filtrazione",
+  "OFFERTA": "016-26",
+  "CLIENTE": "Greenmac"
+ },
+ "configuratore_auto": {
+  "kw": 5.5,
+  "regola_kw": "foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+  "supporti": 1,
+  "regola_supporti": "foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm",
+  "tronconi": 1,
+  "voce_motore": "M7",
+  "listino_lordo": 21010.0,
+  "netto_foglio": 14707.0,
+  "prezzo_canale": 14560.0,
+  "costo_acquisto": 4111.78,
+  "ore": 81.2,
+  "costo_totale": 7522.18,
+  "copertura": {
+   "righe": 20,
+   "con_codice": 17,
+   "con_prezzo": 18,
+   "da_trovare": 2,
+   "per_stato": {
+    "confermato": 11,
+    "dedotto": 6,
+    "stima": 1,
+    "da trovare": 2
+   }
+  },
+  "avvisi": [
+   "potenza 5,5 kW per motore: foglio Potenze, trasportatore V ø400, prodotto tutti, fino a L=7500 (29 offerte nel gruppo)",
+   "1 supporti intermedi: foglio Supporti V ø400, primo dopo 5000 mm poi ogni 4750 mm; 1 tronconi dalla lunghezza"
+  ],
+  "errore_netto_pct": -1.3,
+  "errore_canale_pct": -2.3
+ },
+ "configuratore_con_kw_supporti_tronconi_dell_offerta": {
+  "parametri": {
+   "KW": "5.5",
+   "SUPPORTI": "1",
+   "TRONCONI": "1"
+  },
+  "listino_lordo": 21010.0,
+  "netto_foglio": 14707.0,
+  "prezzo_canale": 14560.0,
+  "errore_netto_pct": -1.3,
+  "errore_canale_pct": -2.3,
+  "avvisi": []
+ },
+ "confronto_omogeneo": {
+  "param": {},
+  "prezzo_vero": 13500,
+  "nota": "senza l'extra del collo, che il configuratore non conosce: configuratore contro i 13.500 della coclea sul foglio a mano",
+  "netto_foglio": 14707.0,
+  "listino_lordo": 21010.0,
+  "errore_netto_pct": 8.9
+ },
+ "offerta_vera": {
+  "prezzo": 14900,
+  "kw": 5.5,
+  "supporti_intermedi": 1,
+  "tronconi": "non scritti",
+  "motoriduttore": "assi ortogonali (testo)",
+  "canala": "altezza max 1000, larghezza max 2000 (testo e schizzo)",
+  "prezzo_nota": "foglio a mano: 7,5 m coclea V ø400 + 2 supporti + motore 5,5 kW + scarico assiale 13.500; extra lamiera del collo, sviluppo 3500 invece di 2500 (lamiera 304 e lavoro esterno) 1.450; in offerta 14.900 (la somma fa 14.950)",
+  "prezzo_senza_extra": 13500,
+  "portata": "schizzo: 180 q.li/h di fanghetto esausto da filtropressa, circa 300 kg/min"
+ },
+ "fonti": {
+  "testo": "FAVRIN_48_stimatore_prezzi\\uscite\\archivio_righe.csv (testo della voce, ultima revisione), riga 016_26; originale _server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.doc",
+  "foglio_a_mano": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.pdf, pagina 3",
+  "schizzo": "stesso PDF, pagina 4",
+  "offerta_pdf": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\OFF-016-26.pdf",
+  "disegno": "_server_favrin\\W_Offerte\\Offerte_2026\\016-26\\016-26.dwg"
+ },
+ "file_configuratore": [
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26.dxf",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_distinta.csv",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_distinta_leggibile.md",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f1.png",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_f2.png",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_listino_2026.csv",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_prezzo_per_canale.csv",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_risultato.json",
+  "caso2_016-26_trasportatore_canala_larga\\configuratore\\COC-CFG-V400G-7500_016-26_testo_offerta.txt"
+ ],
+ "file_favrin": [
+  "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag1.png",
+  "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag2.png",
+  "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag3.png",
+  "caso2_016-26_trasportatore_canala_larga\\favrin\\016-26_pag4.png",
+  "caso2_016-26_trasportatore_canala_larga\\favrin\\OFF-016-26_pag1.png"
+ ]
+}
